@@ -1,0 +1,3158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  
+  <!-- ================= SEO META TAGS ================= -->
+  <title>Youthused | Full-Stack Web Development, Custom Apps & Performance Marketing Agency</title>
+  <meta name="description" content="Youthused is India's premier digital technology & performance marketing agency. We engineer sub-second web platforms, scalable mobile apps, high-intent SEO, and high-ROAS paid media funnels for ambitious brands across India.">
+  <meta name="keywords" content="custom web development agency, performance marketing company India, mobile app developers, high-intent technical SEO, enterprise cloud hosting, shopify plus developers, wordpress development, full stack engineering">
+  <meta name="author" content="Youthused">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://youthused.com/">
+
+  <!-- Pan-India / Country-wide Geographic Scope -->
+  <meta name="geo.region" content="IN">
+  <meta name="geo.placename" content="India">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://youthused.com/">
+  <meta property="og:title" content="Youthused | Website Design, Mobile Apps & Digital Marketing Agency">
+  <meta property="og:description" content="Turning Vision into Impactful Digital Experiences. We design responsive websites, build mobile apps, host them reliably, and market them across India.">
+  <meta property="og:image" content="https://youthused.com/assets/digital-marketing-agency.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./assets/logo.png">
+
+  <!-- Google Fonts: Outfit, Plus Jakarta Sans & Space Grotesk (Exact Dots & Coms Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Custom Configuration matching Dots and Coms -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"Space Grotesk"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              primary: '#2563EB',
+              dark: '#0F172A',
+              light: '#EFF6FF',
+              accent: '#38BDF8',
+              hover: '#1D4ED8',
+              text: '#1E293B',
+            }
+          },
+          boxShadow: {
+            'glow-red': '0 0 30px rgba(37, 99, 235, 0.2)',
+            'glow-orange': '0 0 30px rgba(56, 189, 248, 0.2)',
+            'card': '0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02)',
+            'card-hover': '0 25px 50px -12px rgba(37, 99, 235, 0.12)',
+            'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.04)',
+            'pill': '0 15px 35px -5px rgba(0, 0, 0, 0.1), 0 5px 15px rgba(0, 0, 0, 0.04)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Youthused Digital Agency",
+    "alternateName": "Youthused",
+    "url": "https://youthused.com",
+    "logo": "https://youthused.com/assets/logo.png",
+    "image": "https://youthused.com/assets/digital-marketing-agency.jpg",
+    "telephone": "+919876543210",
+    "priceRange": "₹₹",
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+
+  <style>
+    /* Full Viewport & Mobile Responsiveness Guarantee */
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+      -webkit-overflow-scrolling: touch;
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f8fafc; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    /* Slanted right banner clip matching Dots and Coms */
+    .slant-clip-right {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 26px 100%);
+    }
+
+    /* Bento striped watermark */
+    .bento-stripes {
+      background-image: repeating-linear-gradient(-45deg, rgba(37, 99, 235, 0.08) 0px, rgba(37, 99, 235, 0.08) 1px, transparent 1px, transparent 10px);
+    }
+
+    /* Text Gradients */
+    .text-gradient-red {
+      background: linear-gradient(135deg, #2563EB 0%, #38BDF8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-gradient-orange {
+      background: linear-gradient(135deg, #38BDF8 0%, #eab308 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-gradient-blue {
+      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Glass Panels */
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* Marquee animation */
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 25s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    /* 3D Perspective Card Tilt */
+    .perspective-container {
+      perspective: 1200px;
+    }
+    .preserve-3d {
+      transform-style: preserve-3d;
+    }
+
+    /* Floating micro-animations */
+    @keyframes float-badge-1 {
+      0%, 100% { transform: translateZ(80px) translateY(0px); }
+      50% { transform: translateZ(80px) translateY(-8px); }
+    }
+    @keyframes float-badge-2 {
+      0%, 100% { transform: translateZ(80px) translateY(0px); }
+      50% { transform: translateZ(80px) translateY(8px); }
+    }
+    @keyframes float-badge-3 {
+      0%, 100% { transform: translateZ(80px) translateY(0px); }
+      50% { transform: translateZ(80px) translateY(-6px); }
+    }
+    .animate-badge-1 { animation: float-badge-1 5s ease-in-out infinite; }
+    .animate-badge-2 { animation: float-badge-2 6s ease-in-out infinite; }
+    .animate-badge-3 { animation: float-badge-3 5.5s ease-in-out infinite; }
+
+    /* Headline slide-up text reveal */
+    @keyframes textReveal {
+      0% { transform: translateY(105%); opacity: 0; }
+      100% { transform: translateY(0%); opacity: 1; }
+    }
+    .animate-text-reveal {
+      animation: textReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Dots & Coms Ambient Mesh Glow Animations */
+    @keyframes pulseGlow {
+      0% { opacity: 0.15; transform: translate(0, 0) scale(1); }
+      33% { opacity: 0.35; transform: translate(30px, -50px) scale(1.15); }
+      66% { opacity: 0.25; transform: translate(-20px, 20px) scale(0.9); }
+      100% { opacity: 0.15; transform: translate(0, 0) scale(1); }
+    }
+    .animate-glow-mesh-1 {
+      animation: 15s ease-in-out infinite alternate pulseGlow;
+    }
+    .animate-glow-mesh-2 {
+      animation: 18s ease-in-out infinite alternate-reverse pulseGlow;
+    }
+
+    /* Floating Pill Header Rainbow Glow */
+    @keyframes rainbowGlow {
+      0%, 100% { border-color: rgba(37, 99, 235, 0.35); box-shadow: 0 0 20px rgba(37, 99, 235, 0.12), inset 0 1px rgba(255, 255, 255, 0.9); }
+      50% { border-color: rgba(56, 189, 248, 0.35); box-shadow: 0 0 20px rgba(56, 189, 248, 0.12), inset 0 1px rgba(255, 255, 255, 0.9); }
+    }
+    .floating-header-glow {
+      animation: 6s ease-in-out infinite alternate rainbowGlow;
+    }
+
+    /* Bento Card Dynamic Cursor Spotlight */
+    .bento-card {
+      position: relative;
+      overflow: hidden;
+    }
+    .bento-card:before {
+      content: "";
+      background: radial-gradient(350px circle at var(--mouse-x, 0px) var(--mouse-y, 0px), rgba(37, 99, 235, 0.12), rgba(56, 189, 248, 0.08), transparent 65%);
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0;
+      width: 100%;
+      height: 100%;
+      transition: opacity 0.3s;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+    .bento-card:hover:before {
+      opacity: 1;
+    }
+
+    /* Arsenal Cards Mobile Active State */
+    .group.mobile-active > div:first-child {
+      opacity: 0 !important;
+      transform: translateY(-10px) scale(0.94) !important;
+      pointer-events: none !important;
+    }
+    .group.mobile-active > div:last-child {
+      opacity: 1 !important;
+      transform: translateY(0) scale(1) !important;
+      pointer-events: auto !important;
+    }
+    .group.mobile-active {
+      border-color: rgba(37, 99, 235, 0.3) !important;
+      box-shadow: 0 15px 30px -5px rgba(37, 99, 235, 0.08) !important;
+      transform: scale(1.02) !important;
+    }
+  </style>
+</head>
+
+<body class="bg-[#FFFFFF] text-[#1E293B] font-sans antialiased selection:bg-[#2563EB] selection:text-white relative">
+
+  <!-- ================= FULLSCREEN ANIMATED TECH PRELOADER (EXACT DOTS & COMS) ================= -->
+  <div id="sitePreloader" class="fixed inset-0 z-[999999] bg-[#0F172A] flex flex-col items-center justify-center select-none overflow-hidden transition-all duration-700 ease-[cubic-bezier(0.77,0,0.175,1)]">
+    
+    <!-- Ambient Radial Glow Behind Center Stack -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.18)_0%,rgba(15,23,42,0.98)_70%)] pointer-events-none"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] bg-[#38BDF8]/10 rounded-full blur-[140px] pointer-events-none"></div>
+    
+    <!-- Subtle High-Tech Blueprint Matrix Grid -->
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:3.5rem_3.5rem] pointer-events-none"></div>
+
+    <!-- Center Interactive Stack -->
+    <div class="relative z-10 flex flex-col items-center text-center px-6">
+      
+      <!-- Brand Logo -->
+      <div id="preloaderLogo" class="mb-8 transform transition-transform duration-700">
+        <img src="./assets/logo.png" alt="Youthused Logo" class="h-16 sm:h-20 w-auto object-contain filter drop-shadow-[0_0_30px_rgba(56,189,248,0.4)] animate-pulse">
+      </div>
+
+      <!-- Animated Connecting Dots Graphic (Exact Match to Screenshot) -->
+      <div class="relative w-28 h-12 mb-5 flex items-center justify-center">
+        <svg class="w-full h-full overflow-visible" viewBox="0 0 100 40">
+          <defs>
+            <linearGradient id="loaderGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#38BDF8" />
+              <stop offset="100%" stop-color="#2563EB" />
+            </linearGradient>
+            <filter id="loaderGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- Connecting Line with Gradient & Glow -->
+          <line x1="26" y1="28" x2="74" y2="12" stroke="url(#loaderGrad)" stroke-width="2.5" stroke-linecap="round" filter="url(#loaderGlow)">
+            <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite" />
+          </line>
+
+          <!-- Dot 1 (Orange, lower left) with Pulsing Halo -->
+          <circle cx="26" cy="28" r="5.5" fill="#38BDF8" filter="url(#loaderGlow)">
+            <animate attributeName="r" values="5;6.5;5" dur="1.8s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="26" cy="28" r="10" fill="none" stroke="#38BDF8" stroke-width="1.5">
+            <animate attributeName="r" values="6;13;6" dur="1.8s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0.75;0;0.75" dur="1.8s" repeatCount="indefinite" />
+          </circle>
+
+          <!-- Dot 2 (Red, upper right) with Pulsing Halo -->
+          <circle cx="74" cy="12" r="5.5" fill="#2563EB" filter="url(#loaderGlow)">
+            <animate attributeName="r" values="5;6.5;5" dur="1.8s" repeatCount="indefinite" begin="0.4s" />
+          </circle>
+          <circle cx="74" cy="12" r="10" fill="none" stroke="#2563EB" stroke-width="1.5">
+            <animate attributeName="r" values="6;13;6" dur="1.8s" repeatCount="indefinite" begin="0.4s" />
+            <animate attributeName="opacity" values="0.75;0;0.75" dur="1.8s" repeatCount="indefinite" begin="0.4s" />
+          </circle>
+        </svg>
+      </div>
+
+      <!-- Percentage Counter: Pure White Digits + Vibrant Orange % -->
+      <div class="flex items-baseline justify-center mb-3">
+        <span id="preloaderCounter" class="text-6xl sm:text-7xl md:text-8xl font-black font-heading text-white tracking-tight leading-none drop-shadow-[0_4px_24px_rgba(255,255,255,0.2)]">0</span>
+        <span class="text-4xl sm:text-5xl md:text-6xl font-black font-heading text-[#38BDF8] ml-1 leading-none drop-shadow-[0_0_15px_rgba(56,189,248,0.7)]">%</span>
+      </div>
+
+      <!-- Slim Neon Progress Bar -->
+      <div class="w-52 sm:w-64 h-1 bg-white/10 rounded-full overflow-hidden mb-6">
+        <div id="preloaderBar" class="h-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] rounded-full transition-all duration-75 ease-out shadow-[0_0_10px_rgba(56,189,248,0.85)]" style="width: 0%;"></div>
+      </div>
+
+      <!-- ESTABLISHED Label matching screenshot -->
+      <span class="text-[10px] sm:text-xs font-mono font-medium text-slate-400 tracking-[0.35em] uppercase mb-2">
+        ESTABLISHED 2024
+      </span>
+
+      <!-- Tagline matching screenshot -->
+      <span class="text-[11px] sm:text-xs font-mono font-bold text-[#38BDF8] tracking-[0.3em] uppercase drop-shadow-[0_0_10px_rgba(56,189,248,0.5)]">
+        CONNECTING DOTS
+      </span>
+
+    </div>
+
+  </div>
+
+  <!-- Preloader Real-Time Controller -->
+  <script>
+    (function() {
+      // Prevent body scrolling while preloader runs
+      document.documentElement.classList.add('overflow-hidden');
+      document.body.classList.add('overflow-hidden');
+
+      let currentPercent = 0;
+      const counterEl = document.getElementById('preloaderCounter');
+      const barEl = document.getElementById('preloaderBar');
+      const preloaderEl = document.getElementById('sitePreloader');
+      let isWindowLoaded = false;
+
+      window.addEventListener('load', () => {
+        isWindowLoaded = true;
+      });
+
+      // Smooth step counter from 0 to 100
+      const interval = setInterval(() => {
+        if (currentPercent < 45) {
+          currentPercent += Math.floor(Math.random() * 5) + 3;
+        } else if (currentPercent < 80) {
+          currentPercent += Math.floor(Math.random() * 4) + 2;
+        } else if (currentPercent < 95) {
+          currentPercent += isWindowLoaded ? 4 : 1;
+        } else if (currentPercent < 100) {
+          currentPercent += 1;
+        }
+
+        if (currentPercent >= 100) {
+          currentPercent = 100;
+          clearInterval(interval);
+          if (counterEl) counterEl.innerText = "100";
+          if (barEl) barEl.style.width = "100%";
+
+          // Pause at 100% for 240ms then smooth upward slide curtain reveal
+          setTimeout(() => {
+            if (preloaderEl) {
+              preloaderEl.style.transform = 'translateY(-100%)';
+              preloaderEl.style.opacity = '0';
+              setTimeout(() => {
+                preloaderEl.style.display = 'none';
+                document.documentElement.classList.remove('overflow-hidden');
+                document.body.classList.remove('overflow-hidden');
+              }, 750);
+            }
+          }, 240);
+        } else {
+          if (counterEl) counterEl.innerText = currentPercent;
+          if (barEl) barEl.style.width = currentPercent + "%";
+        }
+      }, 35);
+    })();
+  </script>
+
+  <!-- ================= INTERACTIVE BACKGROUND CANVAS (DOTS & COMS MESH) ================= -->
+  <canvas id="bgCanvas" class="fixed inset-0 w-full h-full -z-10 pointer-events-none bg-radial from-transparent to-[#EFF6FF]"></canvas>
+
+  <!-- ================= 1. HEADER (WITH SMOOTH SCROLL MOTION & FLOATING ISLAND PILL) ================= -->
+  <header id="headerRoot" class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
+    
+    <!-- Top Bar (Collapses smoothly on scroll > 40px) -->
+    <div id="topBar" class="hidden xl:block transition-all duration-500 ease-in-out border-b border-slate-100 bg-[#f8fafc] h-[38px] overflow-hidden opacity-100">
+      <div class="w-full flex justify-between items-center h-full relative">
+        
+        <!-- Left Tag with Ping Animation -->
+        <div class="px-6 md:px-12 text-slate-500 text-[11px] font-bold uppercase tracking-wider font-mono flex items-center space-x-2 select-none">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+          <span>Enterprise Digital Engineering & Growth Architecture • Serving Brands Pan-India</span>
+        </div>
+
+        <!-- Right Slanted Polygon Strip -->
+        <div class="h-full bg-slate-900 text-slate-300 flex items-center space-x-6 px-12 slant-clip-right min-w-[50%] justify-end relative shadow-inner select-none pr-12">
+          <div class="absolute left-10 top-0 bottom-0 w-[1px] bg-gradient-to-b from-white/10 to-transparent"></div>
+          
+          <!-- Social Icons -->
+          <div class="flex items-center space-x-2">
+            <a href="#" aria-label="Facebook" class="p-1.5 rounded-full hover:text-white transition-all duration-300 hover:bg-blue-600 text-slate-400">
+              <i data-lucide="facebook" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="#" aria-label="Twitter / X" class="p-1.5 rounded-full hover:text-white transition-all duration-300 hover:bg-sky-500 text-slate-400">
+              <i data-lucide="twitter" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="p-1.5 rounded-full hover:text-white transition-all duration-300 hover:bg-blue-700 text-slate-400">
+              <i data-lucide="linkedin" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="#" aria-label="Instagram" class="p-1.5 rounded-full hover:text-white transition-all duration-300 hover:bg-pink-600 text-slate-400">
+              <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <span class="w-1.5 h-1.5 rounded-full bg-slate-700"></span>
+
+          <!-- Career & Support Links -->
+          <div class="flex items-center space-x-5 text-xs font-semibold">
+            <a href="#about" class="flex items-center space-x-1.5 hover:text-[#38BDF8] transition-colors duration-300">
+              <i data-lucide="briefcase" class="w-3.5 h-3.5 text-[#38BDF8]"></i>
+              <span>Careers</span>
+            </a>
+            <a href="#contact" class="flex items-center space-x-1.5 hover:text-[#2563EB] transition-colors duration-300">
+              <i data-lucide="life-buoy" class="w-3.5 h-3.5 text-[#2563EB]"></i>
+              <span>Technical Support</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hairline gradient -->
+        <div class="absolute bottom-0 left-0 w-full h-[1.5px] bg-gradient-to-r from-transparent via-[#38BDF8]/50 to-[#2563EB] opacity-70"></div>
+      </div>
+    </div>
+
+    <!-- Main Nav Wrapper (Transitions into floating pill island on scroll) -->
+    <div id="navWrapper" class="w-full transition-all duration-500 ease-in-out px-0 pt-0">
+      <div id="navBarCard" class="pointer-events-auto transition-all duration-500 ease-in-out w-full bg-white border border-slate-100 rounded-none shadow-sm px-6 md:px-12 py-3.5">
+        <div class="w-full flex items-center justify-between relative">
+          
+          <!-- Official Logo -->
+          <a href="#home" class="flex items-center shrink-0 hover:scale-[1.02] transition-transform duration-300">
+            <img 
+              id="headerLogo"
+              src="./assets/logo.png" 
+              alt="Youthused Digital Agency" 
+              class="h-[52px] md:h-14 w-auto object-contain transition-all duration-300"
+            />
+          </a>
+
+          <!-- Desktop Navigation with EXACT Roll-Up Text Motion from Dots & Coms -->
+          <nav class="hidden xl:flex items-center relative space-x-0.5">
+            
+            <!-- Link 1: Web Design -->
+            <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Web Design</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Web <span class="text-[#38BDF8]">Design</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 2: Mobile Apps -->
+            <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Mobile Apps</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Mobile <span class="text-[#38BDF8]">Apps</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 3: Web Hosting -->
+            <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Web Hosting</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Web <span class="text-[#38BDF8]">Hosting</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 4: Digital Marketing -->
+            <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Digital Marketing</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Digital <span class="text-[#38BDF8]">Marketing</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 5: Our Work -->
+            <a href="#work" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Our Work</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Our <span class="text-[#38BDF8]">Work</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 6: Process -->
+            <a href="#process" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Process</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Our <span class="text-[#38BDF8]">Process</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 7: About Us -->
+            <a href="#about" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">About Us</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  About <span class="text-[#38BDF8]">Us</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 8: Contact Us -->
+            <a href="#contact" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Contact Us</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Contact <span class="text-[#38BDF8]">Us</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+          </nav>
+
+          <!-- Right Header CTAs -->
+          <div class="flex items-center space-x-3 shrink-0">
+            <!-- Free Audit Report Button -->
+            <button onclick="openAuditModal()" class="group hidden md:inline-flex items-center space-x-2 px-6 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-[#2563EB] text-white hover:bg-[#1D4ED8] transition-all duration-300 border border-blue-500/10 shadow-[0_0_20px_rgba(37, 99, 235,0.18)] hover:shadow-[0_0_25px_rgba(37, 99, 235,0.35)] hover:-translate-y-0.5 active:scale-95">
+              <span>Free Audit Report</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200"></i>
+            </button>
+
+            <!-- Mobile Hamburger Toggle -->
+            <button id="mobileMenuBtn" aria-label="Toggle navigation" class="xl:hidden p-2.5 rounded-full border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition-colors">
+              <i data-lucide="menu" id="menuIcon" class="w-5 h-5"></i>
+            </button>
+          </div>
+
+          <!-- Bottom Tri-Color Hairline Accent -->
+          <div id="navAccentLine" class="absolute bottom-[-14px] left-0 w-full h-[1.5px] bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-[#eab308] opacity-80 transition-opacity duration-300"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileMenu" class="hidden xl:hidden mx-4 mt-2 bg-white/95 backdrop-blur-xl border border-slate-200/90 rounded-2xl px-6 py-5 space-y-3 shadow-2xl transition-all duration-300">
+      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Web Design</a>
+      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Mobile Apps</a>
+      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Web Hosting</a>
+      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Digital Marketing</a>
+      <a href="#work" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Our Work</a>
+      <a href="#process" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Process</a>
+      <a href="#about" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">About Us</a>
+      <a href="#contact" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Contact Us</a>
+      <div class="pt-2">
+        <button onclick="openAuditModal()" class="w-full text-center py-3 rounded-full text-xs font-bold uppercase tracking-wider bg-[#2563EB] text-white shadow-md">
+          Request Free Audit Report
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= 2. HERO SECTION (WITH 3D INTERACTIVE MOUSEMOVE TILT & PERSPECTIVE WAVE CANVAS) ================= -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center pt-32 pb-24 lg:pt-44 lg:pb-32 overflow-hidden bg-transparent">
+    
+    <!-- Hero 3D Perspective Wave Grid Canvas matching Dots & Coms -->
+    <canvas id="heroWaveCanvas" class="absolute inset-0 w-full h-full block z-0 pointer-events-none"></canvas>
+
+    <!-- Ambient Radial Mesh Glows with pulseGlow animation -->
+    <div class="absolute top-1/4 left-1/4 w-[450px] h-[450px] bg-[#2563EB]/4 rounded-full blur-3xl z-0 animate-glow-mesh-1 pointer-events-none"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-[#38BDF8]/4 rounded-full blur-3xl z-0 animate-glow-mesh-2 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+      
+      <!-- Left Column: Copy & Animated Headline -->
+      <div class="lg:col-span-6 flex flex-col text-left space-y-6 lg:pr-6">
+        
+        <!-- Since Tag -->
+        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full border border-blue-500/20 bg-blue-500/5 w-fit">
+          <span class="w-2 h-2 rounded-full bg-[#2563EB] animate-pulse"></span>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB] font-mono">// High-Velocity Digital Architecture</span>
+        </div>
+
+        <!-- Headline with Slide-Up Text Reveal -->
+        <div class="relative">
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-[1.08] flex flex-col">
+            <span class="block overflow-hidden py-0.5">
+              <span class="block animate-text-reveal">Engineered for <span class="text-gradient-blue">Speed.</span></span>
+            </span>
+            <span class="block overflow-hidden py-0.5">
+              <span class="block animate-text-reveal" style="animation-delay: 150ms;">Architected for</span>
+            </span>
+            <span class="block overflow-hidden py-0.5">
+              <span class="block animate-text-reveal text-gradient-orange" style="animation-delay: 300ms;">Market Dominance.</span>
+            </span>
+          </h1>
+        </div>
+
+        <!-- Subheading Paragraph -->
+        <p class="text-slate-600 text-base md:text-lg font-normal leading-relaxed max-w-xl">
+          We architect bespoke <strong class="text-[#0F172A] font-semibold">web platforms</strong>, native <strong class="text-[#0F172A] font-semibold">mobile applications</strong>, enterprise cloud hosting, and data-backed <strong class="text-[#0F172A] font-semibold">performance marketing systems</strong> — turning technical excellence into compounding revenue for ambitious enterprises across <strong class="text-[#0F172A] font-semibold">India</strong>.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap items-center gap-4 pt-4">
+          <a href="#contact" class="group inline-flex items-center space-x-2 px-8 py-4 rounded-full text-sm font-bold tracking-wider uppercase bg-[#2563EB] text-white hover:bg-[#1D4ED8] transition-all duration-300 border border-blue-500/10 shadow-[0_0_30px_rgba(37, 99, 235,0.2)] hover:shadow-[0_0_35px_rgba(37, 99, 235,0.35)] hover:-translate-y-0.5">
+            <span>Start Your Project</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </a>
+          <a href="#work" class="inline-flex items-center space-x-3 px-8 py-4 rounded-full text-sm font-bold tracking-wider uppercase border border-slate-300 hover:border-slate-400 text-slate-800 hover:bg-slate-50 transition-all duration-300">
+            <i data-lucide="play" class="w-4 h-4 fill-slate-800 text-slate-800"></i>
+            <span>View Portfolio</span>
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="pt-4 flex flex-wrap items-center gap-6 text-xs font-semibold text-slate-500">
+          <div class="flex items-center gap-1.5">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+            <span>4.8x Verified Average ROAS</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+            <span>Sub-800ms Core Web Vitals</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+            <span>100% In-House Agile Pods</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Interactive 3D Card with Mouse-Tracking Tilt & Floating Badges -->
+      <div id="hero3DContainer" class="lg:col-span-6 relative w-full aspect-[4/3] flex items-center justify-center perspective-container select-none">
+        
+        <div id="hero3DCard" class="relative w-full h-full preserve-3d transition-transform duration-200 ease-out">
+          
+          <!-- Image Box -->
+          <div class="relative w-full h-full rounded-[32px] overflow-hidden shadow-2xl border border-slate-200/80 bg-cover bg-center">
+            <img 
+              src="./assets/digital-marketing-agency.jpg" 
+              alt="Youthused Strategy Team" 
+              class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent"></div>
+          </div>
+
+          <!-- Floating Badge 1: Web Design (Red) with 3D Depth -->
+          <div class="animate-badge-1 absolute w-[150px] sm:w-[220px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 top-[6%] left-1 sm:-left-8 hover:shadow-[0_20px_40px_rgba(37, 99, 235,0.2)] transition-all cursor-pointer">
+            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#2563EB] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(37, 99, 235,0.3)] text-white">
+              <i data-lucide="code-2" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Web Design</span>
+              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Modern, Responsive & User Friendly</span>
+            </div>
+          </div>
+
+          <!-- Floating Badge 2: Mobile Apps (Orange) with 3D Depth -->
+          <div class="animate-badge-2 absolute w-[150px] sm:w-[220px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 top-[6%] right-1 sm:-right-8 hover:shadow-[0_20px_40px_rgba(56, 189, 248,0.2)] transition-all cursor-pointer">
+            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#38BDF8] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(56, 189, 248,0.3)] text-white">
+              <i data-lucide="smartphone" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Mobile Apps</span>
+              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Powerful iOS & Android Systems</span>
+            </div>
+          </div>
+
+          <!-- Floating Badge 3: Web Hosting (Yellow) with 3D Depth -->
+          <div class="animate-badge-3 absolute w-[150px] sm:w-[220px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 -bottom-3 left-[6%] sm:left-[20%] hover:shadow-[0_20px_40px_rgba(234,179,8,0.2)] transition-all cursor-pointer">
+            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#eab308] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(234,179,8,0.3)] text-white">
+              <i data-lucide="server" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Cloud Hosting</span>
+              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Fast, Secure & Always Online</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 3. STATISTICS STRIP (ORANGE/RED GRADIENT) ================= -->
+  <section class="relative overflow-hidden py-14 md:py-20 bg-gradient-to-br from-[#38BDF8] via-[#2563EB] to-[#1D4ED8]">
+    <div class="absolute inset-0">
+      <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-white/10 blur-3xl"></div>
+      <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-black/20 blur-3xl"></div>
+      <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] [background-size:30px_30px]"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+        
+        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
+            <span>5+</span>
+          </div>
+          <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Years Experience</p>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
+            <span>500+</span>
+          </div>
+          <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Websites Delivered</p>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
+            <span>350+</span>
+          </div>
+          <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Happy Clients</p>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
+            <span>1,200+</span>
+          </div>
+          <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">High-ROI Campaigns</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. OUR HERITAGE & 3D STUDIO STACK ================= -->
+  <section id="about" class="py-20 md:py-28 relative overflow-hidden bg-[#f8fafc]/50">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+        
+        <!-- Left Story -->
+        <div class="lg:col-span-5 flex flex-col justify-center space-y-4 text-left">
+          <span class="text-xs font-bold font-mono tracking-widest text-[#38BDF8] uppercase">// ENGINEERING DNA & PHILOSOPHY</span>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
+            Crafting Digital Excellence for Ambitious Brands
+          </h2>
+          <p class="text-slate-600 leading-relaxed text-base">
+            For years, <strong class="text-[#0F172A]">Youthused</strong> has stood at the intersection of technology, engineering, and creative marketing. We have empowered brands across India with bespoke web design, custom mobile applications, and performance-marketing frameworks.
+          </p>
+          <p class="text-slate-500 leading-relaxed text-sm">
+            By deploying dedicated pods of senior full-stack architects, conversion specialists, and algorithmic media buyers, we eliminate bureaucratic drag to deliver scalable digital systems in weeks, not months.
+          </p>
+
+          <div class="pt-6 grid grid-cols-2 gap-6 border-t border-slate-200 mt-2">
+            <div>
+              <div class="text-2xl font-black text-[#0F172A] font-heading">5+ Yrs</div>
+              <p class="text-xs text-slate-500 mt-1 uppercase tracking-wider font-semibold">Pioneering Design</p>
+            </div>
+            <div>
+              <div class="text-2xl font-black text-[#0F172A] font-heading">Pan-India</div>
+              <p class="text-xs text-slate-500 mt-1 uppercase tracking-wider font-semibold">Client Footprint</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: 3D Perspective Card Deck Slider (Matching Dots & Coms) -->
+        <div class="lg:col-span-7 flex flex-col items-center justify-center">
+          <div class="relative w-full max-w-xl h-[380px] md:h-[460px] flex flex-col items-center justify-between" style="perspective: 1200px;">
+            
+            <!-- Cards 3D Stack Area -->
+            <div id="deckCardsArea" class="relative w-full h-[300px] md:h-[375px] flex items-center justify-center">
+              
+              <!-- Card 0: Creative Studio & UI/UX Lab -->
+              <div id="deckCard-0" onclick="setHeritageSlide(0)" class="deck-card absolute w-[90%] md:w-[95%] h-full rounded-2xl overflow-hidden shadow-2xl border border-slate-100/50 cursor-pointer bg-white transition-all duration-500 ease-out" style="transform-origin: center bottom; backface-visibility: hidden;">
+                <div class="relative w-full h-full group">
+                  <img src="./assets/heritage-slide-1.jpg" alt="Creative Engineering & UI/UX Lab" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/10 to-transparent opacity-90 transition-opacity duration-300"></div>
+                  <div class="absolute bottom-0 left-0 right-0 p-6 text-left text-white">
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-[#38BDF8] uppercase bg-black/45 px-2.5 py-1 rounded backdrop-blur-sm">Youthused Studio</span>
+                    <h3 class="text-xl md:text-2xl font-black font-heading mt-2.5 text-white drop-shadow-sm">Creative Engineering & UI/UX Lab</h3>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 1: High-Tech Engineering Pod -->
+              <div id="deckCard-1" onclick="setHeritageSlide(1)" class="deck-card absolute w-[90%] md:w-[95%] h-full rounded-2xl overflow-hidden shadow-2xl border border-slate-100/50 cursor-pointer bg-white transition-all duration-500 ease-out" style="transform-origin: center bottom; backface-visibility: hidden;">
+                <div class="relative w-full h-full group">
+                  <img src="./assets/heritage-slide-2.jpg" alt="Full-Stack Architecture & Code" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/10 to-transparent opacity-90 transition-opacity duration-300"></div>
+                  <div class="absolute bottom-0 left-0 right-0 p-6 text-left text-white">
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-[#38BDF8] uppercase bg-black/45 px-2.5 py-1 rounded backdrop-blur-sm">Engineering Pod</span>
+                    <h3 class="text-xl md:text-2xl font-black font-heading mt-2.5 text-white drop-shadow-sm">Full-Stack Architecture & Cloud Pod</h3>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2: Team Celebration & Project Launch -->
+              <div id="deckCard-2" onclick="setHeritageSlide(2)" class="deck-card absolute w-[90%] md:w-[95%] h-full rounded-2xl overflow-hidden shadow-2xl border border-slate-100/50 cursor-pointer bg-white transition-all duration-500 ease-out" style="transform-origin: center bottom; backface-visibility: hidden;">
+                <div class="relative w-full h-full group">
+                  <img src="./assets/heritage-slide-3.jpg" alt="Project Launch & Milestone Celebration" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/10 to-transparent opacity-90 transition-opacity duration-300"></div>
+                  <div class="absolute bottom-0 left-0 right-0 p-6 text-left text-white">
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-[#38BDF8] uppercase bg-black/45 px-2.5 py-1 rounded backdrop-blur-sm">Agency Culture</span>
+                    <h3 class="text-xl md:text-2xl font-black font-heading mt-2.5 text-white drop-shadow-sm">Project Launch & Milestone Celebration</h3>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Description Text and Controls Below -->
+            <div class="w-full max-w-md mt-6 flex flex-col items-center">
+              <div class="text-center px-4 min-h-[48px] flex items-center justify-center">
+                <p id="deckSlideDesc" class="text-slate-500 text-sm leading-relaxed max-w-sm transition-opacity duration-300">
+                  Our creative design division developing state-of-the-art enterprise web funnels and high-conversion ad creatives.
+                </p>
+              </div>
+
+              <!-- Arrows & Dot Indicators -->
+              <div class="flex items-center space-x-6 mt-3">
+                <button onclick="prevHeritageSlide()" class="w-9 h-9 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-500 hover:text-[#38BDF8] hover:border-[#38BDF8] hover:shadow-sm transition-all duration-300 cursor-pointer active:scale-95" aria-label="Previous slide">
+                  <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                </button>
+                <div class="flex space-x-2">
+                  <button onclick="setHeritageSlide(0)" id="deck-dot-0" class="h-1.5 rounded-full transition-all duration-300 cursor-pointer w-5 bg-[#38BDF8]" aria-label="Slide 1"></button>
+                  <button onclick="setHeritageSlide(1)" id="deck-dot-1" class="h-1.5 rounded-full transition-all duration-300 cursor-pointer w-1.5 bg-slate-200 hover:bg-slate-300" aria-label="Slide 2"></button>
+                  <button onclick="setHeritageSlide(2)" id="deck-dot-2" class="h-1.5 rounded-full transition-all duration-300 cursor-pointer w-1.5 bg-slate-200 hover:bg-slate-300" aria-label="Slide 3"></button>
+                </div>
+                <button onclick="nextHeritageSlide()" class="w-9 h-9 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-500 hover:text-[#38BDF8] hover:border-[#38BDF8] hover:shadow-sm transition-all duration-300 cursor-pointer active:scale-95" aria-label="Next slide">
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. BENTO GRID CORE OFFERINGS ================= -->
+  <section id="services" class="pt-12 pb-16 md:py-24 relative bg-transparent">
+    
+    <!-- Bento Background Ambient Glow Orb matching Dots & Coms -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#2563EB]/4 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+      
+      <div class="text-left space-y-4 mb-16 max-w-2xl">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// Core Offerings</span>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
+          Our Expertise. Your Growth.
+        </h2>
+        <p class="text-slate-500 text-sm md:text-base leading-relaxed">
+          We provide comprehensive digital solutions that combine aesthetic beauty with rock-solid software infrastructure.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+        
+        <!-- Bento 1: Web Design (Col 7) -->
+        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-7 cursor-pointer">
+          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          
+          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
+            <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 group-hover:bg-[#2563EB] group-hover:text-white transition-colors duration-300 text-[#2563EB]">
+              <i data-lucide="monitor" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
+              Web Design & Custom Development
+            </h3>
+            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
+              Pixel-perfect, custom layouts tailored for maximum user retention, modern visual storytelling, and speed-optimized responsive layouts across all viewports.
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
+            <span>Discover More</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Bento 2: Mobile Apps (Col 5) -->
+        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-5 cursor-pointer">
+          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          
+          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
+            <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-100 group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300 text-emerald-600">
+              <i data-lucide="smartphone" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
+              Mobile App Development
+            </h3>
+            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
+              Native iOS and Android mobile ecosystems built with Flutter and React Native, featuring fluid 120fps micro-interactions, robust offline caching, and high-concurrency API integrations.
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
+            <span>Discover More</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Bento 3: Domains & Web Hosting (Col 5) -->
+        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-5 cursor-pointer">
+          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          
+          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
+            <div class="p-3.5 rounded-xl bg-cyan-50 border border-cyan-100 group-hover:bg-cyan-600 group-hover:text-white transition-colors duration-300 text-cyan-600">
+              <i data-lucide="cloud" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
+              Domains & Cloud Hosting
+            </h3>
+            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
+              Isolated SSD cloud instances, automated daily snapshot backups, enterprise SSL certificates, and 99.99% uptime SLAs built to handle massive ad traffic surges with zero latency.
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
+            <span>Discover More</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Bento 4: Digital Marketing & SEO (Col 7) -->
+        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-7 cursor-pointer">
+          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          
+          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
+            <div class="p-3.5 rounded-xl bg-sky-50 border border-sky-100 group-hover:bg-[#38BDF8] group-hover:text-white transition-colors duration-300 text-[#38BDF8]">
+              <i data-lucide="trending-up" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
+              Digital Marketing & Organic SEO
+            </h3>
+            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
+              High-intent technical SEO, algorithmic Meta ad funnels, Google Search dominance, and scientific conversion rate optimization (CRO) engineered to slash customer acquisition cost (CAC).
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
+            <span>Discover More</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Bento 5: Graphic Design (Col 7) -->
+        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-7 cursor-pointer">
+          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          
+          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
+            <div class="p-3.5 rounded-xl bg-indigo-50 border border-indigo-100 group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300 text-indigo-600">
+              <i data-lucide="palette" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
+              Graphic Design & Brand Systems
+            </h3>
+            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
+              Enterprise design systems, Figma component libraries, responsive style guides, and unified brand collateral crafted to establish undisputed market authority and instant customer trust.
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
+            <span>Discover More</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Bento 6: Dedicated Remote Developers (Col 5) -->
+        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-5 cursor-pointer">
+          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          
+          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
+            <div class="p-3.5 rounded-xl bg-purple-50 border border-purple-100 group-hover:bg-purple-600 group-hover:text-white transition-colors duration-300 text-purple-600">
+              <i data-lucide="users" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
+              Remote Dedicated Developers
+            </h3>
+            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
+              Pre-vetted senior software engineers, technical architects, and performance analysts integrated directly into your workflow to scale roadmap velocity with zero hiring overhead.
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
+            <span>Discover More</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 6. CASE STUDIES (SIDEWAYS MOTION / HORIZONTAL SCROLL) ================= -->
+  <section id="work" class="py-20 md:py-28 relative bg-[#f8fafc] border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      
+      <div class="mx-auto mb-12 flex flex-col justify-between text-left md:flex-row md:items-end">
+        <div class="space-y-3">
+          <span class="font-mono text-xs font-bold tracking-widest text-[#38BDF8] uppercase">// VERIFIED COMMERCIAL IMPACT</span>
+          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[#0F172A] leading-tight">
+            Empirical Evidence of Digital Systems in Action
+          </h2>
+        </div>
+        <div class="flex items-center space-x-3 mt-4 md:mt-0">
+          <span class="font-mono text-xs tracking-widest text-slate-400 uppercase hidden sm:block">
+            SLIDE TO EXPLORE →
+          </span>
+          <button onclick="scrollCaseStudies(-1)" class="w-10 h-10 rounded-full bg-white border border-slate-200 hover:border-slate-400 text-slate-700 flex items-center justify-center shadow-sm transition-all">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          </button>
+          <button onclick="scrollCaseStudies(1)" class="w-10 h-10 rounded-full bg-white border border-slate-200 hover:border-slate-400 text-slate-700 flex items-center justify-center shadow-sm transition-all">
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Sideways Scrolling Card Stream -->
+      <div id="caseStudiesTrack" class="flex gap-8 overflow-x-auto pb-6 scroll-smooth snap-x snap-mandatory no-scrollbar" style="scrollbar-width: none; -ms-overflow-style: none;">
+        
+        <!-- Case Study 1 -->
+        <div class="snap-start shrink-0 w-full md:w-[480px] lg:w-[560px] group rounded-2xl border border-slate-200 bg-white p-7 shadow-lg transition-all duration-300 hover:border-[#2563EB]/30 hover:shadow-2xl flex flex-col justify-between">
+          <div class="space-y-5">
+            <div>
+              <span class="font-mono text-[10px] font-bold tracking-widest text-[#2563EB] uppercase bg-blue-50 px-2.5 py-1 rounded-md">
+                Digital Transformation
+              </span>
+              <h3 class="font-heading text-[#0F172A] mt-3 text-2xl font-extrabold group-hover:text-[#2563EB] transition-colors">
+                Accutech Labels
+              </h3>
+            </div>
+            
+            <div class="space-y-3">
+              <div>
+                <span class="block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">The Challenge</span>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                  Operated primarily on an offline model, leaving them vulnerable to digital competitors and losing valuable B2B search traffic.
+                </p>
+              </div>
+              <div>
+                <span class="block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">The Result</span>
+                <p class="mt-1 text-xs leading-relaxed font-semibold text-slate-800">
+                  Shifted into a high-speed digital lead engine, scaling pipeline to ₹1.8+ Cr with 310% increase in verified corporate demos.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <span class="mb-2 block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">Technologies</span>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">React JS</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">Tailwind CSS</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">SEO Strategy</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">Google Ads</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-t border-slate-100 pt-5 mt-6">
+            <a href="#contact" class="inline-flex items-center space-x-2 text-xs font-bold tracking-widest text-[#0F172A] uppercase group-hover:text-[#38BDF8] transition-colors">
+              <span>Read Case Study</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Case Study 2 -->
+        <div class="snap-start shrink-0 w-full md:w-[480px] lg:w-[560px] group rounded-2xl border border-slate-200 bg-white p-7 shadow-lg transition-all duration-300 hover:border-[#2563EB]/30 hover:shadow-2xl flex flex-col justify-between">
+          <div class="space-y-5">
+            <div>
+              <span class="font-mono text-[10px] font-bold tracking-widest text-[#38BDF8] uppercase bg-sky-50 px-2.5 py-1 rounded-md">
+                Brand Expansion
+              </span>
+              <h3 class="font-heading text-[#0F172A] mt-3 text-2xl font-extrabold group-hover:text-[#2563EB] transition-colors">
+                1Life Wellness
+              </h3>
+            </div>
+            
+            <div class="space-y-3">
+              <div>
+                <span class="block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">The Challenge</span>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                  Expanding a regional health clinic into a national footprint while maintaining unified branding, booking APIs, and local search visibility.
+                </p>
+              </div>
+              <div>
+                <span class="block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">The Result</span>
+                <p class="mt-1 text-xs leading-relaxed font-semibold text-slate-800">
+                  Achieved rapid nationwide scaling, generating over ₹1.2 Cr in new patient bookings with 2,400+ monthly inbound qualified calls.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <span class="mb-2 block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">Technologies</span>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">Branding Suite</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">React JS</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">Node.js</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">AWS Cloud</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-t border-slate-100 pt-5 mt-6">
+            <a href="#contact" class="inline-flex items-center space-x-2 text-xs font-bold tracking-widest text-[#0F172A] uppercase group-hover:text-[#38BDF8] transition-colors">
+              <span>Read Case Study</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Case Study 3 -->
+        <div class="snap-start shrink-0 w-full md:w-[480px] lg:w-[560px] group rounded-2xl border border-slate-200 bg-white p-7 shadow-lg transition-all duration-300 hover:border-[#2563EB]/30 hover:shadow-2xl flex flex-col justify-between">
+          <div class="space-y-5">
+            <div>
+              <span class="font-mono text-[10px] font-bold tracking-widest text-emerald-600 uppercase bg-emerald-50 px-2.5 py-1 rounded-md">
+                Startup Growth
+              </span>
+              <h3 class="font-heading text-[#0F172A] mt-3 text-2xl font-extrabold group-hover:text-[#2563EB] transition-colors">
+                Kiiara Kreations
+              </h3>
+            </div>
+            
+            <div class="space-y-3">
+              <div>
+                <span class="block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">The Challenge</span>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                  Evolving an artistic fashion project into a structured D2C store with frictionless mobile checkouts and high return on ad spend.
+                </p>
+              </div>
+              <div>
+                <span class="block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">The Result</span>
+                <p class="mt-1 text-xs leading-relaxed font-semibold text-slate-800">
+                  Scaled monthly revenue from ₹5 Lakhs to ₹38.5 Lakhs at a verified 4.82x ROAS using high-speed headless Shopify & Meta video funnels.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <span class="mb-2 block font-mono tracking-wider text-[10px] text-slate-400 uppercase font-bold">Technologies</span>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">Shopify API</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">Tailwind CSS</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">Meta Ads</span>
+                <span class="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">WhatsApp API</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-t border-slate-100 pt-5 mt-6">
+            <a href="#contact" class="inline-flex items-center space-x-2 text-xs font-bold tracking-widest text-[#0F172A] uppercase group-hover:text-[#38BDF8] transition-colors">
+              <span>Read Case Study</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 7. OPERATIONAL PLAYBOOK (6-STEP VERTICAL TIMELINE) ================= -->
+  <section id="process" class="py-20 md:py-28 relative overflow-hidden bg-white">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 relative">
+      
+      <div class="text-left space-y-4 mb-20 max-w-2xl">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#38BDF8] uppercase">// THE YOUTHUSED FRAMEWORK</span>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
+          How We Engineer Predictable Digital Success
+        </h2>
+        <p class="text-slate-500 text-sm md:text-base leading-relaxed">
+          Our step-by-step methodology designed to eliminate development surprises and deliver scalable enterprise systems.
+        </p>
+      </div>
+
+      <div id="playbookTrackContainer" class="relative pl-6 md:pl-16 max-w-5xl mx-auto">
+        <!-- Static Gray Timeline Track -->
+        <div class="absolute left-[9px] md:left-[19px] top-2 bottom-2 w-0.5 bg-slate-200"></div>
+
+        <!-- Dynamic Scroll-Driven Red/Orange Progress Line -->
+        <div id="playbookLine" class="absolute left-[9px] md:left-[19px] top-2 bottom-2 w-0.5 bg-gradient-to-b from-[#2563EB] to-[#38BDF8] origin-top z-10 transition-transform duration-100 ease-out" style="transform: scaleY(0);"></div>
+
+        <div class="space-y-16">
+          
+          <!-- Step 01 -->
+          <div class="playbook-step relative pl-10 md:pl-16 text-left grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start group">
+            <div class="step-circle absolute left-[-2px] md:left-[8px] top-1.5 w-6 h-6 rounded-full bg-[#f8fafc] border-2 border-slate-200 flex items-center justify-center transition-all duration-300 z-20">
+              <span class="step-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+            </div>
+            <div class="lg:col-span-4 flex items-baseline space-x-4">
+              <span class="step-num text-3xl font-extrabold font-heading text-slate-300 transition-colors duration-300">01</span>
+              <div>
+                <h3 class="text-lg font-bold text-[#0F172A] uppercase tracking-wider font-heading">Discovery</h3>
+                <span class="text-xs text-slate-400 block mt-0.5">Auditing & Foundations</span>
+              </div>
+            </div>
+            <div class="lg:col-span-8">
+              <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                Forensic audit of your business economics, customer unit metrics, competitor keyword gaps, and legacy stack bottlenecks to architect an airtight technical blueprint.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="playbook-step relative pl-10 md:pl-16 text-left grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start group">
+            <div class="step-circle absolute left-[-2px] md:left-[8px] top-1.5 w-6 h-6 rounded-full bg-[#f8fafc] border-2 border-slate-200 flex items-center justify-center transition-all duration-300 z-20">
+              <span class="step-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+            </div>
+            <div class="lg:col-span-4 flex items-baseline space-x-4">
+              <span class="step-num text-3xl font-extrabold font-heading text-slate-300 transition-colors duration-300">02</span>
+              <div>
+                <h3 class="text-lg font-bold text-[#0F172A] uppercase tracking-wider font-heading">Strategy</h3>
+                <span class="text-xs text-slate-400 block mt-0.5">Mapping the System</span>
+              </div>
+            </div>
+            <div class="lg:col-span-8">
+              <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                Engineering comprehensive user flows, high-intent keyword hierarchies, database schemas, and milestone sprint roadmaps with fixed deliverables.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="playbook-step relative pl-10 md:pl-16 text-left grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start group">
+            <div class="step-circle absolute left-[-2px] md:left-[8px] top-1.5 w-6 h-6 rounded-full bg-[#f8fafc] border-2 border-slate-200 flex items-center justify-center transition-all duration-300 z-20">
+              <span class="step-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+            </div>
+            <div class="lg:col-span-4 flex items-baseline space-x-4">
+              <span class="step-num text-3xl font-extrabold font-heading text-slate-300 transition-colors duration-300">03</span>
+              <div>
+                <h3 class="text-lg font-bold text-[#0F172A] uppercase tracking-wider font-heading">Design</h3>
+                <span class="text-xs text-slate-400 block mt-0.5">High-Fidelity Aesthetics</span>
+              </div>
+            </div>
+            <div class="lg:col-span-8">
+              <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                Drafting modern responsive visuals in Figma, layout grids, components, interactive prototypes, and fluid micro-animations.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 04 -->
+          <div class="playbook-step relative pl-10 md:pl-16 text-left grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start group">
+            <div class="step-circle absolute left-[-2px] md:left-[8px] top-1.5 w-6 h-6 rounded-full bg-[#f8fafc] border-2 border-slate-200 flex items-center justify-center transition-all duration-300 z-20">
+              <span class="step-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+            </div>
+            <div class="lg:col-span-4 flex items-baseline space-x-4">
+              <span class="step-num text-3xl font-extrabold font-heading text-slate-300 transition-colors duration-300">04</span>
+              <div>
+                <h3 class="text-lg font-bold text-[#0F172A] uppercase tracking-wider font-heading">Development</h3>
+                <span class="text-xs text-slate-400 block mt-0.5">Production Engineering</span>
+              </div>
+            </div>
+            <div class="lg:col-span-8">
+              <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                Converting approved designs into high-speed React/Next.js and WordPress/Shopify applications with clean, scalable code.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 05 -->
+          <div class="playbook-step relative pl-10 md:pl-16 text-left grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start group">
+            <div class="step-circle absolute left-[-2px] md:left-[8px] top-1.5 w-6 h-6 rounded-full bg-[#f8fafc] border-2 border-slate-200 flex items-center justify-center transition-all duration-300 z-20">
+              <span class="step-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+            </div>
+            <div class="lg:col-span-4 flex items-baseline space-x-4">
+              <span class="step-num text-3xl font-extrabold font-heading text-slate-300 transition-colors duration-300">05</span>
+              <div>
+                <h3 class="text-lg font-bold text-[#0F172A] uppercase tracking-wider font-heading">Launch</h3>
+                <span class="text-xs text-slate-400 block mt-0.5">Validation & Deployment</span>
+              </div>
+            </div>
+            <div class="lg:col-span-8">
+              <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                Conducting rigorous cross-browser testing, Core Web Vitals optimization, schema validation, and secure cloud server setup.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 06 -->
+          <div class="playbook-step relative pl-10 md:pl-16 text-left grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start group">
+            <div class="step-circle absolute left-[-2px] md:left-[8px] top-1.5 w-6 h-6 rounded-full bg-[#f8fafc] border-2 border-slate-200 flex items-center justify-center transition-all duration-300 z-20">
+              <span class="step-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+            </div>
+            <div class="lg:col-span-4 flex items-baseline space-x-4">
+              <span class="step-num text-3xl font-extrabold font-heading text-slate-300 transition-colors duration-300">06</span>
+              <div>
+                <h3 class="text-lg font-bold text-[#0F172A] uppercase tracking-wider font-heading">Growth</h3>
+                <span class="text-xs text-slate-400 block mt-0.5">Marketing & Scaling</span>
+              </div>
+            </div>
+            <div class="lg:col-span-8">
+              <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                Deploying Meta & Google Ads campaigns, automated analytics tracking, continuous A/B conversion tests, and weekly growth reports.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 8. THE DIFFERENCE (TRADITIONAL VS YOUTHUSED TABS) ================= -->
+  <section class="py-20 md:py-28 relative bg-[#f8fafc] border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      
+      <div class="text-center space-y-4 mb-14 max-w-3xl mx-auto">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// The Difference</span>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
+          Traditional Agency vs. Youthused
+        </h2>
+        <p class="text-slate-500 text-sm md:text-base leading-relaxed">
+          Discover why ambitious brands across India partner with Youthused to engineer high-velocity digital growth.
+        </p>
+      </div>
+
+      <!-- Tab Buttons with Active State -->
+      <div class="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-2 sm:gap-3 mb-12">
+        <button onclick="setDiffTab(0)" id="diff-btn-0" class="flex items-center space-x-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase border transition-all duration-300 bg-[#2563EB] border-[#2563EB] text-white shadow-md">
+          <i data-lucide="zap" class="w-4 h-4"></i>
+          <span>Delivery Speed</span>
+        </button>
+        <button onclick="setDiffTab(1)" id="diff-btn-1" class="flex items-center space-x-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase border transition-all duration-300 border-slate-200 bg-white text-slate-600 hover:text-[#0F172A]">
+          <i data-lucide="award" class="w-4 h-4"></i>
+          <span>Performance & SEO</span>
+        </button>
+        <button onclick="setDiffTab(2)" id="diff-btn-2" class="flex items-center space-x-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase border transition-all duration-300 border-slate-200 bg-white text-slate-600 hover:text-[#0F172A]">
+          <i data-lucide="shield-alert" class="w-4 h-4"></i>
+          <span>Tech Infrastructure</span>
+        </button>
+        <button onclick="setDiffTab(3)" id="diff-btn-3" class="flex items-center space-x-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase border transition-all duration-300 border-slate-200 bg-white text-slate-600 hover:text-[#0F172A]">
+          <i data-lucide="compass" class="w-4 h-4"></i>
+          <span>Direct Alignment</span>
+        </button>
+      </div>
+
+      <!-- Comparison Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        
+        <div class="rounded-2xl border border-blue-500/20 p-8 flex flex-col justify-between text-left relative overflow-hidden bg-white/80 shadow-sm">
+          <div>
+            <div class="flex items-center space-x-2.5 text-[#2563EB] font-bold tracking-wide uppercase text-xs mb-5">
+              <i data-lucide="x" class="w-4 h-4"></i>
+              <span>Other Agencies</span>
+            </div>
+            <h3 id="diff-other-title" class="text-2xl font-bold font-heading text-[#0F172A] mb-3">
+              Bloated Processes & Delays
+            </h3>
+            <p id="diff-other-desc" class="text-slate-500 text-sm md:text-base leading-relaxed">
+              3 to 6 months loaded with endless committee meetings, lack of engineering vision, and painful milestone delays.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-slate-100 flex items-center text-xs text-slate-400 font-mono tracking-widest uppercase">
+            CRITICAL SYSTEM BOTTLENECK
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-blue-600/30 p-8 flex flex-col justify-between text-left relative overflow-hidden bg-white shadow-xl">
+          <div>
+            <div class="flex items-center space-x-2.5 text-[#2563EB] font-bold tracking-wide uppercase text-xs mb-5">
+              <i data-lucide="check" class="w-4 h-4"></i>
+              <span>Youthused Experience</span>
+            </div>
+            <h3 id="diff-agency-title" class="text-2xl font-bold font-heading text-[#0F172A] mb-3 text-gradient-red">
+              Agile & Transparent Sprints
+            </h3>
+            <p id="diff-agency-desc" class="text-slate-600 text-sm md:text-base leading-relaxed">
+              4 to 8 weeks launch schedules utilizing weekly staging deployments, clear Kanban checklists, and direct developer pod communication.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-slate-100 flex items-center text-xs text-[#2563EB] font-mono tracking-widest uppercase font-semibold">
+            ENGINEERED FOR VELOCITY
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 9. CLIENT MARQUEE ================= -->
+  <section class="py-12 md:py-16 bg-white border-b border-slate-100 overflow-hidden">
+    <div class="mx-auto mb-8 max-w-7xl px-6 text-center md:px-12">
+      <span class="font-mono text-xs font-bold tracking-widest text-[#2563EB] uppercase">// CLIENT NETWORK</span>
+      <h2 class="font-heading mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0F172A]">
+        Trusted by Fast-Growing Indian Brands
+      </h2>
+    </div>
+
+    <div class="relative w-full overflow-hidden flex items-center py-4 before:absolute before:left-0 before:top-0 before:z-10 before:h-full before:w-20 md:before:w-40 before:bg-gradient-to-r before:from-white before:to-transparent after:absolute after:right-0 after:top-0 after:z-10 after:h-full after:w-20 md:after:w-40 after:bg-gradient-to-l after:from-white after:to-transparent">
+      <div class="animate-marquee items-center gap-12 text-slate-400 font-bold uppercase tracking-wider text-sm sm:text-base">
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="shield" class="w-5 h-5 text-[#2563EB]"></i> UrbanStyle India</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="layers" class="w-5 h-5 text-[#38BDF8]"></i> CloudEdge SaaS</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="heart" class="w-5 h-5 text-[#2563EB]"></i> HealthFirst Clinics</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="shopping-bag" class="w-5 h-5 text-emerald-600"></i> Kiiara Kreations</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="tag" class="w-5 h-5 text-[#38BDF8]"></i> Accutech Labels</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="activity" class="w-5 h-5 text-[#2563EB]"></i> 1Life Wellness</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="box" class="w-5 h-5 text-blue-600"></i> JR Manufacturing</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="feather" class="w-5 h-5 text-indigo-600"></i> Book Pratha</span>
+        <!-- Duplicated items for endless loop -->
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="shield" class="w-5 h-5 text-[#2563EB]"></i> UrbanStyle India</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="layers" class="w-5 h-5 text-[#38BDF8]"></i> CloudEdge SaaS</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="heart" class="w-5 h-5 text-[#2563EB]"></i> HealthFirst Clinics</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="shopping-bag" class="w-5 h-5 text-emerald-600"></i> Kiiara Kreations</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="tag" class="w-5 h-5 text-[#38BDF8]"></i> Accutech Labels</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="activity" class="w-5 h-5 text-[#2563EB]"></i> 1Life Wellness</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="box" class="w-5 h-5 text-blue-600"></i> JR Manufacturing</span>
+        <span class="flex items-center gap-2 hover:text-[#2563EB] transition-colors"><i data-lucide="feather" class="w-5 h-5 text-indigo-600"></i> Book Pratha</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 10. TECHNICAL STACK / OUR DEVELOPMENT ARSENAL (EXACT DOTS & COMS) ================= -->
+  <section id="arsenal" class="py-12 md:py-24 relative bg-[#f8fafc]/60 border-t border-slate-100">
+    <div class="absolute bottom-1/4 left-1/3 w-[500px] h-[300px] bg-[#2563EB]/3 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+      
+      <div class="text-left space-y-4 mb-16 max-w-2xl">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// TECHNICAL STACK</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold font-heading text-slate-800 tracking-tight leading-tight">
+          Our Development Arsenal
+        </h2>
+        <p class="text-slate-500 text-sm md:text-base leading-relaxed">
+          Hover over any technical framework to reveal how we deploy it to optimize performance, scalability, and security.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        
+        <!-- Tech 1: React JS -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/react-js.png" class="h-10 w-auto object-contain" alt="React JS - User Interfaces" loading="lazy" width="256" height="256">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">React JS</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">User Interfaces</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-cyan-500/10 to-blue-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">React JS</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Client-side rendering, virtual DOM state machines, and micro-animations for immersive web portals.</p>
+          </div>
+        </div>
+
+        <!-- Tech 2: ASPX Core -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/asp-net-icon.png" class="h-10 w-auto object-contain" alt="ASPX Core - Enterprise Backend" loading="lazy" width="200" height="138">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">ASPX Core</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Enterprise Backend</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-purple-500/10 to-indigo-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">ASPX Core</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Secure, high-performance MVC framework for robust server-side application logic and web APIs.</p>
+          </div>
+        </div>
+
+        <!-- Tech 3: Node JS -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/node-logo-dark.svg" class="h-8 w-auto object-contain" alt="Node JS - Backend APIs" loading="lazy" width="267" height="80">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Node JS</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Backend APIs</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-green-500/10 to-emerald-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Node JS</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Asynchronous event-driven JavaScript runtimes designed for highly scalable socket servers.</p>
+          </div>
+        </div>
+
+        <!-- Tech 4: Flutter -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/flutter-icon.png" class="h-10 w-auto object-contain" alt="Flutter - Mobile App Development" loading="lazy" width="200" height="200">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Flutter</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Mobile App Development</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-cyan-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Flutter</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Compiled cross-platform mobile architectures delivering high performance at 120Hz.</p>
+          </div>
+        </div>
+
+        <!-- Tech 5: Figma -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/figma-ui-ux-developer.png" class="h-10 w-auto object-contain" alt="Figma - UI/UX & Prototyping" loading="lazy" width="200" height="200">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Figma</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">UI/UX & Prototyping</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-sky-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Figma</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Collaborative design platforms for interactive prototyping, high-fidelity wireframing, and custom design systems.</p>
+          </div>
+        </div>
+
+        <!-- Tech 6: WordPress -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/wordpress-logo.svg" class="h-10 w-10 object-contain" alt="WordPress - CMS & Custom Web" loading="lazy" width="40" height="40">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">WordPress</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">CMS & Web Platform</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-sky-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">E-Commerce & CMS</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">WordPress</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Custom theme engineering, high-conversion landing funnels, WooCommerce architecture, and sub-second enterprise CMS deployments.</p>
+          </div>
+        </div>
+
+        <!-- Tech 7: Shopify -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/shopify-logo.svg" class="h-10 w-10 object-contain" alt="Shopify - E-Commerce Engine" loading="lazy" width="40" height="40">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Shopify</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">E-Commerce Engine</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-emerald-500/10 to-teal-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">E-Commerce & Retail</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Shopify & Shopify Plus</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Bespoke Liquid storefronts, custom checkout apps, high-converting product pages, and headless Shopify commerce integrations.</p>
+          </div>
+        </div>
+
+        <!-- Tech 8: SEO & Digital Marketing -->
+        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+          <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
+            <div class="mb-3 transform transition-transform duration-500 ease-out">
+              <img src="./assets/seo.png" class="h-9 w-auto object-contain" alt="SEO & Digital Marketing - Growth & Visibility" loading="lazy" width="256" height="144">
+            </div>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">SEO & Digital Marketing</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Growth & Visibility</span>
+          </div>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-indigo-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
+            <div class="text-slate-800 font-bold font-heading text-sm mb-1">SEO & Digital Marketing</div>
+            <p class="text-slate-600 text-xs leading-relaxed">Strategic search engine optimization, analytics monitoring, and digital lead generation campaigns.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 11. FREE WEBSITE AUDIT CTA BANNER ================= -->
+  <section class="py-16 md:py-24 bg-[#0F172A] relative overflow-hidden text-white border-y border-slate-800">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_0px)] [background-size:40px_40px]"></div>
+    <div class="absolute -top-40 -right-40 w-96 h-96 bg-[#2563EB]/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-[#38BDF8]/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 md:px-12 text-center z-10">
+      
+      <div class="mb-12">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#38BDF8] uppercase block mb-3">// RISK-FREE STRATEGIC ASSESSMENT</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-white mb-4 leading-tight">
+          Get Your Website Audit Report for <span class="bg-gradient-to-r from-[#38BDF8] to-[#2563EB] bg-clip-text text-transparent underline decoration-[#38BDF8]/40 decoration-4 underline-offset-8">FREE</span>
+        </h2>
+        <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto">
+          Identify hidden technical debt, speed regressions, and keyword gaps bleeding your advertising budget. Receive a 15-page diagnostic roadmap in 24 hours — 100% Free.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-12 text-left">
+        
+        <div class="flex flex-col items-start p-5 rounded-2xl bg-white/5 backdrop-blur-sm border border-slate-800 hover:border-[#38BDF8]/40 hover:bg-white/10 transition-all duration-300">
+          <div class="w-11 h-11 rounded-xl bg-[#2563EB]/20 text-[#38BDF8] flex items-center justify-center mb-3">
+            <i data-lucide="search" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-white font-bold text-sm mb-1">SEO Analysis</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">Identify keyword and technical issues affecting rankings</p>
+        </div>
+
+        <div class="flex flex-col items-start p-5 rounded-2xl bg-white/5 backdrop-blur-sm border border-slate-800 hover:border-[#38BDF8]/40 hover:bg-white/10 transition-all duration-300">
+          <div class="w-11 h-11 rounded-xl bg-[#2563EB]/20 text-[#38BDF8] flex items-center justify-center mb-3">
+            <i data-lucide="zap" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-white font-bold text-sm mb-1">Speed Check</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">Sub-second Core Web Vitals across mobile and desktop</p>
+        </div>
+
+        <div class="flex flex-col items-start p-5 rounded-2xl bg-white/5 backdrop-blur-sm border border-slate-800 hover:border-[#38BDF8]/40 hover:bg-white/10 transition-all duration-300">
+          <div class="w-11 h-11 rounded-xl bg-[#2563EB]/20 text-[#38BDF8] flex items-center justify-center mb-3">
+            <i data-lucide="shield" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-white font-bold text-sm mb-1">Security Audit</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">Detect vulnerabilities, SSL issues, and server health</p>
+        </div>
+
+        <div class="flex flex-col items-start p-5 rounded-2xl bg-white/5 backdrop-blur-sm border border-slate-800 hover:border-[#38BDF8]/40 hover:bg-white/10 transition-all duration-300">
+          <div class="w-11 h-11 rounded-xl bg-[#2563EB]/20 text-[#38BDF8] flex items-center justify-center mb-3">
+            <i data-lucide="smartphone" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-white font-bold text-sm mb-1">Mobile UX Check</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">Optimize mobile touch points for higher conversion rates</p>
+        </div>
+
+        <div class="flex flex-col items-start p-5 rounded-2xl bg-white/5 backdrop-blur-sm border border-slate-800 hover:border-[#38BDF8]/40 hover:bg-white/10 transition-all duration-300">
+          <div class="w-11 h-11 rounded-xl bg-[#2563EB]/20 text-[#38BDF8] flex items-center justify-center mb-3">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-white font-bold text-sm mb-1">24-Hour Scope</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">Actionable technical roadmap delivered directly to you</p>
+        </div>
+
+      </div>
+
+      <div class="flex flex-col items-center gap-4">
+        <button onclick="openAuditModal()" class="inline-flex items-center gap-2 bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-bold text-base sm:text-lg px-8 py-4 rounded-full shadow-2xl shadow-blue-600/30 hover:shadow-blue-500/50 transition-all hover:-translate-y-0.5 cursor-pointer">
+          <span>Analyze My Website Now (₹25,000 Value FREE)</span>
+          <i data-lucide="arrow-right" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 12. CLIENT TESTIMONIALS SLIDER ================= -->
+  <section class="py-20 md:py-28 relative overflow-hidden bg-white">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+      
+      <div class="text-center space-y-3 mb-16 max-w-2xl mx-auto">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#38BDF8] uppercase">// CLIENT FEEDBACK</span>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
+          Trusted by Ambitious Brands
+        </h2>
+      </div>
+
+      <div class="relative max-w-3xl mx-auto">
+        <div class="rounded-2xl border border-slate-200 p-8 sm:p-12 text-left relative bg-white shadow-xl">
+          <i data-lucide="quote" class="w-12 h-12 text-[#2563EB]/10 absolute top-8 left-8"></i>
+          
+          <div class="relative z-10 pt-4">
+            <p id="testimonialQuote" class="text-slate-700 text-base md:text-xl italic font-normal leading-relaxed">
+              "Youthused completely transformed our online presence. Their engineering team rebuilt our website with blazing speed, and their Meta ad campaigns scaled our monthly revenue from ₹5 Lakhs to ₹38 Lakhs at a verified 4.8x ROAS."
+            </p>
+          </div>
+
+          <div class="mt-8 flex items-center justify-between pt-6 border-t border-slate-100">
+            <div>
+              <div id="testimonialAuthor" class="text-[#0F172A] font-bold font-heading text-base">Rohan Kapoor</div>
+              <div id="testimonialRole" class="text-xs text-slate-500">Founder, UrbanStyle India</div>
+            </div>
+            <span id="testimonialIndex" class="text-slate-400 font-mono text-xs">1 / 3</span>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center space-x-4 mt-8">
+          <button onclick="prevTestimonial()" class="p-3 rounded-full border border-slate-200 bg-white hover:bg-slate-50 hover:border-slate-300 text-slate-800 transition-all shadow-sm">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <div class="flex space-x-1.5">
+            <button onclick="setTestimonial(0)" id="t-dot-0" class="h-2 rounded-full transition-all duration-300 w-6 bg-[#2563EB]"></button>
+            <button onclick="setTestimonial(1)" id="t-dot-1" class="h-2 rounded-full transition-all duration-300 w-2 bg-slate-200"></button>
+            <button onclick="setTestimonial(2)" id="t-dot-2" class="h-2 rounded-full transition-all duration-300 w-2 bg-slate-200"></button>
+          </div>
+          <button onclick="nextTestimonial()" class="p-3 rounded-full border border-slate-200 bg-white hover:bg-slate-50 hover:border-slate-300 text-slate-800 transition-all shadow-sm">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 13. CONTACT & LEAD FORM ================= -->
+  <section id="contact" class="py-20 md:py-28 relative bg-[#f8fafc] border-t border-slate-200/80 overflow-hidden">
+    <!-- Ambient Background Lighting Orbs -->
+    <div class="absolute top-0 right-1/4 w-[500px] h-[400px] bg-blue-500/5 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+    <div class="absolute bottom-0 left-1/4 w-[500px] h-[400px] bg-sky-500/5 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        
+        <!-- Left Column: Agency Contact Info & Roadmap Guarantee -->
+        <div class="lg:col-span-5 space-y-6 text-left">
+          
+          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200/60 text-[#2563EB] text-xs font-mono font-bold tracking-widest uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#2563EB] animate-ping"></span>
+            <span>// LET'S CONNECT</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-[1.15]">
+            Ready to Build Your <span class="bg-gradient-to-r from-[#2563EB] to-[#38BDF8] bg-clip-text text-transparent">Digital Growth Engine?</span>
+          </h2>
+          
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Partner with India’s elite digital engineering & growth agency. Submit your project requirements to receive a comprehensive technical scope, architectural review, and 90-day execution blueprint within 24 hours.
+          </p>
+
+          <!-- Live WhatsApp Support Card -->
+          <div class="p-5 rounded-2xl bg-gradient-to-br from-emerald-500/10 via-emerald-50 to-white border border-emerald-200/90 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 transition-all hover:border-emerald-300">
+            <div class="flex items-center space-x-3.5">
+              <div class="relative flex-shrink-0">
+                <div class="w-11 h-11 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow-md shadow-emerald-600/20">
+                  <i data-lucide="message-circle" class="w-6 h-6"></i>
+                </div>
+                <span class="absolute -top-1 -right-1 w-3 h-3 bg-emerald-400 border-2 border-white rounded-full"></span>
+              </div>
+              <div>
+                <div class="flex items-center space-x-2">
+                  <span class="text-xs font-bold font-heading text-emerald-950 uppercase tracking-wide">Live WhatsApp Desk</span>
+                  <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">Average response time: &lt; 15 minutes</p>
+              </div>
+            </div>
+            <a href="https://wa.me/919876543210?text=Hello%20Youthused%20Team,%20I%20would%20like%20to%20discuss%20a%20project" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 px-4 py-2.5 rounded-xl transition-all shadow-md shadow-emerald-600/20 active:scale-95 flex-shrink-0">
+              <span>Chat on WhatsApp</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <!-- Contact Channels List -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex items-center space-x-3 text-slate-800">
+                <div class="w-8 h-8 rounded-lg bg-blue-50 text-[#2563EB] flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                </div>
+                <div class="overflow-hidden">
+                  <span class="block text-[11px] font-bold uppercase text-slate-400 font-mono">Email Us</span>
+                  <a href="mailto:contact@youthused.com" class="text-xs font-semibold text-slate-700 hover:text-[#2563EB] truncate block transition-colors">contact@youthused.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex items-center space-x-3 text-slate-800">
+                <div class="w-8 h-8 rounded-lg bg-sky-50 text-[#38BDF8] flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                </div>
+                <div class="overflow-hidden">
+                  <span class="block text-[11px] font-bold uppercase text-slate-400 font-mono">Direct Call</span>
+                  <a href="tel:+919876543210" class="text-xs font-semibold text-slate-700 hover:text-[#38BDF8] truncate block transition-colors">+91 98765 43210</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Step What Happens Next Card -->
+          <div class="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm space-y-4">
+            <h4 class="text-xs font-bold font-mono tracking-widest text-[#0F172A] uppercase">// What Happens After You Submit:</h4>
+            
+            <div class="space-y-3.5 text-xs text-slate-600">
+              <div class="flex items-start space-x-3">
+                <span class="w-6 h-6 rounded-full bg-blue-50 text-[#2563EB] border border-blue-200 font-mono font-bold flex items-center justify-center text-[10px] flex-shrink-0 mt-0.5">01</span>
+                <div>
+                  <strong class="text-slate-800 font-semibold block">Confidential Audit (Under 4 Hours)</strong>
+                  Our technical pod reviews your business model, competitors, and stack.
+                </div>
+              </div>
+
+              <div class="flex items-start space-x-3">
+                <span class="w-6 h-6 rounded-full bg-sky-50 text-[#38BDF8] border border-sky-200 font-mono font-bold flex items-center justify-center text-[10px] flex-shrink-0 mt-0.5">02</span>
+                <div>
+                  <strong class="text-slate-800 font-semibold block">Strategic Discovery Call</strong>
+                  A focused 30-minute session with our tech lead and marketing strategist.
+                </div>
+              </div>
+
+              <div class="flex items-start space-x-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 border border-emerald-200 font-mono font-bold flex items-center justify-center text-[10px] flex-shrink-0 mt-0.5">03</span>
+                <div>
+                  <strong class="text-slate-800 font-semibold block">Fixed Blueprint & Transparent Scope</strong>
+                  Deliverable milestones with defined timelines and zero hidden fees.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="flex flex-wrap items-center gap-4 pt-1 text-slate-500 text-xs">
+            <div class="flex items-center space-x-1.5">
+              <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+              <span>Strict 100% NDA Protection</span>
+            </div>
+            <div class="flex items-center space-x-1.5">
+              <i data-lucide="star" class="w-4 h-4 text-amber-500 fill-amber-500"></i>
+              <span>4.9/5 Rating (150+ Brands)</span>
+            </div>
+            <div class="flex items-center space-x-1.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-blue-600"></i>
+              <span>Serving Clients Across India</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Multi-Option Lead Form -->
+        <div class="lg:col-span-7">
+          
+          <!-- Main Form Card -->
+          <div id="projectFormCard" class="bg-white rounded-3xl border border-slate-200/90 shadow-2xl shadow-slate-200/60 p-6 sm:p-10 relative overflow-hidden transition-all duration-300 text-left">
+            <!-- Top Gradient Accent Line -->
+            <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-[#1D4ED8]"></div>
+
+            <div class="mb-7">
+              <div class="flex items-center justify-between">
+                <h3 class="text-2xl font-extrabold font-heading text-[#0F172A] tracking-tight">Project Inquiry & Free Audit</h3>
+                <span class="hidden sm:inline-flex items-center space-x-1.5 text-[11px] font-mono font-bold px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                  <span>Slots Available This Week</span>
+                </span>
+              </div>
+              <p class="text-slate-500 text-xs sm:text-sm mt-1.5">Tell us about your requirements to receive a bespoke technical proposal & ROI projection.</p>
+            </div>
+
+            <form id="projectForm" class="space-y-6" onsubmit="handleFormSubmit(event)">
+              
+              <!-- 1. Interactive Services Selection Badges -->
+              <div>
+                <label class="block text-xs font-bold font-mono uppercase text-slate-700 tracking-wider mb-2.5">
+                  1. Services Needed (Select all that apply) *
+                </label>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-medium">
+                  
+                  <!-- Service 1: Web Dev -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-[#2563EB] bg-blue-50/90 text-[#2563EB] ring-1 ring-[#2563EB]/20 shadow-sm transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">💻</span>
+                      <span class="font-semibold text-slate-800">Web Design & Full-Stack</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-[#2563EB] bg-[#2563EB] flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3]"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Web Design & Full-Stack" checked class="hidden">
+                  </button>
+
+                  <!-- Service 2: Mobile Apps -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">📱</span>
+                      <span class="font-semibold text-slate-800">Mobile Apps (iOS & Android)</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Mobile Apps (iOS & Android)" class="hidden">
+                  </button>
+
+                  <!-- Service 3: Performance Marketing -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-[#2563EB] bg-blue-50/90 text-[#2563EB] ring-1 ring-[#2563EB]/20 shadow-sm transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">🚀</span>
+                      <span class="font-semibold text-slate-800">Meta Ads & Google PPC</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-[#2563EB] bg-[#2563EB] flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3]"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Meta Ads & Google PPC" checked class="hidden">
+                  </button>
+
+                  <!-- Service 4: High-Intent SEO -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-[#2563EB] bg-blue-50/90 text-[#2563EB] ring-1 ring-[#2563EB]/20 shadow-sm transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">🔍</span>
+                      <span class="font-semibold text-slate-800">Technical SEO & Rankings</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-[#2563EB] bg-[#2563EB] flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3]"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Technical SEO & Rankings" checked class="hidden">
+                  </button>
+
+                  <!-- Service 5: UI/UX & Brand Design -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">🎨</span>
+                      <span class="font-semibold text-slate-800">UI/UX & Brand Identity</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="UI/UX & Brand Identity" class="hidden">
+                  </button>
+
+                  <!-- Service 6: Cloud Hosting & Support -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">☁️</span>
+                      <span class="font-semibold text-slate-800">Cloud Hosting & DevOps</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Cloud Hosting & DevOps" class="hidden">
+                  </button>
+
+                </div>
+              </div>
+
+              <!-- 2. Interactive Budget Range Selector -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="block text-xs font-bold font-mono uppercase text-slate-700 tracking-wider">
+                    2. Expected Project Budget (₹ INR)
+                  </label>
+                  <span class="text-[11px] text-slate-400 font-mono">Select Range</span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-semibold">
+                  <button type="button" onclick="selectFormBudget(this, 'Under ₹50,000')" class="budget-pill py-2.5 px-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 transition-all cursor-pointer text-center">
+                    Under ₹50k
+                  </button>
+                  <button type="button" onclick="selectFormBudget(this, '₹50,000 - ₹2,00,000')" class="budget-pill py-2.5 px-3 rounded-xl border border-slate-900 bg-slate-900 text-white shadow-sm transition-all cursor-pointer text-center">
+                    ₹50k - ₹2L
+                  </button>
+                  <button type="button" onclick="selectFormBudget(this, '₹2,00,000 - ₹5,00,000')" class="budget-pill py-2.5 px-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 transition-all cursor-pointer text-center">
+                    ₹2L - ₹5L
+                  </button>
+                  <button type="button" onclick="selectFormBudget(this, '₹5,00,000+')" class="budget-pill py-2.5 px-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 transition-all cursor-pointer text-center">
+                    ₹5 Lakhs+
+                  </button>
+                </div>
+                <input type="hidden" id="projectBudget" name="projectBudget" value="₹50,000 - ₹2,00,000">
+              </div>
+
+              <!-- 3. Target Timeline Selector -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="block text-xs font-bold font-mono uppercase text-slate-700 tracking-wider">
+                    3. Target Timeline
+                  </label>
+                  <span class="text-[11px] text-slate-400 font-mono">Delivery Goal</span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-semibold">
+                  <button type="button" onclick="selectFormTimeline(this, 'Urgent (< 1 Month)')" class="timeline-pill py-2.5 px-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 transition-all cursor-pointer text-center">
+                    ⚡ Urgent (&lt; 1 Mo)
+                  </button>
+                  <button type="button" onclick="selectFormTimeline(this, '1 - 3 Months')" class="timeline-pill py-2.5 px-3 rounded-xl border border-[#38BDF8] bg-[#38BDF8] text-white shadow-sm transition-all cursor-pointer text-center">
+                    📅 1 - 3 Months
+                  </button>
+                  <button type="button" onclick="selectFormTimeline(this, '3 - 6 Months')" class="timeline-pill py-2.5 px-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 transition-all cursor-pointer text-center">
+                    🚀 3 - 6 Months
+                  </button>
+                  <button type="button" onclick="selectFormTimeline(this, 'Ongoing Growth')" class="timeline-pill py-2.5 px-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 transition-all cursor-pointer text-center">
+                    🔄 Ongoing Retainer
+                  </button>
+                </div>
+                <input type="hidden" id="projectTimeline" name="projectTimeline" value="1 - 3 Months">
+              </div>
+
+              <!-- 4. Contact Details Input Grid -->
+              <div class="space-y-4 pt-1">
+                <label class="block text-xs font-bold font-mono uppercase text-slate-700 tracking-wider">
+                  4. Your Contact Details *
+                </label>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <!-- Name Input -->
+                  <div class="relative">
+                    <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Your Full Name *</label>
+                    <div class="relative flex items-center">
+                      <span class="absolute left-3.5 text-slate-400 pointer-events-none">
+                        <i data-lucide="user" class="w-4 h-4"></i>
+                      </span>
+                      <input id="formName" type="text" required placeholder="e.g. Rahul Sharma" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50/80 hover:bg-white focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] text-sm text-[#0F172A] transition-all">
+                    </div>
+                  </div>
+
+                  <!-- Email Input -->
+                  <div class="relative">
+                    <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Business Email *</label>
+                    <div class="relative flex items-center">
+                      <span class="absolute left-3.5 text-slate-400 pointer-events-none">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                      </span>
+                      <input id="formEmail" type="email" required placeholder="rahul@company.com" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50/80 hover:bg-white focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] text-sm text-[#0F172A] transition-all">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <!-- Phone / WhatsApp Input -->
+                  <div class="relative">
+                    <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">WhatsApp / Phone *</label>
+                    <div class="relative flex items-center">
+                      <span class="absolute left-3.5 text-slate-400 pointer-events-none flex items-center space-x-1">
+                        <span class="text-xs font-bold text-slate-600 font-mono">+91</span>
+                      </span>
+                      <input id="formPhone" type="tel" required placeholder="98765 43210" class="w-full pl-14 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50/80 hover:bg-white focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] text-sm text-[#0F172A] transition-all">
+                    </div>
+                  </div>
+
+                  <!-- Website URL Input -->
+                  <div class="relative">
+                    <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Current Website / Brand (Optional)</label>
+                    <div class="relative flex items-center">
+                      <span class="absolute left-3.5 text-slate-400 pointer-events-none">
+                        <i data-lucide="globe" class="w-4 h-4"></i>
+                      </span>
+                      <input id="formWebsite" type="url" placeholder="https://yourbrand.com" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50/80 hover:bg-white focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] text-sm text-[#0F172A] transition-all">
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- 5. Project Brief Details -->
+              <div>
+                <label class="block text-xs font-bold font-mono uppercase text-slate-700 tracking-wider mb-1.5">
+                  5. Project Details & Goals
+                </label>
+                <div class="relative">
+                  <textarea id="formMessage" rows="3" placeholder="Tell us about your brand vision, target metrics, core deliverables, or any reference websites you admire..." class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/80 hover:bg-white focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/30 focus:border-[#2563EB] text-sm text-[#0F172A] transition-all"></textarea>
+                </div>
+                <div class="flex items-center justify-between text-[11px] text-slate-400 mt-1">
+                  <span>💡 Pro Tip: Mentioning key milestones helps us prepare a faster, more accurate quote.</span>
+                </div>
+              </div>
+
+              <!-- Submit CTA Button -->
+              <div class="pt-2">
+                <button id="submitBtn" type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-[#2563EB] bg-[length:200%_auto] hover:bg-right hover:shadow-2xl hover:shadow-blue-600/25 text-white font-bold text-sm sm:text-base shadow-xl shadow-blue-600/25 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 flex items-center justify-center space-x-3 cursor-pointer">
+                  <span id="submitBtnText">Submit Project Brief & Get Free Strategy Deck</span>
+                  <i id="submitBtnIcon" data-lucide="arrow-right" class="w-5 h-5 transition-transform group-hover:translate-x-1"></i>
+                  <div id="submitBtnSpinner" class="hidden animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent"></div>
+                </button>
+              </div>
+
+              <!-- Privacy & Security Guarantee -->
+              <div class="flex items-center justify-center space-x-2 text-[11px] text-slate-400 text-center pt-1">
+                <i data-lucide="lock" class="w-3.5 h-3.5 text-emerald-600"></i>
+                <span>100% Confidential under bilateral NDA. No unsolicited spam guaranteed.</span>
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Dynamic Success Celebration Card -->
+          <div id="formSuccessCard" class="hidden bg-white rounded-3xl border border-emerald-200 shadow-2xl p-8 sm:p-12 text-center space-y-6 relative overflow-hidden transition-all duration-500">
+            <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-emerald-500 via-teal-500 to-emerald-500"></div>
+
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-inner ring-8 ring-emerald-50">
+              <i data-lucide="check-circle-2" class="w-10 h-10 stroke-[2.5]"></i>
+            </div>
+
+            <div class="space-y-2">
+              <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-mono font-bold">
+                <span>Inquiry Registered</span>
+                <span id="successInquiryId" class="text-emerald-900 bg-white px-2 py-0.5 rounded shadow-xs">#YU-4819</span>
+              </div>
+              <h3 class="text-2xl sm:text-3xl font-extrabold font-heading text-[#0F172A] tracking-tight">
+                Project Brief Received, <span id="successUserName" class="text-emerald-600">Partner</span>!
+              </h3>
+              <p class="text-slate-600 text-sm max-w-md mx-auto leading-relaxed">
+                Our Senior Technical Architect and Media Buying Director have received your scope. We are preparing a bespoke 90-day execution blueprint for your business.
+              </p>
+            </div>
+
+            <!-- Submission Summary Recap -->
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-left text-xs space-y-2.5 max-w-md mx-auto">
+              <div class="flex justify-between items-center py-1 border-b border-slate-200/60">
+                <span class="text-slate-400 font-mono uppercase">Scope:</span>
+                <span id="successServices" class="font-semibold text-slate-800 text-right">Web Development</span>
+              </div>
+              <div class="flex justify-between items-center py-1 border-b border-slate-200/60">
+                <span class="text-slate-400 font-mono uppercase">Budget Bracket:</span>
+                <span id="successBudget" class="font-semibold text-slate-800 text-right">₹50,000 - ₹2,00,000</span>
+              </div>
+              <div class="flex justify-between items-center py-1">
+                <span class="text-slate-400 font-mono uppercase">Turnaround Time:</span>
+                <span class="font-bold text-emerald-600 flex items-center gap-1">
+                  <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                  <span>Within 2 to 4 Hours</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Instant WhatsApp Connection Button -->
+            <div class="space-y-3 pt-2 max-w-md mx-auto">
+              <a id="successWhatsAppBtn" href="https://wa.me/919876543210" target="_blank" class="w-full py-3.5 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-xl shadow-emerald-600/25 flex items-center justify-center space-x-2 transition-all active:scale-95">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <span>Connect on WhatsApp Instantly</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+
+              <button onclick="resetProjectForm()" class="text-xs font-semibold text-slate-400 hover:text-slate-600 transition-colors cursor-pointer">
+                ← Submit Another Project Inquiry
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 14. DEEP DARK TECH FOOTER ================= -->
+  <footer class="relative overflow-hidden bg-[#0F172A] pt-16 pb-10 text-slate-400">
+    <div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-blue-500/30 via-sky-500/50 to-blue-500/30"></div>
+
+    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 md:px-12 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 pb-12 border-b border-slate-800">
+      
+      <div class="space-y-4 lg:col-span-3">
+        <a href="#home" class="inline-block brightness-110">
+          <img 
+            src="./assets/logo.png" 
+            alt="Youthused" 
+            class="h-14 md:h-16 w-auto object-contain"
+          />
+        </a>
+        <p class="text-xs text-slate-400 leading-relaxed max-w-xs">
+          Youthused is a premier digital technology & performance marketing agency delivering custom web design, mobile apps, and high-ROI growth systems across India.
+        </p>
+
+        <div class="mt-6 space-y-3 text-xs sm:text-sm">
+          <div class="flex items-center space-x-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#2563EB]"></i>
+            <a href="mailto:contact@youthused.com" class="text-slate-300 hover:text-[#2563EB] transition-colors">contact@youthused.com</a>
+          </div>
+          <div class="flex items-center space-x-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-[#2563EB]"></i>
+            <a href="tel:+919876543210" class="text-slate-300 hover:text-[#2563EB] transition-colors">+91 98765 43210</a>
+          </div>
+          <div class="flex items-start space-x-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#2563EB] mt-0.5"></i>
+            <span class="text-slate-300">Corporate Operations: Serving Clients Across India</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-4 text-left lg:col-span-3">
+        <p class="font-heading text-sm font-bold tracking-wider text-slate-100 uppercase">Quick Links</p>
+        <ul class="space-y-2 text-xs sm:text-sm">
+          <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+          <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Core Services</a></li>
+          <li><a href="#work" class="hover:text-white transition-colors">Our Work / Portfolio</a></li>
+          <li><a href="#process" class="hover:text-white transition-colors">Operational Playbook</a></li>
+          <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
+          <li><a href="https://wa.me/919876543210" target="_blank" class="hover:text-white transition-colors text-emerald-400">Direct WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4 text-left lg:col-span-3">
+        <div>
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Website Design</p>
+          <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">Custom Web Design</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Ecommerce Store Design</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Shopify & Headless APIs</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">WordPress Development</a></li>
+          </ul>
+        </div>
+        <div class="pt-2">
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Mobile Apps</p>
+          <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">Android Mobile Apps</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">iOS Mobile Apps</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Flutter Cross-Platform Apps</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="space-y-4 text-left lg:col-span-3">
+        <div>
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Web Hosting</p>
+          <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">High-Speed Cloud SSD Hosting</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Dedicated Enterprise Servers</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">SSL & Security Certificates</a></li>
+          </ul>
+        </div>
+        <div class="pt-2">
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Digital Marketing</p>
+          <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">High-Intent Organic SEO</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Meta & Instagram Ad Scaling</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Google Ads / PPC Campaigns</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="mx-auto mt-8 flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:px-12 text-xs text-slate-500 md:flex-row">
+      <div>
+        &copy; 2026 Youthused Digital Agency. All rights reserved. Pan-India Operations.
+      </div>
+      <div class="flex space-x-6">
+        <a href="./sitemap.xml" class="hover:text-slate-300">XML Sitemap</a>
+        <a href="./robots.txt" class="hover:text-slate-300">Robots.txt</a>
+        <a href="#" class="hover:text-slate-300">Privacy Policy</a>
+        <a href="#" class="hover:text-slate-300">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= 15. FLOATING WHATSAPP BUTTON ================= -->
+  <div class="fixed bottom-6 right-6 z-[999] flex items-center gap-3">
+    <a href="https://wa.me/919876543210?text=Hello%20Youthused,%20I%20want%20to%20get%20started%20with%20my%20website" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="relative flex items-center justify-center w-14 h-14 rounded-full bg-gradient-to-tr from-[#128C7E] to-[#25D366] text-white shadow-xl shadow-emerald-500/30 hover:scale-105 transition-all">
+      <span class="absolute -inset-1 rounded-full bg-emerald-500/30 animate-ping opacity-75 pointer-events-none"></span>
+      <span class="absolute -inset-2 rounded-full bg-emerald-400/10 animate-pulse pointer-events-none"></span>
+      <i data-lucide="message-circle" class="w-7 h-7 relative z-10 fill-current"></i>
+    </a>
+  </div>
+
+  <!-- ================= 16. FREE AUDIT REPORT MODAL ================= -->
+  <div id="auditModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl p-6 sm:p-8 max-w-lg w-full max-h-[92vh] overflow-y-auto shadow-2xl relative border border-slate-100">
+      <button onclick="closeAuditModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <div class="text-left mb-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-[#2563EB] text-xs font-bold uppercase mb-2">
+          <span>🎯 Free Performance & SEO Audit</span>
+        </div>
+        <h3 class="text-2xl font-bold font-heading text-[#0F172A]">
+          Request Your Website Audit
+        </h3>
+        <p class="text-slate-500 text-xs mt-1">
+          Our engineering & SEO team will run technical crawls, speed checks, and security analyses for your site.
+        </p>
+      </div>
+
+      <form class="space-y-4" onsubmit="handleAuditSubmit(event)">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Website URL *</label>
+          <input type="url" required placeholder="https://yourwebsite.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Your Name *</label>
+          <input type="text" required placeholder="e.g. Amit Patel" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">WhatsApp Phone Number *</label>
+          <input type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Work Email</label>
+          <input type="email" placeholder="amit@company.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]">
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-bold text-sm tracking-wider uppercase shadow-lg shadow-blue-600/25 transition-all flex items-center justify-center gap-2">
+          <span>Generate Free Audit Report</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </form>
+
+      <div id="modalAuditSuccess" class="hidden mt-4 p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs text-center">
+        ✓ Audit request received! Your comprehensive report will be prepared and sent within 24 hours.
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SCRIPTS & MOTION CONTROLLERS ================= -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // 1. HEADER SCROLL MOTION (DOTS & COMS FLOATING ISLAND PILL NAVBAR)
+    const topBar = document.getElementById('topBar');
+    const navWrapper = document.getElementById('navWrapper');
+    const navBarCard = document.getElementById('navBarCard');
+    const navAccentLine = document.getElementById('navAccentLine');
+    const headerLogo = document.getElementById('headerLogo');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        // Scrolled down state: Collapse topbar & transform into floating pill
+        topBar.classList.add('max-h-0', 'opacity-0', '-translate-y-full');
+        topBar.classList.remove('h-[38px]', 'opacity-100');
+        
+        navWrapper.classList.remove('w-full', 'px-0', 'pt-0');
+        navWrapper.classList.add('max-w-6xl', 'mx-auto', 'px-4', 'pt-3');
+
+        navBarCard.classList.remove('rounded-none', 'border-x-0', 'shadow-sm', 'py-3.5', 'px-6', 'md:px-12');
+        navBarCard.classList.add('rounded-full', 'border-slate-200/90', 'shadow-pill', 'bg-white/95', 'backdrop-blur-md', 'py-2', 'px-6', 'md:px-8', 'floating-header-glow');
+
+        navAccentLine.classList.add('opacity-0');
+        headerLogo.classList.remove('md:h-14');
+        headerLogo.classList.add('h-10', 'md:h-11');
+      } else {
+        // At top state: Restore full width and top bar
+        topBar.classList.remove('max-h-0', 'opacity-0', '-translate-y-full');
+        topBar.classList.add('h-[38px]', 'opacity-100');
+
+        navWrapper.classList.add('w-full', 'px-0', 'pt-0');
+        navWrapper.classList.remove('max-w-6xl', 'mx-auto', 'px-4', 'pt-3');
+
+        navBarCard.classList.add('rounded-none', 'border-x-0', 'shadow-sm', 'py-3.5', 'px-6', 'md:px-12');
+        navBarCard.classList.remove('rounded-full', 'border-slate-200/90', 'shadow-pill', 'bg-white/95', 'backdrop-blur-md', 'py-2', 'px-6', 'md:px-8', 'floating-header-glow');
+
+        navAccentLine.classList.remove('opacity-0');
+        headerLogo.classList.add('md:h-14');
+        headerLogo.classList.remove('h-10', 'md:h-11');
+      }
+    }, { passive: true });
+
+    // 2. MOBILE MENU TOGGLE (WITH ICON TOGGLE & OUTSIDE CLICK)
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          mobileMenuBtn.innerHTML = '<i data-lucide="x" class="w-5 h-5"></i>';
+        } else {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.innerHTML = '<i data-lucide="menu" class="w-5 h-5"></i>';
+        }
+        if (window.lucide) lucide.createIcons();
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.innerHTML = '<i data-lucide="menu" class="w-5 h-5"></i>';
+          if (window.lucide) lucide.createIcons();
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+          if (!mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.innerHTML = '<i data-lucide="menu" class="w-5 h-5"></i>';
+            if (window.lucide) lucide.createIcons();
+          }
+        }
+      });
+    }
+
+    // 3. INTERACTIVE 3D HERO MOUSE-TRACKING TILT
+    const hero3DContainer = document.getElementById('hero3DContainer');
+    const hero3DCard = document.getElementById('hero3DCard');
+    if (hero3DContainer && hero3DCard) {
+      hero3DContainer.addEventListener('mousemove', (e) => {
+        const rect = hero3DContainer.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+        const rotateX = -(y / rect.height) * 18;
+        const rotateY = (x / rect.width) * 18;
+        hero3DCard.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+      });
+      hero3DContainer.addEventListener('mouseleave', () => {
+        hero3DCard.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      });
+    }
+
+    // 4. INTERACTIVE GLOBAL BACKGROUND PARTICLES CONSTELLATION (MATCHING DOTS & COMS)
+    const bgCanvas = document.getElementById('bgCanvas');
+    if (bgCanvas) {
+      const bgCtx = bgCanvas.getContext('2d');
+      let bgWidth = bgCanvas.width = window.innerWidth;
+      let bgHeight = bgCanvas.height = window.innerHeight;
+      let bgAnimId;
+      let particles = [];
+      const mouse = { x: null, y: null, radius: 150 };
+
+      const resizeBg = () => {
+        bgWidth = bgCanvas.width = window.innerWidth;
+        bgHeight = bgCanvas.height = window.innerHeight;
+        initParticles();
+      };
+
+      class ParticleNode {
+        constructor(x, y) {
+          this.x = x;
+          this.y = y;
+          this.baseX = x;
+          this.baseY = y;
+          this.size = Math.random() * 2 + 1;
+          this.vx = (Math.random() - 0.5) * 0.4;
+          this.vy = (Math.random() - 0.5) * 0.4;
+          this.color = Math.random() > 0.8 ? '#38BDF8' : '#2563EB';
+        }
+        draw() {
+          bgCtx.beginPath();
+          bgCtx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+          bgCtx.fillStyle = this.color;
+          bgCtx.fill();
+        }
+        update() {
+          this.x += this.vx;
+          this.y += this.vy;
+          if (this.x < 0 || this.x > bgWidth) this.vx = -this.vx;
+          if (this.y < 0 || this.y > bgHeight) this.vy = -this.vy;
+
+          if (mouse.x !== null && mouse.y !== null) {
+            const dx = mouse.x - this.x;
+            const dy = mouse.y - this.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < mouse.radius) {
+              const ratio = (mouse.radius - dist) / mouse.radius;
+              const forceX = (dx / dist) * ratio * 5;
+              const forceY = (dy / dist) * ratio * 5;
+              this.x -= forceX;
+              this.y -= forceY;
+            }
+          }
+        }
+      }
+
+      const initParticles = () => {
+        particles = [];
+        const count = window.innerWidth < 768 ? 20 : 36;
+        for (let i = 0; i < count; i++) {
+          particles.push(new ParticleNode(Math.random() * bgWidth, Math.random() * bgHeight));
+        }
+      };
+
+      const drawLines = () => {
+        bgCtx.beginPath();
+        bgCtx.strokeStyle = 'rgba(37, 99, 235, 0.08)';
+        bgCtx.lineWidth = 0.5;
+        for (let i = 0; i < particles.length; i++) {
+          for (let j = i + 1; j < particles.length; j++) {
+            const p1 = particles[i];
+            const p2 = particles[j];
+            const dx = p1.x - p2.x;
+            const dy = p1.y - p2.y;
+            if (Math.abs(dx) <= 100 && Math.abs(dy) <= 100) {
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < 100) {
+                bgCtx.moveTo(p1.x, p1.y);
+                bgCtx.lineTo(p2.x, p2.y);
+              }
+            }
+          }
+        }
+        bgCtx.stroke();
+      };
+
+      let isBgVisible = true;
+      const bgLoop = () => {
+        if (isBgVisible) {
+          bgCtx.clearRect(0, 0, bgWidth, bgHeight);
+          for (let i = 0; i < particles.length; i++) {
+            particles[i].update();
+            particles[i].draw();
+          }
+          drawLines();
+          bgAnimId = requestAnimationFrame(bgLoop);
+        }
+      };
+
+      document.addEventListener('visibilitychange', () => {
+        isBgVisible = document.visibilityState === 'visible';
+        if (isBgVisible) {
+          cancelAnimationFrame(bgAnimId);
+          bgAnimId = requestAnimationFrame(bgLoop);
+        }
+      });
+
+      window.addEventListener('resize', resizeBg);
+      window.addEventListener('mousemove', (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+      });
+      window.addEventListener('mouseleave', () => {
+        mouse.x = null;
+        mouse.y = null;
+      });
+
+      resizeBg();
+      setTimeout(() => { bgLoop(); }, 60);
+    }
+
+    // 5. HERO 3D PERSPECTIVE WIREFRAME UNDULATING WAVE CANVAS (EXACT DOTS & COMS LOGIC)
+    const heroWaveCanvas = document.getElementById('heroWaveCanvas');
+    if (heroWaveCanvas) {
+      const hCtx = heroWaveCanvas.getContext('2d');
+      const resizeHeroWave = () => {
+        const parent = heroWaveCanvas.parentElement;
+        heroWaveCanvas.width = parent ? parent.clientWidth : window.innerWidth;
+        heroWaveCanvas.height = parent ? parent.clientHeight : window.innerHeight;
+      };
+      resizeHeroWave();
+
+      let targetPitch = -0.28, targetYaw = 0;
+      let currentPitch = -0.28, currentYaw = 0;
+      const smoothFactor = 0.055;
+      let ripples = [];
+      let lastScrollY = window.scrollY;
+
+      const onHeroMouseMove = (e) => {
+        const rect = heroWaveCanvas.getBoundingClientRect();
+        const nx = ((e.clientX - rect.left) / heroWaveCanvas.width - 0.5) * 2;
+        const ny = ((e.clientY - rect.top) / heroWaveCanvas.height - 0.5) * 2;
+        targetYaw = nx * 0.22;
+        targetPitch = -0.28 - ny * 0.14;
+      };
+
+      const onHeroScroll = () => {
+        const delta = window.scrollY - lastScrollY;
+        lastScrollY = window.scrollY;
+        ripples.push({
+          t: 0,
+          speed: 0.018 + Math.random() * 0.012,
+          amplitude: Math.min(Math.abs(delta) * 2.2, 55),
+          direction: delta > 0 ? 1 : -1
+        });
+        if (ripples.length > 6) ripples.splice(0, ripples.length - 6);
+      };
+
+      window.addEventListener('mousemove', onHeroMouseMove, { passive: true });
+      window.addEventListener('scroll', onHeroScroll, { passive: true });
+      window.addEventListener('resize', resizeHeroWave);
+
+      const project3D = (x, y, z, width, height) => {
+        const cosYaw = Math.cos(currentYaw);
+        const sinYaw = Math.sin(currentYaw);
+        const cosPitch = Math.cos(currentPitch);
+        const sinPitch = Math.sin(currentPitch);
+
+        const rotX = x * cosYaw + z * sinYaw;
+        const tempZ = -x * sinYaw + z * cosYaw;
+        const rotY = y * cosPitch - tempZ * sinPitch;
+        const depth = 800 + (y * sinPitch + tempZ * cosPitch) + 600;
+        const fovScale = 800 / Math.max(depth, 0.1);
+
+        return {
+          sx: width / 2 + rotX * fovScale,
+          sy: height / 2 + rotY * fovScale
+        };
+      };
+
+      let animTime = 0;
+      let heroAnimId;
+      let isHeroVisible = true;
+
+      const renderHeroWave = () => {
+        if (!isHeroVisible) return;
+
+        currentPitch += (targetPitch - currentPitch) * smoothFactor;
+        currentYaw += (targetYaw - currentYaw) * smoothFactor;
+
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          ripples[i].t += ripples[i].speed;
+          if (ripples[i].t > 1.6) ripples.splice(i, 1);
+        }
+
+        const w = heroWaveCanvas.width;
+        const h = heroWaveCanvas.height;
+        hCtx.clearRect(0, 0, w, h);
+        hCtx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+        hCtx.lineWidth = 1;
+
+        const cols = Math.ceil(w / 72) + 12;
+        const rows = Math.ceil(h / 72) + 12;
+        const grid = [];
+
+        for (let r = 0; r <= rows; r++) {
+          grid[r] = [];
+          for (let c = 0; c <= cols; c++) {
+            const posX = (c - cols / 2) * 72;
+            const posY = (r - rows / 2) * 72;
+            const posZ = Math.sin(c * 0.38 + animTime) * Math.cos(r * 0.42 + animTime * 0.7) * 16 + Math.sin(r * 0.3 - animTime * 0.5) * 8;
+            let rippleOffset = 0;
+            for (const rip of ripples) {
+              const normC = c / cols;
+              const normR = r / rows;
+              const distFromWave = normC - rip.t * 1.1;
+              const gaussian = Math.exp(-distFromWave * distFromWave * 28);
+              const modulation = Math.sin(normR * Math.PI * 2.5 + rip.t * 6) * 0.5;
+              rippleOffset += gaussian * rip.amplitude * (1 + modulation) * rip.direction;
+            }
+            grid[r][c] = project3D(posX, posY, posZ + rippleOffset, w, h);
+          }
+        }
+
+        // Draw horizontal grid lines
+        hCtx.beginPath();
+        for (let r = 0; r <= rows; r++) {
+          for (let c = 0; c <= cols; c++) {
+            const pt = grid[r][c];
+            if (c === 0) hCtx.moveTo(pt.sx, pt.sy);
+            else hCtx.lineTo(pt.sx, pt.sy);
+          }
+        }
+        hCtx.stroke();
+
+        // Draw vertical grid lines
+        hCtx.beginPath();
+        for (let c = 0; c <= cols; c++) {
+          for (let r = 0; r <= rows; r++) {
+            const pt = grid[r][c];
+            if (r === 0) hCtx.moveTo(pt.sx, pt.sy);
+            else hCtx.lineTo(pt.sx, pt.sy);
+          }
+        }
+        hCtx.stroke();
+
+        animTime += 0.014;
+        heroAnimId = requestAnimationFrame(renderHeroWave);
+      };
+
+      const heroObserver = new IntersectionObserver(([entry]) => {
+        isHeroVisible = entry.isIntersecting;
+        if (isHeroVisible) {
+          cancelAnimationFrame(heroAnimId);
+          heroAnimId = requestAnimationFrame(renderHeroWave);
+        }
+      }, { threshold: 0.05 });
+      heroObserver.observe(heroWaveCanvas);
+
+      document.addEventListener('visibilitychange', () => {
+        isHeroVisible = document.visibilityState === 'visible';
+        if (isHeroVisible) {
+          cancelAnimationFrame(heroAnimId);
+          heroAnimId = requestAnimationFrame(renderHeroWave);
+        }
+      });
+
+      setTimeout(() => { heroAnimId = requestAnimationFrame(renderHeroWave); }, 50);
+    }
+
+    // 6. BENTO CARDS DYNAMIC CURSOR SPOTLIGHT TRACKING
+    document.querySelectorAll('.bento-card').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        card.style.setProperty('--mouse-x', `${x}px`);
+        card.style.setProperty('--mouse-y', `${y}px`);
+      });
+    });
+
+    // 7. ARSENAL CARDS MOBILE TOUCH / TAP TOGGLE
+    document.querySelectorAll('#arsenal .group').forEach(card => {
+      card.addEventListener('click', (e) => {
+        const isActive = card.classList.contains('mobile-active');
+        document.querySelectorAll('#arsenal .group').forEach(c => c.classList.remove('mobile-active'));
+        if (!isActive) {
+          card.classList.add('mobile-active');
+        }
+      });
+    });
+
+    // Close active arsenal card on outside click
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('#arsenal .group')) {
+        document.querySelectorAll('#arsenal .group').forEach(c => c.classList.remove('mobile-active'));
+      }
+    });
+
+    // 8. SIDEWAYS CASE STUDIES HORIZONTAL SCROLLER
+    const caseStudiesTrack = document.getElementById('caseStudiesTrack');
+    function scrollCaseStudies(direction) {
+      if (caseStudiesTrack) {
+        caseStudiesTrack.scrollBy({ left: direction * 480, behavior: 'smooth' });
+      }
+    }
+
+    // 6. 3D PERSPECTIVE CARD DECK SLIDER CONTROLLER (Matching Dots & Coms)
+    const deckSlideDescriptions = [
+      "Our in-house design and engineering division developing state-of-the-art enterprise web funnels, interactive UI/UX, and high-conversion ad creatives.",
+      "High-performance engineering pod collaborating daily with agile sprints to launch scalable mobile applications and web systems.",
+      "Celebrating milestone achievements and client growth with our tight-knit engineering, SEO, and creative teams across India."
+    ];
+
+    let currentDeckIndex = 0;
+    const totalDeckCards = 3;
+    let deckAutoplayTimer = null;
+
+    function updateDeckCards() {
+      const isMobile = window.innerWidth < 768;
+      const isSmallMobile = window.innerWidth < 480;
+      for (let i = 0; i < totalDeckCards; i++) {
+        const card = document.getElementById(`deckCard-${i}`);
+        if (!card) continue;
+
+        // Offset relative to the active card: 0 = front, 1 = right/behind, 2 = left/behind
+        const offset = (i - currentDeckIndex + totalDeckCards) % totalDeckCards;
+
+        let zIndex, scale, rotateY, rotate, x, y, opacity, filter, pointerEvents;
+
+        if (offset === 0) {
+          zIndex = 30;
+          scale = 1;
+          rotateY = 0;
+          rotate = 0;
+          x = 0;
+          y = 0;
+          opacity = 1;
+          filter = 'none';
+          pointerEvents = 'auto';
+        } else if (offset === 1) {
+          zIndex = 20;
+          scale = isMobile ? 0.92 : 0.93;
+          rotateY = -12;
+          rotate = 3.5;
+          x = isSmallMobile ? 18 : (isMobile ? 26 : 56);
+          y = 8;
+          opacity = 0.82;
+          filter = 'blur(0.4px) brightness(0.92)';
+          pointerEvents = 'auto';
+        } else {
+          // offset === 2 (tilted back left)
+          zIndex = 10;
+          scale = isMobile ? 0.85 : 0.87;
+          rotateY = 12;
+          rotate = -3.5;
+          x = isSmallMobile ? -18 : (isMobile ? -26 : -56);
+          y = 16;
+          opacity = 0.62;
+          filter = 'blur(0.8px) brightness(0.85)';
+          pointerEvents = 'auto';
+        }
+
+        card.style.zIndex = zIndex;
+        card.style.transform = `translate3d(${x}px, ${y}px, 0) scale(${scale}) rotate(${rotate}deg) rotateY(${rotateY}deg)`;
+        card.style.opacity = opacity;
+        card.style.filter = filter;
+        card.style.pointerEvents = pointerEvents;
+      }
+
+      // Update description text with subtle fade
+      const descEl = document.getElementById('deckSlideDesc');
+      if (descEl && deckSlideDescriptions[currentDeckIndex]) {
+        descEl.style.opacity = '0';
+        setTimeout(() => {
+          descEl.innerText = deckSlideDescriptions[currentDeckIndex];
+          descEl.style.opacity = '1';
+        }, 180);
+      }
+
+      // Update dot indicators
+      for (let i = 0; i < totalDeckCards; i++) {
+        const dot = document.getElementById(`deck-dot-${i}`);
+        if (dot) {
+          if (i === currentDeckIndex) {
+            dot.className = "h-1.5 rounded-full transition-all duration-300 cursor-pointer w-5 bg-[#38BDF8]";
+          } else {
+            dot.className = "h-1.5 rounded-full transition-all duration-300 cursor-pointer w-1.5 bg-slate-200 hover:bg-slate-300";
+          }
+        }
+      }
+    }
+
+    function setHeritageSlide(index) {
+      currentDeckIndex = (index + totalDeckCards) % totalDeckCards;
+      updateDeckCards();
+      resetDeckAutoplay();
+    }
+
+    function nextHeritageSlide() {
+      currentDeckIndex = (currentDeckIndex + 1) % totalDeckCards;
+      updateDeckCards();
+    }
+
+    function prevHeritageSlide() {
+      currentDeckIndex = (currentDeckIndex - 1 + totalDeckCards) % totalDeckCards;
+      updateDeckCards();
+      resetDeckAutoplay();
+    }
+
+    function startDeckAutoplay() {
+      stopDeckAutoplay();
+      deckAutoplayTimer = setInterval(nextHeritageSlide, 5000);
+    }
+
+    function stopDeckAutoplay() {
+      if (deckAutoplayTimer) {
+        clearInterval(deckAutoplayTimer);
+        deckAutoplayTimer = null;
+      }
+    }
+
+    function resetDeckAutoplay() {
+      stopDeckAutoplay();
+      startDeckAutoplay();
+    }
+
+    const deckArea = document.getElementById('deckCardsArea');
+    if (deckArea) {
+      deckArea.addEventListener('mouseenter', stopDeckAutoplay);
+      deckArea.addEventListener('mouseleave', startDeckAutoplay);
+    }
+
+    // Initialize 3D Card Deck
+    updateDeckCards();
+    startDeckAutoplay();
+    window.addEventListener('resize', updateDeckCards);
+
+    // Mobile touch swipe gesture for 3D Card Deck
+    const deckCardsArea = document.getElementById('deckCardsArea');
+    if (deckCardsArea) {
+      let touchStartX = 0;
+      let touchEndX = 0;
+      deckCardsArea.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      deckCardsArea.addEventListener('touchend', (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        const diff = touchEndX - touchStartX;
+        if (Math.abs(diff) > 40) {
+          if (diff < 0) nextHeritageSlide();
+          else prevHeritageSlide();
+        }
+      }, { passive: true });
+    }
+
+    // ================= 7. PLAYBOOK SCROLL-DOWN PROGRESS LINE =================
+    function updatePlaybookProgress() {
+      const container = document.getElementById('playbookTrackContainer');
+      const line = document.getElementById('playbookLine');
+      if (!container || !line) return;
+
+      const rect = container.getBoundingClientRect();
+      const windowHeight = window.innerHeight;
+
+      // Start extending line when top of container enters 65% of viewport
+      const triggerPoint = windowHeight * 0.65;
+      const currentPos = triggerPoint - rect.top;
+      const progress = Math.max(0, Math.min(1, currentPos / (rect.height * 0.85)));
+
+      line.style.transform = `scaleY(${progress})`;
+
+      // Calculate the bottom tip of the moving line in viewport coordinates
+      const lineTopViewportY = rect.top + 8; // top-2 offset
+      const lineBottomViewportY = lineTopViewportY + (rect.height - 16) * progress;
+
+      // Activate steps as the red/orange line reaches them
+      const steps = container.querySelectorAll('.playbook-step');
+      steps.forEach(step => {
+        const circle = step.querySelector('.step-circle');
+        const dot = step.querySelector('.step-dot');
+        const num = step.querySelector('.step-num');
+        if (!circle) return;
+
+        const circleRect = circle.getBoundingClientRect();
+        const circleCenterY = circleRect.top + circleRect.height / 2;
+
+        if (lineBottomViewportY >= circleCenterY) {
+          circle.style.borderColor = '#38BDF8';
+          circle.style.backgroundColor = '#ffffff';
+          circle.style.boxShadow = '0 0 14px rgba(56, 189, 248, 0.45)';
+          if (dot) {
+            dot.style.backgroundColor = '#2563EB';
+            dot.style.transform = 'scale(1.35)';
+          }
+          if (num) {
+            num.style.color = '#2563EB';
+          }
+        } else {
+          circle.style.borderColor = '';
+          circle.style.backgroundColor = '';
+          circle.style.boxShadow = '';
+          if (dot) {
+            dot.style.backgroundColor = '';
+            dot.style.transform = '';
+          }
+          if (num) {
+            num.style.color = '';
+          }
+        }
+      });
+    }
+
+    window.addEventListener('scroll', updatePlaybookProgress, { passive: true });
+    window.addEventListener('resize', updatePlaybookProgress);
+    // Initial call in case page is loaded midway or refreshed
+    updatePlaybookProgress();
+
+
+    // 7. COMPARISON TABS CONTROLLER
+    const diffTabs = [
+      {
+        otherTitle: "Bloated Processes & Delays",
+        otherDesc: "3 to 6 months loaded with endless committee meetings, lack of engineering vision, and painful milestone delays.",
+        agencyTitle: "Agile & Transparent Sprints",
+        agencyDesc: "4 to 8 weeks launch schedules utilizing weekly staging deployments, clear Kanban checklists, and direct developer pod communication."
+      },
+      {
+        otherTitle: "Slow Templates & Vanity Traffic",
+        otherDesc: "Heavy pre-built themes bloated with plugins, poor Core Web Vitals, and irrelevant traffic that never converts to paying customers.",
+        agencyTitle: "Clean Code & Commercial Intent",
+        agencyDesc: "High-speed custom architectures with sub-second load times, structured schema markups, and hyper-targeted search rankings."
+      },
+      {
+        otherTitle: "Fragile Shared Hosting & Outages",
+        otherDesc: "Cheap shared hosting environments prone to crashes during ad traffic spikes, lack of automated backups, and vulnerable security.",
+        agencyTitle: "Enterprise SSD Cloud & 99.9% Uptime",
+        agencyDesc: "Isolated cloud infrastructure, automated daily backups, enterprise SSL certificates, and server-side tracking pipelines."
+      },
+      {
+        otherTitle: "Ignored Support Tickets & Gatekeepers",
+        otherDesc: "Frustrating support tickets routed through account managers who don't understand the technical codebase.",
+        agencyTitle: "Direct WhatsApp & Senior Pod Access",
+        agencyDesc: "Dedicated daily communication pods with direct access to lead developers and media buyers who solve issues in hours, not weeks."
+      }
+    ];
+
+    function setDiffTab(index) {
+      document.getElementById('diff-other-title').innerText = diffTabs[index].otherTitle;
+      document.getElementById('diff-other-desc').innerText = diffTabs[index].otherDesc;
+      document.getElementById('diff-agency-title').innerText = diffTabs[index].agencyTitle;
+      document.getElementById('diff-agency-desc').innerText = diffTabs[index].agencyDesc;
+
+      for (let i = 0; i < 4; i++) {
+        const btn = document.getElementById(`diff-btn-${i}`);
+        if (i === index) {
+          btn.className = "flex items-center space-x-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase border transition-all duration-300 bg-[#2563EB] border-[#2563EB] text-white shadow-md";
+        } else {
+          btn.className = "flex items-center space-x-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase border transition-all duration-300 border-slate-200 bg-white text-slate-600 hover:text-[#0F172A]";
+        }
+      }
+    }
+
+    // 8. TESTIMONIALS SLIDER
+    const testimonials = [
+      {
+        quote: "Youthused completely transformed our online presence. Their engineering team rebuilt our website with blazing speed, and their Meta ad campaigns scaled our monthly revenue from ₹5 Lakhs to ₹38 Lakhs at a verified 4.8x ROAS.",
+        author: "Rohan Kapoor",
+        role: "Founder, UrbanStyle India"
+      },
+      {
+        quote: "Their grasp of search intent and high-converting WordPress landing pages cut our B2B cost per demo from ₹3,800 to ₹1,400. Our sales pipeline has never been this robust.",
+        author: "Pooja Sharma",
+        role: "Head of Growth, CloudEdge SaaS"
+      },
+      {
+        quote: "Total transparency. The weekly reporting and 24/7 live Looker dashboard mean we know exactly where every single rupee is going and what verified return it produces.",
+        author: "Amit Verma",
+        role: "Managing Director, HealthFirst Clinics"
+      }
+    ];
+
+    let currentTestimonialIndex = 0;
+    function setTestimonial(index) {
+      currentTestimonialIndex = index;
+      document.getElementById('testimonialQuote').innerText = `"${testimonials[index].quote}"`;
+      document.getElementById('testimonialAuthor').innerText = testimonials[index].author;
+      document.getElementById('testimonialRole').innerText = testimonials[index].role;
+      document.getElementById('testimonialIndex').innerText = `${index + 1} / ${testimonials.length}`;
+
+      for (let i = 0; i < testimonials.length; i++) {
+        const dot = document.getElementById(`t-dot-${i}`);
+        if (i === index) {
+          dot.className = "h-2 rounded-full transition-all duration-300 w-6 bg-[#2563EB]";
+        } else {
+          dot.className = "h-2 rounded-full transition-all duration-300 w-2 bg-slate-200";
+        }
+      }
+    }
+
+    function nextTestimonial() {
+      currentTestimonialIndex = (currentTestimonialIndex + 1) % testimonials.length;
+      setTestimonial(currentTestimonialIndex);
+    }
+
+    function prevTestimonial() {
+      currentTestimonialIndex = (currentTestimonialIndex - 1 + testimonials.length) % testimonials.length;
+      setTestimonial(currentTestimonialIndex);
+    }
+
+    // 9. INTERACTIVE CONTACT FORM CONTROLLERS
+    function toggleServiceBadge(button) {
+      const checkbox = button.querySelector('input[type="checkbox"]');
+      const checkIcon = button.querySelector('.check-icon');
+      const lucideCheck = checkIcon ? (checkIcon.querySelector('svg') || checkIcon.querySelector('i')) : null;
+
+      checkbox.checked = !checkbox.checked;
+
+      if (checkbox.checked) {
+        button.classList.add('bg-blue-50/90', 'border-[#2563EB]', 'text-[#2563EB]', 'ring-1', 'ring-[#2563EB]/20', 'shadow-sm');
+        button.classList.remove('bg-slate-50/70', 'border-slate-200', 'text-slate-700');
+        if (checkIcon) {
+          checkIcon.classList.add('bg-[#2563EB]', 'border-[#2563EB]');
+          checkIcon.classList.remove('border-slate-300');
+        }
+        if (lucideCheck) {
+          lucideCheck.classList.remove('opacity-0');
+        }
+      } else {
+        button.classList.remove('bg-blue-50/90', 'border-[#2563EB]', 'text-[#2563EB]', 'ring-1', 'ring-[#2563EB]/20', 'shadow-sm');
+        button.classList.add('bg-slate-50/70', 'border-slate-200', 'text-slate-700');
+        if (checkIcon) {
+          checkIcon.classList.remove('bg-[#2563EB]', 'border-[#2563EB]');
+          checkIcon.classList.add('border-slate-300');
+        }
+        if (lucideCheck) {
+          lucideCheck.classList.add('opacity-0');
+        }
+      }
+    }
+
+    function selectFormBudget(button, value) {
+      document.getElementById('projectBudget').value = value;
+      document.querySelectorAll('.budget-pill').forEach(btn => {
+        btn.classList.remove('bg-slate-900', 'text-white', 'border-slate-900', 'shadow-sm');
+        btn.classList.add('bg-slate-50', 'text-slate-700', 'border-slate-200');
+      });
+      button.classList.remove('bg-slate-50', 'text-slate-700', 'border-slate-200');
+      button.classList.add('bg-slate-900', 'text-white', 'border-slate-900', 'shadow-sm');
+    }
+
+    function selectFormTimeline(button, value) {
+      document.getElementById('projectTimeline').value = value;
+      document.querySelectorAll('.timeline-pill').forEach(btn => {
+        btn.classList.remove('bg-[#38BDF8]', 'text-white', 'border-[#38BDF8]', 'shadow-sm');
+        btn.classList.add('bg-slate-50', 'text-slate-700', 'border-slate-200');
+      });
+      button.classList.remove('bg-slate-50', 'text-slate-700', 'border-slate-200');
+      button.classList.add('bg-[#38BDF8]', 'text-white', 'border-[#38BDF8]', 'shadow-sm');
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const submitBtn = document.getElementById('submitBtn');
+      const btnText = document.getElementById('submitBtnText');
+      const btnIcon = document.getElementById('submitBtnIcon');
+      const btnSpinner = document.getElementById('submitBtnSpinner');
+
+      if (submitBtn) submitBtn.disabled = true;
+      if (btnText) btnText.innerText = "Transmitting Project Scope...";
+      if (btnIcon) btnIcon.classList.add('hidden');
+      if (btnSpinner) btnSpinner.classList.remove('hidden');
+
+      const nameVal = document.getElementById('formName')?.value || 'Valued Partner';
+      const emailVal = document.getElementById('formEmail')?.value || '';
+      const phoneVal = document.getElementById('formPhone')?.value || '';
+      const budgetVal = document.getElementById('projectBudget')?.value || '₹50,000 - ₹2,00,000';
+      const timelineVal = document.getElementById('projectTimeline')?.value || '1 - 3 Months';
+
+      const checkedServices = [];
+      document.querySelectorAll('input[name="services"]:checked').forEach(cb => {
+        checkedServices.push(cb.value);
+      });
+      const servicesText = checkedServices.length > 0 ? checkedServices.join(', ') : 'Full-Stack Digital Growth';
+
+      const inquiryId = '#YU-' + Math.floor(1000 + Math.random() * 9000);
+
+      setTimeout(() => {
+        document.getElementById('projectFormCard').classList.add('hidden');
+        const successCard = document.getElementById('formSuccessCard');
+        if (successCard) {
+          successCard.classList.remove('hidden');
+
+          const idEl = document.getElementById('successInquiryId');
+          if (idEl) idEl.innerText = inquiryId;
+
+          const nameEl = document.getElementById('successUserName');
+          if (nameEl) nameEl.innerText = nameVal;
+
+          const servEl = document.getElementById('successServices');
+          if (servEl) servEl.innerText = servicesText;
+
+          const budEl = document.getElementById('successBudget');
+          if (budEl) budEl.innerText = budgetVal;
+
+          const waBtn = document.getElementById('successWhatsAppBtn');
+          if (waBtn) {
+            const msg = encodeURIComponent(`Hello Youthused Team! My name is ${nameVal}. I submitted project inquiry (${inquiryId}) for ${servicesText} with budget ${budgetVal}. Looking forward to discussing!`);
+            waBtn.href = `https://wa.me/919876543210?text=${msg}`;
+          }
+
+          if (window.lucide) lucide.createIcons();
+          successCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 700);
+    }
+
+    function resetProjectForm() {
+      document.getElementById('projectForm').reset();
+      document.getElementById('formSuccessCard').classList.add('hidden');
+      document.getElementById('projectFormCard').classList.remove('hidden');
+
+      const submitBtn = document.getElementById('submitBtn');
+      const btnText = document.getElementById('submitBtnText');
+      const btnIcon = document.getElementById('submitBtnIcon');
+      const btnSpinner = document.getElementById('submitBtnSpinner');
+
+      if (submitBtn) submitBtn.disabled = false;
+      if (btnText) btnText.innerText = "Submit Project Brief & Get Free Strategy Deck";
+      if (btnIcon) btnIcon.classList.remove('hidden');
+      if (btnSpinner) btnSpinner.classList.add('hidden');
+
+      if (window.lucide) lucide.createIcons();
+      document.getElementById('projectFormCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function openAuditModal() {
+      document.getElementById('auditModal').classList.remove('hidden');
+    }
+
+    function closeAuditModal() {
+      document.getElementById('auditModal').classList.add('hidden');
+    }
+
+    function handleAuditSubmit(e) {
+      e.preventDefault();
+      document.getElementById('modalAuditSuccess').classList.remove('hidden');
+      setTimeout(() => {
+        closeAuditModal();
+        document.getElementById('modalAuditSuccess').classList.add('hidden');
+      }, 2500);
+    }
+  </script>
+</body>
+</html>
