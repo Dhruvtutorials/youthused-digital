@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://youthused.com/sitemap.xml
+Sitemap: https://aroven.com/sitemap.xml
