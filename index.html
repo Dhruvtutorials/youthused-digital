@@ -124,12 +124,12 @@
       -webkit-text-fill-color: transparent;
     }
     .text-gradient-orange {
-      background: linear-gradient(135deg, #38BDF8 0%, #eab308 100%);
+      background: linear-gradient(135deg, #2563EB 0%, #38BDF8 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .text-gradient-blue {
-      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      background: linear-gradient(135deg, #0F172A 0%, #2563EB 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -408,7 +408,7 @@
         <!-- Left Tag with Ping Animation -->
         <div class="px-6 md:px-12 text-slate-500 text-[11px] font-bold uppercase tracking-wider font-mono flex items-center space-x-2 select-none">
           <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
-          <span>Enterprise Digital Engineering & Growth Architecture • Serving Brands Pan-India</span>
+          <span>360° Full-Service Digital Marketing, Web & Growth Agency • Serving Brands Pan-India</span>
         </div>
 
         <!-- Right Slanted Polygon Strip -->
@@ -466,65 +466,76 @@
             />
           </a>
 
-          <!-- Desktop Navigation with EXACT Roll-Up Text Motion from Dots & Coms -->
+          <!-- Desktop Navigation with EXACT Roll-Up Text Motion -->
           <nav class="hidden xl:flex items-center relative space-x-0.5">
             
-            <!-- Link 1: Web Design -->
+            <!-- Link 1: Services -->
             <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
               <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
-                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Web Design</span>
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Services</span>
                 <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
-                  Web <span class="text-[#38BDF8]">Design</span>
+                  All <span class="text-[#38BDF8]">Services</span>
                 </span>
               </span>
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
             </a>
 
-            <!-- Link 2: Mobile Apps -->
-            <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+            <!-- Link 2: SEO & Ads -->
+            <a href="#services" onclick="filterServices('marketing')" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
               <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
-                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Mobile Apps</span>
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">SEO &amp; Ads</span>
                 <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
-                  Mobile <span class="text-[#38BDF8]">Apps</span>
+                  SEO &amp; <span class="text-[#38BDF8]">Meta Ads</span>
                 </span>
               </span>
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
             </a>
 
-            <!-- Link 3: Web Hosting -->
-            <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+            <!-- Link 3: Web & Design -->
+            <a href="#services" onclick="filterServices('web')" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
               <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
-                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Web Hosting</span>
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Web &amp; Design</span>
                 <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
-                  Web <span class="text-[#38BDF8]">Hosting</span>
+                  Web &amp; <span class="text-[#38BDF8]">Design</span>
                 </span>
               </span>
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
             </a>
 
-            <!-- Link 4: Digital Marketing -->
-            <a href="#services" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+            <!-- Link 4: Tech Stack -->
+            <a href="#arsenal" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
               <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
-                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Digital Marketing</span>
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Arsenal</span>
                 <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
-                  Digital <span class="text-[#38BDF8]">Marketing</span>
+                  Tech <span class="text-[#38BDF8]">Arsenal</span>
                 </span>
               </span>
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
             </a>
 
-            <!-- Link 5: Our Work -->
+            <!-- Link 5: Packages -->
+            <a href="#packages" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
+              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Packages</span>
+                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
+                  Growth <span class="text-[#38BDF8]">Plans</span>
+                </span>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
+            </a>
+
+            <!-- Link 6: Case Studies -->
             <a href="#work" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
               <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
-                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Our Work</span>
+                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Case Studies</span>
                 <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
-                  Our <span class="text-[#38BDF8]">Work</span>
+                  Our <span class="text-[#38BDF8]">Results</span>
                 </span>
               </span>
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
             </a>
 
-            <!-- Link 6: Process -->
+            <!-- Link 7: Process -->
             <a href="#process" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
               <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
                 <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Process</span>
@@ -535,23 +546,12 @@
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
             </a>
 
-            <!-- Link 7: About Us -->
-            <a href="#about" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
-              <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
-                <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">About Us</span>
-                <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
-                  About <span class="text-[#38BDF8]">Us</span>
-                </span>
-              </span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
-            </a>
-
             <!-- Link 8: Contact Us -->
             <a href="#contact" class="group relative px-3 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-[#2563EB] transition-colors duration-300 flex items-center select-none">
               <span class="relative overflow-hidden inline-block h-[20px] leading-[20px]">
                 <span class="block transition-transform duration-300 ease-out group-hover:-translate-y-full">Contact Us</span>
                 <span class="block absolute top-full left-0 transition-transform duration-300 ease-out group-hover:-translate-y-full text-[#2563EB]">
-                  Contact <span class="text-[#38BDF8]">Us</span>
+                  Get <span class="text-[#38BDF8]">Quote</span>
                 </span>
               </span>
               <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 ml-1 text-[#38BDF8] transition-all duration-300 opacity-0 -translate-x-1.5 group-hover:opacity-100 group-hover:translate-x-0"></i>
@@ -573,21 +573,21 @@
             </button>
           </div>
 
-          <!-- Bottom Tri-Color Hairline Accent -->
-          <div id="navAccentLine" class="absolute bottom-[-14px] left-0 w-full h-[1.5px] bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-[#eab308] opacity-80 transition-opacity duration-300"></div>
+          <!-- Bottom Hairline Accent -->
+          <div id="navAccentLine" class="absolute bottom-[-14px] left-0 w-full h-[1.5px] bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-[#0F172A] opacity-70 transition-opacity duration-300"></div>
         </div>
       </div>
     </div>
 
     <!-- Mobile Drawer Menu -->
     <div id="mobileMenu" class="hidden xl:hidden mx-4 mt-2 bg-white/95 backdrop-blur-xl border border-slate-200/90 rounded-2xl px-6 py-5 space-y-3 shadow-2xl transition-all duration-300">
-      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Web Design</a>
-      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Mobile Apps</a>
-      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Web Hosting</a>
-      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Digital Marketing</a>
-      <a href="#work" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Our Work</a>
-      <a href="#process" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Process</a>
-      <a href="#about" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">About Us</a>
+      <a href="#services" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">All Services (360°)</a>
+      <a href="#services" onclick="filterServices('marketing')" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">SEO, Meta &amp; Google Ads</a>
+      <a href="#services" onclick="filterServices('web')" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Website Design &amp; Development</a>
+      <a href="#arsenal" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Development Arsenal</a>
+      <a href="#packages" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Growth Packages</a>
+      <a href="#work" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Case Studies</a>
+      <a href="#process" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Our Process</a>
       <a href="#contact" class="mobile-nav-link block font-bold text-slate-700 hover:text-[#2563EB] py-1 border-b border-slate-100">Contact Us</a>
       <div class="pt-2">
         <button onclick="openAuditModal()" class="w-full text-center py-3 rounded-full text-xs font-bold uppercase tracking-wider bg-[#2563EB] text-white shadow-md">
@@ -613,56 +613,66 @@
       <div class="lg:col-span-6 flex flex-col text-left space-y-6 lg:pr-6">
         
         <!-- Since Tag -->
-        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full border border-blue-500/20 bg-blue-500/5 w-fit">
+        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full border border-blue-500/20 bg-blue-50/80 w-fit">
           <span class="w-2 h-2 rounded-full bg-[#2563EB] animate-pulse"></span>
-          <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB] font-mono">// High-Velocity Digital Architecture</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB] font-mono">// 360° Full-Service Digital Marketing Agency</span>
         </div>
 
         <!-- Headline with Slide-Up Text Reveal -->
         <div class="relative">
           <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-[1.08] flex flex-col">
             <span class="block overflow-hidden py-0.5">
-              <span class="block animate-text-reveal">Engineered for <span class="text-gradient-blue">Speed.</span></span>
+              <span class="block animate-text-reveal">Creative <span class="text-[#2563EB]">Design.</span></span>
             </span>
             <span class="block overflow-hidden py-0.5">
-              <span class="block animate-text-reveal" style="animation-delay: 150ms;">Architected for</span>
+              <span class="block animate-text-reveal" style="animation-delay: 150ms;">High-ROI Marketing.</span>
             </span>
             <span class="block overflow-hidden py-0.5">
-              <span class="block animate-text-reveal text-gradient-orange" style="animation-delay: 300ms;">Market Dominance.</span>
+              <span class="block animate-text-reveal text-gradient-orange" style="animation-delay: 300ms;">Unstoppable Growth.</span>
             </span>
           </h1>
         </div>
 
         <!-- Subheading Paragraph -->
         <p class="text-slate-600 text-base md:text-lg font-normal leading-relaxed max-w-xl">
-          We architect bespoke <strong class="text-[#0F172A] font-semibold">web platforms</strong>, native <strong class="text-[#0F172A] font-semibold">mobile applications</strong>, enterprise cloud hosting, and data-backed <strong class="text-[#0F172A] font-semibold">performance marketing systems</strong> — turning technical excellence into compounding revenue for ambitious enterprises across <strong class="text-[#0F172A] font-semibold">India</strong>.
+          From high-converting <strong class="text-[#0F172A] font-semibold">Website Design &amp; Development</strong> (Custom, WordPress &amp; Shopify) to <strong class="text-[#0F172A] font-semibold">Technical SEO</strong>, <strong class="text-[#0F172A] font-semibold">Meta &amp; Google Ads</strong>, <strong class="text-[#0F172A] font-semibold">Social Media Reels</strong>, and <strong class="text-[#0F172A] font-semibold">WhatsApp CRM Automation</strong> — Aroven is your complete digital growth partner across India.
         </p>
 
+        <!-- 360° Quick Capabilities Strip -->
+        <div class="flex flex-wrap gap-2 pt-1">
+          <a href="#services" onclick="openServiceDetail('web-dev')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-[#2563EB] text-[11px] font-bold text-slate-700 hover:text-[#2563EB] shadow-xs transition-all">💻 Web Design &amp; Dev</a>
+          <a href="#services" onclick="openServiceDetail('seo')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-[#2563EB] text-[11px] font-bold text-slate-700 hover:text-[#2563EB] shadow-xs transition-all">🔍 SEO &amp; Local GMB</a>
+          <a href="#services" onclick="openServiceDetail('meta-ads')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-[#2563EB] text-[11px] font-bold text-slate-700 hover:text-[#2563EB] shadow-xs transition-all">🎯 Meta &amp; IG Ads</a>
+          <a href="#services" onclick="openServiceDetail('google-ads')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-[#2563EB] text-[11px] font-bold text-slate-700 hover:text-[#2563EB] shadow-xs transition-all">📈 Google PPC</a>
+          <a href="#services" onclick="openServiceDetail('social-media')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-[#2563EB] text-[11px] font-bold text-slate-700 hover:text-[#2563EB] shadow-xs transition-all">🎬 Social Media &amp; Reels</a>
+          <a href="#services" onclick="openServiceDetail('ecommerce')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-[#2563EB] text-[11px] font-bold text-slate-700 hover:text-[#2563EB] shadow-xs transition-all">🛒 Shopify &amp; WordPress</a>
+        </div>
+
         <!-- CTA Buttons -->
-        <div class="flex flex-wrap items-center gap-4 pt-4">
+        <div class="flex flex-wrap items-center gap-4 pt-3">
           <a href="#contact" class="group inline-flex items-center space-x-2 px-8 py-4 rounded-full text-sm font-bold tracking-wider uppercase bg-[#2563EB] text-white hover:bg-[#1D4ED8] transition-all duration-300 border border-blue-500/10 shadow-[0_0_30px_rgba(37, 99, 235,0.2)] hover:shadow-[0_0_35px_rgba(37, 99, 235,0.35)] hover:-translate-y-0.5">
-            <span>Start Your Project</span>
+            <span>Book Free Strategy Call</span>
             <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
           </a>
-          <a href="#work" class="inline-flex items-center space-x-3 px-8 py-4 rounded-full text-sm font-bold tracking-wider uppercase border border-slate-300 hover:border-slate-400 text-slate-800 hover:bg-slate-50 transition-all duration-300">
-            <i data-lucide="play" class="w-4 h-4 fill-slate-800 text-slate-800"></i>
-            <span>View Portfolio</span>
+          <a href="#services" class="inline-flex items-center space-x-3 px-8 py-4 rounded-full text-sm font-bold tracking-wider uppercase border border-slate-300 hover:border-[#2563EB] text-slate-800 hover:text-[#2563EB] hover:bg-blue-50/40 transition-all duration-300">
+            <i data-lucide="layers" class="w-4 h-4 text-[#2563EB]"></i>
+            <span>Explore All Services</span>
           </a>
         </div>
 
         <!-- Trust Badges -->
-        <div class="pt-4 flex flex-wrap items-center gap-6 text-xs font-semibold text-slate-500">
+        <div class="pt-3 flex flex-wrap items-center gap-6 text-xs font-semibold text-slate-500">
           <div class="flex items-center gap-1.5">
             <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
             <span>4.8x Verified Average ROAS</span>
           </div>
           <div class="flex items-center gap-1.5">
             <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
-            <span>Sub-800ms Core Web Vitals</span>
+            <span>Page #1 SEO &amp; Sub-Second Web</span>
           </div>
           <div class="flex items-center gap-1.5">
             <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
-            <span>100% In-House Agile Pods</span>
+            <span>100% Dedicated Agency Pods</span>
           </div>
         </div>
 
@@ -677,42 +687,42 @@
           <div class="relative w-full h-full rounded-[32px] overflow-hidden shadow-2xl border border-slate-200/80 bg-cover bg-center">
             <img 
               src="./assets/digital-marketing-agency.jpg" 
-              alt="Aroven Strategy Team" 
+              alt="Aroven Full-Service Digital Marketing Team" 
               class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent"></div>
           </div>
 
-          <!-- Floating Badge 1: Web Design (Red) with 3D Depth -->
-          <div class="animate-badge-1 absolute w-[150px] sm:w-[220px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 top-[6%] left-1 sm:-left-8 hover:shadow-[0_20px_40px_rgba(37, 99, 235,0.2)] transition-all cursor-pointer">
+          <!-- Floating Badge 1: SEO & Organic Growth -->
+          <div onclick="openServiceDetail('seo')" class="animate-badge-1 absolute w-[155px] sm:w-[225px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 top-[6%] left-1 sm:-left-8 hover:shadow-[0_20px_40px_rgba(37, 99, 235,0.2)] transition-all cursor-pointer">
             <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#2563EB] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(37, 99, 235,0.3)] text-white">
+              <i data-lucide="search" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">SEO &amp; Rankings</span>
+              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Google Page #1 &amp; Local GMB Traffic</span>
+            </div>
+          </div>
+
+          <!-- Floating Badge 2: Meta & Google Ads -->
+          <div onclick="openServiceDetail('meta-ads')" class="animate-badge-2 absolute w-[155px] sm:w-[225px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 top-[6%] right-1 sm:-right-8 hover:shadow-[0_20px_40px_rgba(56, 189, 248,0.2)] transition-all cursor-pointer">
+            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#38BDF8] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(56, 189, 248,0.3)] text-white">
+              <i data-lucide="trending-up" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Meta &amp; Google Ads</span>
+              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">4.8x Avg. ROAS Lead Funnels</span>
+            </div>
+          </div>
+
+          <!-- Floating Badge 3: Web Design & Development -->
+          <div onclick="openServiceDetail('web-dev')" class="animate-badge-3 absolute w-[155px] sm:w-[235px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 -bottom-3 left-[6%] sm:left-[20%] hover:shadow-[0_20px_40px_rgba(15,23,42,0.18)] transition-all cursor-pointer">
+            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#0F172A] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(15,23,42,0.3)] text-white">
               <i data-lucide="code-2" class="w-4 h-4 sm:w-5 sm:h-5"></i>
             </div>
             <div class="flex flex-col text-left">
-              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Web Design</span>
-              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Modern, Responsive & User Friendly</span>
-            </div>
-          </div>
-
-          <!-- Floating Badge 2: Mobile Apps (Orange) with 3D Depth -->
-          <div class="animate-badge-2 absolute w-[150px] sm:w-[220px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 top-[6%] right-1 sm:-right-8 hover:shadow-[0_20px_40px_rgba(56, 189, 248,0.2)] transition-all cursor-pointer">
-            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#38BDF8] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(56, 189, 248,0.3)] text-white">
-              <i data-lucide="smartphone" class="w-4 h-4 sm:w-5 sm:h-5"></i>
-            </div>
-            <div class="flex flex-col text-left">
-              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Mobile Apps</span>
-              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Powerful iOS & Android Systems</span>
-            </div>
-          </div>
-
-          <!-- Floating Badge 3: Web Hosting (Yellow) with 3D Depth -->
-          <div class="animate-badge-3 absolute w-[150px] sm:w-[220px] rounded-2xl bg-white/95 backdrop-blur-md p-2.5 sm:p-4 shadow-[0_15px_30px_rgba(0,0,0,0.08)] border border-slate-100 flex items-start space-x-2.5 sm:space-x-3 -bottom-3 left-[6%] sm:left-[20%] hover:shadow-[0_20px_40px_rgba(234,179,8,0.2)] transition-all cursor-pointer">
-            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#eab308] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(234,179,8,0.3)] text-white">
-              <i data-lucide="server" class="w-4 h-4 sm:w-5 sm:h-5"></i>
-            </div>
-            <div class="flex flex-col text-left">
-              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Cloud Hosting</span>
-              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Fast, Secure & Always Online</span>
+              <span class="text-xs sm:text-sm font-bold text-slate-800 leading-tight">Web Design &amp; Dev</span>
+              <span class="text-[10px] sm:text-xs text-slate-500 font-medium leading-relaxed mt-0.5 sm:mt-1">Custom, WordPress &amp; Shopify Stores</span>
             </div>
           </div>
 
@@ -722,47 +732,47 @@
     </div>
   </section>
 
-  <!-- ================= 3. STATISTICS STRIP (ORANGE/RED GRADIENT) ================= -->
-  <section class="relative overflow-hidden py-14 md:py-20 bg-gradient-to-br from-[#38BDF8] via-[#2563EB] to-[#1D4ED8]">
+  <!-- ================= 3. STATISTICS STRIP (CORPORATE BLUE) ================= -->
+  <section class="relative overflow-hidden py-14 md:py-20 bg-gradient-to-br from-[#0F172A] via-[#1E3A8A] to-[#2563EB]">
     <div class="absolute inset-0">
-      <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-white/10 blur-3xl"></div>
-      <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-black/20 blur-3xl"></div>
+      <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-[#38BDF8]/15 blur-3xl"></div>
+      <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-black/25 blur-3xl"></div>
       <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] [background-size:30px_30px]"></div>
     </div>
 
     <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
         
-        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
-          <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
-            <span>5+</span>
-          </div>
-          <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
-          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Years Experience</p>
-        </div>
-
-        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+        <div class="group relative overflow-hidden rounded-3xl bg-white/95 border border-blue-100 p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#38BDF8] hover:shadow-[0_25px_60px_rgba(15,23,42,0.28)]">
           <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
             <span>500+</span>
           </div>
           <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
-          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Websites Delivered</p>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Websites &amp; Stores Built</p>
         </div>
 
-        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+        <div class="group relative overflow-hidden rounded-3xl bg-white/95 border border-blue-100 p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#38BDF8] hover:shadow-[0_25px_60px_rgba(15,23,42,0.28)]">
+          <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
+            <span>₹45 Cr+</span>
+          </div>
+          <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Client Revenue Driven</p>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-3xl bg-white/95 border border-blue-100 p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#38BDF8] hover:shadow-[0_25px_60px_rgba(15,23,42,0.28)]">
           <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
             <span>350+</span>
           </div>
           <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
-          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Happy Clients</p>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Brands Scaled Pan-India</p>
         </div>
 
-        <div class="group relative overflow-hidden rounded-3xl bg-[#FFF8F3] border border-[#F7D8C3] p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#FDBA74] hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+        <div class="group relative overflow-hidden rounded-3xl bg-white/95 border border-blue-100 p-6 md:p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:bg-white hover:border-[#38BDF8] hover:shadow-[0_25px_60px_rgba(15,23,42,0.28)]">
           <div class="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight text-[#0F172A]">
-            <span>1,200+</span>
+            <span>4.8x</span>
           </div>
           <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] transition-all duration-300 group-hover:w-20"></div>
-          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">High-ROI Campaigns</p>
+          <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[2px] font-bold text-slate-600">Verified Avg. Ad ROAS</p>
         </div>
 
       </div>
@@ -875,150 +885,294 @@
     </div>
   </section>
 
-  <!-- ================= 5. BENTO GRID CORE OFFERINGS ================= -->
-  <section id="services" class="pt-12 pb-16 md:py-24 relative bg-transparent">
+  <!-- ================= 5. 360° FULL-SERVICE DIGITAL MARKETING & WEB SUITE ================= -->
+  <section id="services" class="pt-14 pb-20 md:py-24 relative bg-transparent">
     
-    <!-- Bento Background Ambient Glow Orb matching Dots & Coms -->
-    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#2563EB]/4 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
+    <!-- Background Ambient Glow Orb -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[650px] h-[340px] bg-[#2563EB]/5 rounded-full blur-[110px] -z-10 pointer-events-none"></div>
 
     <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
       
-      <div class="text-left space-y-4 mb-16 max-w-2xl">
-        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// Core Offerings</span>
-        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
-          Our Expertise. Your Growth.
-        </h2>
-        <p class="text-slate-500 text-sm md:text-base leading-relaxed">
-          We provide comprehensive digital solutions that combine aesthetic beauty with rock-solid software infrastructure.
-        </p>
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12">
+        <div class="text-left space-y-4 max-w-2xl">
+          <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// 360° DIGITAL MARKETING &amp; WEB SUITE</span>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
+            Every Service Your Brand Needs to <span class="text-[#2563EB]">Scale Online</span>
+          </h2>
+          <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+            From high-converting websites and custom WordPress/Shopify builds to Google Page #1 SEO, Meta Ads, Social Media Reels, and WhatsApp Automation — click any service below to view our full strategy &amp; deliverables.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="filterServices('all')" data-service-filter="all" class="service-filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-[#2563EB] text-white border border-[#2563EB] shadow-md transition-all cursor-pointer">
+            All (9)
+          </button>
+          <button type="button" onclick="filterServices('marketing')" data-service-filter="marketing" class="service-filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-slate-600 border border-slate-200 hover:border-[#2563EB] hover:text-[#2563EB] transition-all cursor-pointer">
+            SEO &amp; Paid Ads
+          </button>
+          <button type="button" onclick="filterServices('web')" data-service-filter="web" class="service-filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-slate-600 border border-slate-200 hover:border-[#2563EB] hover:text-[#2563EB] transition-all cursor-pointer">
+            Web, App &amp; Design
+          </button>
+          <button type="button" onclick="filterServices('growth')" data-service-filter="growth" class="service-filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-slate-600 border border-slate-200 hover:border-[#2563EB] hover:text-[#2563EB] transition-all cursor-pointer">
+            Social &amp; Automation
+          </button>
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+      <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         
-        <!-- Bento 1: Web Design (Col 7) -->
-        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-7 cursor-pointer">
-          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
-          
-          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
-            <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 group-hover:bg-[#2563EB] group-hover:text-white transition-colors duration-300 text-[#2563EB]">
-              <i data-lucide="monitor" class="w-8 h-8"></i>
+        <!-- Service 1: Website Design & UI/UX -->
+        <div data-category="web" onclick="openServiceDetail('web-design')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-blue-50 border border-blue-100 group-hover:bg-[#2563EB] group-hover:text-white transition-colors duration-300 text-[#2563EB]">
+                <i data-lucide="layout" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[10px] font-mono font-bold uppercase tracking-wider">UI/UX &amp; Figma</span>
             </div>
-            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
-              Web Design & Custom Development
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Website Design &amp; UI/UX
             </h3>
-            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
-              Pixel-perfect, custom layouts tailored for maximum user retention, modern visual storytelling, and speed-optimized responsive layouts across all viewports.
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Conversion-first website layouts, interactive Figma prototypes, and responsive corporate &amp; landing page designs tailored to turn visitors into qualified leads.
             </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>High-converting hero &amp; funnel wireframes</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Mobile-first responsive design systems</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>CRO-tested CTAs &amp; trust architecture</span></li>
+            </ul>
           </div>
-          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
-            <span>Discover More</span>
-            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
-          </a>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
         </div>
 
-        <!-- Bento 2: Mobile Apps (Col 5) -->
-        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-5 cursor-pointer">
-          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
-          
-          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
-            <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-100 group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300 text-emerald-600">
-              <i data-lucide="smartphone" class="w-8 h-8"></i>
+        <!-- Service 2: Website Development (Custom, WordPress & Shopify) -->
+        <div data-category="web" onclick="openServiceDetail('web-dev')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-100 group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300 text-indigo-600">
+                <i data-lucide="code-2" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[10px] font-mono font-bold uppercase tracking-wider">&lt; 0.8s Speed</span>
             </div>
-            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
-              Mobile App Development
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Website &amp; E-Commerce Dev
             </h3>
-            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
-              Native iOS and Android mobile ecosystems built with Flutter and React Native, featuring fluid 120fps micro-interactions, robust offline caching, and high-concurrency API integrations.
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Blazing-fast websites engineered with React, Next.js, Node.js, custom WordPress, WooCommerce, and Shopify Plus with Razorpay/Stripe &amp; CRM integrations.
             </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Custom WordPress &amp; Shopify stores</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>React / Next.js &amp; Node.js web apps</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>95+ Google PageSpeed &amp; SSL security</span></li>
+            </ul>
           </div>
-          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
-            <span>Discover More</span>
-            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
-          </a>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
         </div>
 
-        <!-- Bento 3: Domains & Web Hosting (Col 5) -->
-        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-5 cursor-pointer">
-          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
-          
-          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
-            <div class="p-3.5 rounded-xl bg-cyan-50 border border-cyan-100 group-hover:bg-cyan-600 group-hover:text-white transition-colors duration-300 text-cyan-600">
-              <i data-lucide="cloud" class="w-8 h-8"></i>
+        <!-- Service 3: Search Engine Optimization (SEO) -->
+        <div data-category="marketing" onclick="openServiceDetail('seo')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-100 group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300 text-emerald-600">
+                <i data-lucide="search" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-mono font-bold uppercase tracking-wider">Page #1 SEO</span>
             </div>
-            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
-              Domains & Cloud Hosting
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Technical &amp; Local SEO
             </h3>
-            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
-              Isolated SSD cloud instances, automated daily snapshot backups, enterprise SSL certificates, and 99.99% uptime SLAs built to handle massive ad traffic surges with zero latency.
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Dominate Google Search &amp; Maps with EEAT content, technical crawl fixes, Core Web Vitals optimization, Google Business Profile ranking, and high-authority backlinks.
             </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>High-intent keyword &amp; competitor gap map</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Schema markup, On-Page &amp; Local GMB SEO</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>White-hat PR &amp; contextual backlink outreach</span></li>
+            </ul>
           </div>
-          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
-            <span>Discover More</span>
-            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
-          </a>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
         </div>
 
-        <!-- Bento 4: Digital Marketing & SEO (Col 7) -->
-        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-7 cursor-pointer">
-          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
-          
-          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
-            <div class="p-3.5 rounded-xl bg-sky-50 border border-sky-100 group-hover:bg-[#38BDF8] group-hover:text-white transition-colors duration-300 text-[#38BDF8]">
-              <i data-lucide="trending-up" class="w-8 h-8"></i>
+        <!-- Service 4: Meta Ads (Facebook & Instagram) -->
+        <div data-category="marketing" onclick="openServiceDetail('meta-ads')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-sky-50 border border-sky-100 group-hover:bg-[#38BDF8] group-hover:text-white transition-colors duration-300 text-[#2563EB]">
+                <i data-lucide="target" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 text-[10px] font-mono font-bold uppercase tracking-wider">4.8x Avg. ROAS</span>
             </div>
-            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
-              Digital Marketing & Organic SEO
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Meta Ads (FB &amp; Instagram)
             </h3>
-            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
-              High-intent technical SEO, algorithmic Meta ad funnels, Google Search dominance, and scientific conversion rate optimization (CRO) engineered to slash customer acquisition cost (CAC).
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Full-funnel Meta performance campaigns built for D2C sales and B2B/B2C lead generation using Pixel + Conversions API (CAPI), Advantage+ scaling, and creative testing.
             </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Server-side Meta Pixel &amp; CAPI tracking</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>TOF / MOF / BOF retargeting &amp; Lookalikes</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Weekly UGC &amp; Reels ad creative sprints</span></li>
+            </ul>
           </div>
-          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
-            <span>Discover More</span>
-            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
-          </a>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
         </div>
 
-        <!-- Bento 5: Graphic Design (Col 7) -->
-        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-7 cursor-pointer">
-          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
-          
-          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
-            <div class="p-3.5 rounded-xl bg-indigo-50 border border-indigo-100 group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300 text-indigo-600">
-              <i data-lucide="palette" class="w-8 h-8"></i>
+        <!-- Service 5: Google Ads, Shopping & YouTube PPC -->
+        <div data-category="marketing" onclick="openServiceDetail('google-ads')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-blue-50 border border-blue-100 group-hover:bg-[#2563EB] group-hover:text-white transition-colors duration-300 text-[#2563EB]">
+                <i data-lucide="mouse-pointer-click" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[10px] font-mono font-bold uppercase tracking-wider">High-Intent PPC</span>
             </div>
-            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
-              Graphic Design & Brand Systems
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Google Ads &amp; YouTube PPC
             </h3>
-            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
-              Enterprise design systems, Figma component libraries, responsive style guides, and unified brand collateral crafted to establish undisputed market authority and instant customer trust.
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Capture ready-to-buy customers at the exact moment they search. Precision Google Search, Performance Max, Google Shopping feeds, Display, and YouTube Ads.
             </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>High-intent Search &amp; negative keyword control</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Merchant Center Shopping &amp; PMax optimization</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>GA4 + Enhanced Conversion tracking setup</span></li>
+            </ul>
           </div>
-          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
-            <span>Discover More</span>
-            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
-          </a>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
         </div>
 
-        <!-- Bento 6: Dedicated Remote Developers (Col 5) -->
-        <div class="bento-card group p-6 md:p-8 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between items-start transition-all duration-300 hover:border-[#2563EB]/30 hover:scale-[1.01] hover:shadow-xl bg-white/80 relative overflow-hidden md:col-span-5 cursor-pointer">
-          <div class="absolute inset-0 opacity-25 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
-          
-          <div class="flex flex-col space-y-4 items-start w-full relative z-10">
-            <div class="p-3.5 rounded-xl bg-purple-50 border border-purple-100 group-hover:bg-purple-600 group-hover:text-white transition-colors duration-300 text-purple-600">
-              <i data-lucide="users" class="w-8 h-8"></i>
+        <!-- Service 6: Social Media Marketing & Reels Studio -->
+        <div data-category="growth" onclick="openServiceDetail('social-media')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-pink-50 border border-pink-100 group-hover:bg-pink-600 group-hover:text-white transition-colors duration-300 text-pink-600">
+                <i data-lucide="instagram" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-pink-50 text-pink-700 text-[10px] font-mono font-bold uppercase tracking-wider">Reels &amp; Growth</span>
             </div>
-            <h3 class="text-xl md:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors duration-300">
-              Remote Dedicated Developers
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Social Media &amp; Reels Marketing
             </h3>
-            <p class="text-slate-500 text-sm leading-relaxed max-w-md">
-              Pre-vetted senior software engineers, technical architects, and performance analysts integrated directly into your workflow to scale roadmap velocity with zero hiring overhead.
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Complete end-to-end Instagram, LinkedIn, YouTube Shorts, and Facebook management — viral hook scripts, Reels editing, carousel design, and community engagement.
             </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Monthly content calendars &amp; trend scripting</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>High-retention Reels, Shorts &amp; carousel packs</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>LinkedIn B2B personal branding &amp; DM funnels</span></li>
+            </ul>
           </div>
-          <a href="#contact" class="mt-8 flex items-center space-x-1.5 text-xs font-bold text-slate-500 group-hover:text-[#2563EB] transition-colors duration-300 relative z-10">
-            <span>Discover More</span>
-            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
-          </a>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Service 7: Branding, Ad Creatives & Graphic Design -->
+        <div data-category="web" onclick="openServiceDetail('branding')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-violet-50 border border-violet-100 group-hover:bg-violet-600 group-hover:text-white transition-colors duration-300 text-violet-600">
+                <i data-lucide="palette" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-violet-50 text-violet-700 text-[10px] font-mono font-bold uppercase tracking-wider">Brand Identity</span>
+            </div>
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Branding &amp; Ad Creatives
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Memorable visual identities, logos, packaging design, pitch decks, and thumb-stopping static &amp; motion ad creatives engineered for higher CTR and lower CPM.
+            </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Logo design, color systems &amp; brand guidelines</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>High-CTR Meta/Google ad creative batches</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Investor decks, brochures &amp; packaging design</span></li>
+            </ul>
+          </div>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Service 8: Content Marketing & EEAT Copywriting -->
+        <div data-category="growth" onclick="openServiceDetail('content')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-amber-50 border border-amber-100 group-hover:bg-amber-600 group-hover:text-white transition-colors duration-300 text-amber-600">
+                <i data-lucide="pen-tool" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 text-[10px] font-mono font-bold uppercase tracking-wider">EEAT &amp; Funnels</span>
+            </div>
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              Content &amp; Copywriting
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Search-engineered EEAT blogs, persuasive TOFU/MOFU/BOFU website copy, video scripts, and high-converting sales landing page copywriting that builds instant authority.
+            </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>SEO topical clusters &amp; long-form authority blogs</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Conversion website &amp; ad copy frameworks</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>PR articles, case studies &amp; lead magnets</span></li>
+            </ul>
+          </div>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Service 9: WhatsApp, Email, CRM & Analytics CRO -->
+        <div data-category="growth" onclick="openServiceDetail('automation')" class="service-item bento-card group p-7 rounded-2xl glass-panel border border-slate-200/90 flex flex-col justify-between transition-all duration-300 hover:border-[#2563EB]/40 hover:-translate-y-1 hover:shadow-xl bg-white/90 relative overflow-hidden cursor-pointer">
+          <div class="absolute inset-0 opacity-20 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none bento-stripes"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="flex items-center justify-between w-full">
+              <div class="p-3 rounded-xl bg-teal-50 border border-teal-100 group-hover:bg-teal-600 group-hover:text-white transition-colors duration-300 text-teal-600">
+                <i data-lucide="bot" class="w-7 h-7"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-700 text-[10px] font-mono font-bold uppercase tracking-wider">CRM &amp; CRO</span>
+            </div>
+            <h3 class="text-xl font-bold font-heading text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+              WhatsApp, Email &amp; CRO
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Automated WhatsApp Business API lead flows, Klaviyo/Mailchimp retention sequences, CRM pipelines (HubSpot/Zoho), and heatmap A/B conversion rate optimization.
+            </p>
+            <ul class="space-y-1.5 text-xs text-slate-600 pt-1">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>WhatsApp abandoned cart &amp; lead chatbots</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>Email lifecycle automation &amp; retention flows</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#2563EB] shrink-0"></i><span>24/7 Looker Studio live ROI dashboards</span></li>
+            </ul>
+          </div>
+          <div class="relative z-10 mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#2563EB]">
+            <span>View Deliverables &amp; Strategy</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </div>
         </div>
 
       </div>
@@ -1449,25 +1603,25 @@
     </div>
   </section>
 
-  <!-- ================= 10. TECHNICAL STACK / OUR DEVELOPMENT ARSENAL (EXACT DOTS & COMS) ================= -->
-  <section id="arsenal" class="py-12 md:py-24 relative bg-[#f8fafc]/60 border-t border-slate-100">
+  <!-- ================= 10. TECHNICAL STACK / OUR DEVELOPMENT & MARKETING ARSENAL ================= -->
+  <section id="arsenal" class="py-14 md:py-24 relative bg-[#f8fafc]/60 border-t border-slate-100">
     <div class="absolute bottom-1/4 left-1/3 w-[500px] h-[300px] bg-[#2563EB]/3 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
     <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
       
-      <div class="text-left space-y-4 mb-16 max-w-2xl">
-        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// TECHNICAL STACK</span>
+      <div class="text-left space-y-4 mb-14 max-w-2xl">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// TECH &amp; MARKETING STACK</span>
         <h2 class="text-4xl md:text-5xl font-extrabold font-heading text-slate-800 tracking-tight leading-tight">
           Our Development Arsenal
         </h2>
         <p class="text-slate-500 text-sm md:text-base leading-relaxed">
-          Hover over any technical framework to reveal how we deploy it to optimize performance, scalability, and security.
+          Hover or click any platform below to inspect our architecture, marketing playbooks, and real-world deliverables.
         </p>
       </div>
 
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
         
         <!-- Tech 1: React JS -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('arsenal-react')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/react-js.png" class="h-10 w-auto object-contain" alt="React JS - User Interfaces" loading="lazy" width="256" height="256">
@@ -1475,15 +1629,18 @@
             <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">React JS</h3>
             <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">User Interfaces</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-cyan-500/10 to-blue-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">React JS</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Client-side rendering, virtual DOM state machines, and micro-animations for immersive web portals.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-cyan-500/10 to-blue-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">Frontend Engine</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">React JS &amp; Next.js</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">Sub-second interactive web apps, landing funnels &amp; SSR SEO portals.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
         <!-- Tech 2: ASPX Core -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('arsenal-aspx')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/asp-net-icon.png" class="h-10 w-auto object-contain" alt="ASPX Core - Enterprise Backend" loading="lazy" width="200" height="138">
@@ -1491,15 +1648,18 @@
             <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">ASPX Core</h3>
             <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Enterprise Backend</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-purple-500/10 to-indigo-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">ASPX Core</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Secure, high-performance MVC framework for robust server-side application logic and web APIs.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-purple-500/10 to-indigo-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">Enterprise Core</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">ASP.NET / ASPX Core</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">Bank-grade MVC portals, CRM backends, and secure APIs.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
         <!-- Tech 3: Node JS -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('arsenal-node')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/node-logo-dark.svg" class="h-8 w-auto object-contain" alt="Node JS - Backend APIs" loading="lazy" width="267" height="80">
@@ -1507,15 +1667,18 @@
             <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Node JS</h3>
             <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Backend APIs</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-green-500/10 to-emerald-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Node JS</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Asynchronous event-driven JavaScript runtimes designed for highly scalable socket servers.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-green-500/10 to-emerald-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">Scalable APIs</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">Node JS</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">Real-time webhooks, WhatsApp automation, and custom REST/GraphQL APIs.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
         <!-- Tech 4: Flutter -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('arsenal-flutter')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/flutter-icon.png" class="h-10 w-auto object-contain" alt="Flutter - Mobile App Development" loading="lazy" width="200" height="200">
@@ -1523,47 +1686,56 @@
             <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Flutter</h3>
             <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Mobile App Development</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-cyan-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Flutter</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Compiled cross-platform mobile architectures delivering high performance at 120Hz.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-blue-500/10 to-cyan-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">iOS &amp; Android</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">Flutter</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">High-performance cross-platform D2C shopping &amp; booking mobile apps.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
         <!-- Tech 5: Figma -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('web-design')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/figma-ui-ux-developer.png" class="h-10 w-auto object-contain" alt="Figma - UI/UX & Prototyping" loading="lazy" width="200" height="200">
             </div>
             <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Figma</h3>
-            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">UI/UX & Prototyping</span>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">UI/UX &amp; Prototyping</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-sky-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Figma</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Collaborative design platforms for interactive prototyping, high-fidelity wireframing, and custom design systems.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-blue-500/10 to-sky-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">UI/UX Design</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">Figma Design Systems</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">Interactive prototypes, conversion wireframes &amp; brand style guides.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
         <!-- Tech 6: WordPress -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('arsenal-wordpress')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/wordpress-logo.svg" class="h-10 w-10 object-contain" alt="WordPress - CMS & Custom Web" loading="lazy" width="40" height="40">
             </div>
             <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">WordPress</h3>
-            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">CMS & Web Platform</span>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">CMS &amp; Web Platform</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-sky-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">E-Commerce & CMS</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">WordPress</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Custom theme engineering, high-conversion landing funnels, WooCommerce architecture, and sub-second enterprise CMS deployments.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-blue-500/10 to-sky-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">CMS &amp; WooCommerce</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">WordPress</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">Custom SEO-ready themes, speed-optimized Elementor/Gutenberg &amp; WooCommerce.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
         <!-- Tech 7: Shopify -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('arsenal-shopify')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/shopify-logo.svg" class="h-10 w-10 object-contain" alt="Shopify - E-Commerce Engine" loading="lazy" width="40" height="40">
@@ -1571,31 +1743,190 @@
             <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">Shopify</h3>
             <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">E-Commerce Engine</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-emerald-500/10 to-teal-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">E-Commerce & Retail</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">Shopify & Shopify Plus</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Bespoke Liquid storefronts, custom checkout apps, high-converting product pages, and headless Shopify commerce integrations.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-emerald-500/10 to-teal-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">D2C E-Commerce</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">Shopify &amp; Shopify Plus</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">Bespoke Liquid stores, COD/UPI optimization, upsell apps &amp; Meta CAPI.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
         <!-- Tech 8: SEO & Digital Marketing -->
-        <div class="relative h-40 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
+        <div onclick="openServiceDetail('seo')" class="relative h-44 rounded-2xl overflow-hidden glass-panel border cursor-pointer bg-white transition-all duration-500 ease-out border-slate-100 shadow-sm hover:border-blue-500/30 hover:shadow-[0_15px_30px_-5px_rgba(37, 99, 235,0.08)] hover:scale-[1.02] group">
           <div class="h-full w-full flex flex-col justify-center items-center p-4 text-center select-none transition-all duration-300 ease-out group-hover:opacity-0 group-hover:-translate-y-2.5 group-hover:scale-95">
             <div class="mb-3 transform transition-transform duration-500 ease-out">
               <img src="./assets/seo.png" class="h-9 w-auto object-contain" alt="SEO & Digital Marketing - Growth & Visibility" loading="lazy" width="256" height="144">
             </div>
-            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">SEO & Digital Marketing</h3>
-            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Growth & Visibility</span>
+            <h3 class="text-center text-sm font-bold text-slate-800 tracking-wider uppercase font-heading">SEO &amp; Digital Marketing</h3>
+            <span class="text-[10px] text-slate-400 uppercase font-mono mt-1">Growth &amp; Visibility</span>
           </div>
-          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-center text-left bg-gradient-to-br from-blue-500/10 to-indigo-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
-            <span class="text-[10px] font-bold font-mono text-[#38BDF8] uppercase tracking-widest block mb-1">System Deployment</span>
-            <div class="text-slate-800 font-bold font-heading text-sm mb-1">SEO & Digital Marketing</div>
-            <p class="text-slate-600 text-xs leading-relaxed">Strategic search engine optimization, analytics monitoring, and digital lead generation campaigns.</p>
+          <div class="absolute inset-0 z-10 p-5 flex flex-col justify-between text-left bg-gradient-to-br from-blue-500/10 to-indigo-500/5 bg-white rounded-2xl select-none opacity-0 pointer-events-none translate-y-3 scale-95 transition-all duration-300 ease-out group-hover:opacity-100 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:scale-100">
+            <div>
+              <span class="text-[10px] font-bold font-mono text-[#2563EB] uppercase tracking-widest block mb-1">Full-Funnel Growth</span>
+              <div class="text-slate-800 font-bold font-heading text-sm mb-1">SEO, Meta &amp; Google Ads</div>
+              <p class="text-slate-600 text-[11px] leading-relaxed">Search rankings, Meta ROAS campaigns, Reels &amp; automated lead pipelines.</p>
+            </div>
+            <span class="text-[10px] font-bold text-[#2563EB] uppercase tracking-wider">Click for full details →</span>
           </div>
         </div>
 
       </div>
 
+    </div>
+  </section>
+
+  <!-- ================= 10B. GROWTH PACKAGES & RETAINERS ================= -->
+  <section id="packages" class="py-16 md:py-24 bg-white border-t border-slate-100 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+      <div class="text-center space-y-4 mb-14 max-w-2xl mx-auto">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// TRANSPARENT GROWTH RETAINERS</span>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight leading-tight">
+          Flexible Plans Built for <span class="text-[#2563EB]">Measurable ROI</span>
+        </h2>
+        <p class="text-slate-500 text-sm md:text-base leading-relaxed">
+          Start with a focused channel or deploy a complete 360° growth pod. Zero long-term lock-ins — stay for the results.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- Plan 1: Launch & Local Presence -->
+        <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300 flex flex-col justify-between text-left">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono font-bold uppercase tracking-wider text-slate-500">Starter Growth</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[10px] font-bold uppercase">Local &amp; Emerging</span>
+            </div>
+            <div class="flex items-baseline gap-1 mb-2">
+              <span class="text-3xl sm:text-4xl font-black font-heading text-[#0F172A]">₹24,999</span>
+              <span class="text-xs text-slate-500 font-semibold">/ month</span>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed pb-6 border-b border-slate-100">
+              Ideal for growing local businesses and startups building search visibility and consistent social presence.
+            </p>
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-700 mt-6">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>On-Page SEO &amp; Google Business Profile (GMB) Ranking</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>12 Social Media Posts + 4 Edited Reels / month</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>1 Meta Ads Lead / Traffic Campaign Setup</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>Website Speed, Security &amp; Monthly Maintenance</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>Monthly Performance &amp; Lead Report</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPlanInForm('Starter Growth (₹24,999/mo)', ['Technical SEO & Rankings', 'Social Media & Reels Marketing'], 'Under ₹50,000')" class="mt-8 w-full py-3.5 px-5 rounded-xl border border-[#2563EB] text-[#2563EB] hover:bg-[#2563EB] hover:text-white font-bold text-xs uppercase tracking-wider transition-all cursor-pointer">
+            Choose Starter Plan →
+          </button>
+        </div>
+
+        <!-- Plan 2: 360° Growth Scale (Featured) -->
+        <div class="rounded-3xl border-2 border-[#2563EB] bg-[#0F172A] text-white p-8 shadow-2xl shadow-blue-900/20 relative flex flex-col justify-between text-left lg:-translate-y-2">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] text-white text-[10px] font-mono font-bold uppercase tracking-widest shadow-md">
+            Most Popular • Full Funnel
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-4 mt-1">
+              <span class="text-xs font-mono font-bold uppercase tracking-wider text-[#38BDF8]">360° Growth Partner</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/10 text-[#38BDF8] text-[10px] font-bold uppercase">ROI Focused</span>
+            </div>
+            <div class="flex items-baseline gap-1 mb-2">
+              <span class="text-3xl sm:text-4xl font-black font-heading text-white">₹49,999</span>
+              <span class="text-xs text-slate-400 font-semibold">/ month</span>
+            </div>
+            <p class="text-xs text-slate-300 leading-relaxed pb-6 border-b border-slate-800">
+              Complete revenue engine combining Paid Ads, SEO, High-Converting Landing Pages, and Social Media Reels.
+            </p>
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-200 mt-6">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5"></i><span>Full Meta Ads + Google Search/PMax Scaling</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5"></i><span>Technical &amp; Authority SEO (15+ Target Keywords)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5"></i><span>18 Creatives + 8 High-Retention Reels / month</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5"></i><span>Dedicated Conversion Landing Page + CAPI/GA4</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5"></i><span>WhatsApp Lead Follow-Up Automation + Weekly Calls</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPlanInForm('360° Growth Partner (₹49,999/mo)', ['Meta Ads & Google PPC', 'Technical SEO & Rankings', 'Social Media & Reels Marketing', 'Web Design & Full-Stack'], '₹50,000 - ₹2,00,000')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-[#2563EB] to-[#38BDF8] hover:opacity-95 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-blue-600/30 transition-all cursor-pointer">
+            Scale With 360° Plan →
+          </button>
+        </div>
+
+        <!-- Plan 3: Enterprise & Custom Build -->
+        <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300 flex flex-col justify-between text-left">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono font-bold uppercase tracking-wider text-slate-500">Enterprise Scale Pod</span>
+              <span class="px-2.5 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[10px] font-bold uppercase">D2C &amp; B2B</span>
+            </div>
+            <div class="flex items-baseline gap-1 mb-2">
+              <span class="text-3xl sm:text-4xl font-black font-heading text-[#0F172A]">Custom</span>
+              <span class="text-xs text-slate-500 font-semibold">/ bespoke scope</span>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed pb-6 border-b border-slate-100">
+              For high-volume D2C brands and enterprises needing custom Shopify/React builds + omnichannel ad scaling.
+            </p>
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-700 mt-6">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>Custom React/Next.js, Shopify Plus, or WordPress Build</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>Omnichannel Meta, Google, YouTube &amp; LinkedIn Ads</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>Dedicated Pod: Strategist, Media Buyer, Designer, Dev</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>Klaviyo / HubSpot / WhatsApp API Retention Flows</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#2563EB] shrink-0 mt-0.5"></i><span>24/7 Live Looker Studio Attribution Dashboard</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPlanInForm('Enterprise Scale Pod (Custom)', ['Web Design & Full-Stack', 'Meta Ads & Google PPC', 'Technical SEO & Rankings', 'WhatsApp, Email & CRM'], '₹2,00,000 - ₹5,00,000')" class="mt-8 w-full py-3.5 px-5 rounded-xl border border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-bold text-xs uppercase tracking-wider transition-all cursor-pointer">
+            Request Custom Proposal →
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 10C. INDUSTRIES WE SCALE ================= -->
+  <section class="py-14 md:py-20 bg-[#EFF6FF]/60 border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// PROVEN DOMAIN EXPERTISE</span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold font-heading text-[#0F172A] mt-2">
+            Industries We Help Dominate
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 max-w-md">
+          Industry-specific customer psychology, compliance-safe ad copies, and conversion benchmarks tailored to your niche.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#2563EB]/40 shadow-sm text-center space-y-2 transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center mx-auto"><i data-lucide="shopping-bag" class="w-5 h-5"></i></div>
+          <h3 class="text-xs font-bold text-[#0F172A]">D2C &amp; E-Commerce</h3>
+          <p class="text-[11px] text-slate-500">Shopify, Meta Catalog &amp; CRO</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#2563EB]/40 shadow-sm text-center space-y-2 transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-sky-50 text-[#2563EB] flex items-center justify-center mx-auto"><i data-lucide="heart-pulse" class="w-5 h-5"></i></div>
+          <h3 class="text-xs font-bold text-[#0F172A]">Healthcare &amp; Clinics</h3>
+          <p class="text-[11px] text-slate-500">Local GMB &amp; Patient Bookings</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#2563EB]/40 shadow-sm text-center space-y-2 transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-indigo-50 text-[#2563EB] flex items-center justify-center mx-auto"><i data-lucide="building-2" class="w-5 h-5"></i></div>
+          <h3 class="text-xs font-bold text-[#0F172A]">Real Estate</h3>
+          <p class="text-[11px] text-slate-500">High-Intent Lead Funnels</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#2563EB]/40 shadow-sm text-center space-y-2 transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto"><i data-lucide="cpu" class="w-5 h-5"></i></div>
+          <h3 class="text-xs font-bold text-[#0F172A]">B2B &amp; SaaS</h3>
+          <p class="text-[11px] text-slate-500">LinkedIn, Search &amp; Demos</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#2563EB]/40 shadow-sm text-center space-y-2 transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mx-auto"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
+          <h3 class="text-xs font-bold text-[#0F172A]">EdTech &amp; Coaching</h3>
+          <p class="text-[11px] text-slate-500">Webinar &amp; Course Funnels</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#2563EB]/40 shadow-sm text-center space-y-2 transition-all hover:-translate-y-1">
+          <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mx-auto"><i data-lucide="factory" class="w-5 h-5"></i></div>
+          <h3 class="text-xs font-bold text-[#0F172A]">Manufacturing</h3>
+          <p class="text-[11px] text-slate-500">Pan-India B2B Export SEO</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1717,6 +2048,61 @@
 
       </div>
 
+    </div>
+  </section>
+
+  <!-- ================= 12B. INTERACTIVE FAQ ACCORDION ================= -->
+  <section id="faq" class="py-16 md:py-24 bg-white border-t border-slate-100">
+    <div class="max-w-4xl mx-auto px-6 md:px-12">
+      <div class="text-center space-y-3 mb-12">
+        <span class="text-xs font-bold font-mono tracking-widest text-[#2563EB] uppercase">// COMMON QUESTIONS</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#0F172A] tracking-tight">
+          Frequently Asked Questions
+        </h2>
+        <p class="text-slate-500 text-sm">Everything founders and marketing heads ask before partnering with Aroven.</p>
+      </div>
+
+      <div class="space-y-3 text-left">
+        <div class="faq-item rounded-2xl border border-slate-200 bg-slate-50/50 overflow-hidden transition-all">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 flex items-center justify-between text-left font-bold text-sm sm:text-base text-[#0F172A] cursor-pointer">
+            <span>How soon can we see results from SEO vs. Meta &amp; Google Ads?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#2563EB] transition-transform duration-300 shrink-0"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Paid campaigns (Meta Ads &amp; Google PPC) begin generating qualified leads and sales within <strong>7–14 days</strong> of launch once creative testing stabilizes. Technical &amp; Local SEO builds compounding organic rankings over <strong>60–120 days</strong>, permanently lowering your paid customer acquisition cost.
+          </div>
+        </div>
+
+        <div class="faq-item rounded-2xl border border-slate-200 bg-slate-50/50 overflow-hidden transition-all">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 flex items-center justify-between text-left font-bold text-sm sm:text-base text-[#0F172A] cursor-pointer">
+            <span>Do you handle both Website Design/Development and Digital Marketing together?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#2563EB] transition-transform duration-300 shrink-0"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Yes! Running ads to a slow or poorly designed website wastes ad spend. Our in-house developers build custom React, WordPress, or Shopify Plus storefronts engineered specifically for conversion rate optimization (CRO), Pixel/CAPI tracking, and Google PageSpeed 95+ before scaling your ads.
+          </div>
+        </div>
+
+        <div class="faq-item rounded-2xl border border-slate-200 bg-slate-50/50 overflow-hidden transition-all">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 flex items-center justify-between text-left font-bold text-sm sm:text-base text-[#0F172A] cursor-pointer">
+            <span>Who pays the Meta/Google ad spend and do we own our ad accounts?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#2563EB] transition-transform duration-300 shrink-0"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            You retain <strong>100% ownership</strong> of your Meta Business Manager, Google Ads account, Analytics, domain, and source code. Ad spend is billed directly on your card/payment method to Meta or Google for total financial transparency.
+          </div>
+        </div>
+
+        <div class="faq-item rounded-2xl border border-slate-200 bg-slate-50/50 overflow-hidden transition-all">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 flex items-center justify-between text-left font-bold text-sm sm:text-base text-[#0F172A] cursor-pointer">
+            <span>How does Social Media &amp; Reels marketing work — do you create creatives too?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-[#2563EB] transition-transform duration-300 shrink-0"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Yes! Every retainer includes monthly content calendars, hook scripts, graphic carousels, high-retention Reels editing, captions, hashtag architecture, and scheduled publishing across Instagram, LinkedIn, Facebook, and YouTube Shorts.
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1873,11 +2259,11 @@
                 </label>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-medium">
                   
-                  <!-- Service 1: Web Dev -->
+                  <!-- Service 1: Web Design & Full-Stack -->
                   <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-[#2563EB] bg-blue-50/90 text-[#2563EB] ring-1 ring-[#2563EB]/20 shadow-sm transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
                     <span class="flex items-center space-x-2.5">
                       <span class="text-base">💻</span>
-                      <span class="font-semibold text-slate-800">Web Design & Full-Stack</span>
+                      <span class="font-semibold text-slate-800">Web Design &amp; Full-Stack</span>
                     </span>
                     <span class="check-icon w-4 h-4 rounded-full border border-[#2563EB] bg-[#2563EB] flex items-center justify-center transition-colors">
                       <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3]"></i>
@@ -1885,35 +2271,11 @@
                     <input type="checkbox" name="services" value="Web Design & Full-Stack" checked class="hidden">
                   </button>
 
-                  <!-- Service 2: Mobile Apps -->
-                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
-                    <span class="flex items-center space-x-2.5">
-                      <span class="text-base">📱</span>
-                      <span class="font-semibold text-slate-800">Mobile Apps (iOS & Android)</span>
-                    </span>
-                    <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
-                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
-                    </span>
-                    <input type="checkbox" name="services" value="Mobile Apps (iOS & Android)" class="hidden">
-                  </button>
-
-                  <!-- Service 3: Performance Marketing -->
-                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-[#2563EB] bg-blue-50/90 text-[#2563EB] ring-1 ring-[#2563EB]/20 shadow-sm transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
-                    <span class="flex items-center space-x-2.5">
-                      <span class="text-base">🚀</span>
-                      <span class="font-semibold text-slate-800">Meta Ads & Google PPC</span>
-                    </span>
-                    <span class="check-icon w-4 h-4 rounded-full border border-[#2563EB] bg-[#2563EB] flex items-center justify-center transition-colors">
-                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3]"></i>
-                    </span>
-                    <input type="checkbox" name="services" value="Meta Ads & Google PPC" checked class="hidden">
-                  </button>
-
-                  <!-- Service 4: High-Intent SEO -->
+                  <!-- Service 2: Technical SEO & Rankings -->
                   <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-[#2563EB] bg-blue-50/90 text-[#2563EB] ring-1 ring-[#2563EB]/20 shadow-sm transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
                     <span class="flex items-center space-x-2.5">
                       <span class="text-base">🔍</span>
-                      <span class="font-semibold text-slate-800">Technical SEO & Rankings</span>
+                      <span class="font-semibold text-slate-800">Technical SEO &amp; Rankings</span>
                     </span>
                     <span class="check-icon w-4 h-4 rounded-full border border-[#2563EB] bg-[#2563EB] flex items-center justify-center transition-colors">
                       <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3]"></i>
@@ -1921,28 +2283,76 @@
                     <input type="checkbox" name="services" value="Technical SEO & Rankings" checked class="hidden">
                   </button>
 
-                  <!-- Service 5: UI/UX & Brand Design -->
+                  <!-- Service 3: Meta Ads & Google PPC -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-[#2563EB] bg-blue-50/90 text-[#2563EB] ring-1 ring-[#2563EB]/20 shadow-sm transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">🚀</span>
+                      <span class="font-semibold text-slate-800">Meta Ads &amp; Google PPC</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-[#2563EB] bg-[#2563EB] flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3]"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Meta Ads & Google PPC" checked class="hidden">
+                  </button>
+
+                  <!-- Service 4: Social Media & Reels Marketing -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">🎬</span>
+                      <span class="font-semibold text-slate-800">Social Media &amp; Reels Marketing</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Social Media & Reels Marketing" class="hidden">
+                  </button>
+
+                  <!-- Service 5: Shopify & WordPress Stores -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">🛒</span>
+                      <span class="font-semibold text-slate-800">Shopify &amp; WordPress Stores</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="Shopify & WordPress Stores" class="hidden">
+                  </button>
+
+                  <!-- Service 6: Branding & Ad Creatives -->
                   <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
                     <span class="flex items-center space-x-2.5">
                       <span class="text-base">🎨</span>
-                      <span class="font-semibold text-slate-800">UI/UX & Brand Identity</span>
+                      <span class="font-semibold text-slate-800">Branding &amp; Ad Creatives</span>
                     </span>
                     <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
                       <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
                     </span>
-                    <input type="checkbox" name="services" value="UI/UX & Brand Identity" class="hidden">
+                    <input type="checkbox" name="services" value="Branding & Ad Creatives" class="hidden">
                   </button>
 
-                  <!-- Service 6: Cloud Hosting & Support -->
+                  <!-- Service 7: Content & Copywriting -->
                   <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
                     <span class="flex items-center space-x-2.5">
-                      <span class="text-base">☁️</span>
-                      <span class="font-semibold text-slate-800">Cloud Hosting & DevOps</span>
+                      <span class="text-base">✍️</span>
+                      <span class="font-semibold text-slate-800">Content &amp; Copywriting</span>
                     </span>
                     <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
                       <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
                     </span>
-                    <input type="checkbox" name="services" value="Cloud Hosting & DevOps" class="hidden">
+                    <input type="checkbox" name="services" value="Content & Copywriting" class="hidden">
+                  </button>
+
+                  <!-- Service 8: WhatsApp, Email & CRM -->
+                  <button type="button" onclick="toggleServiceBadge(this)" class="service-pill flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 text-slate-700 transition-all duration-200 text-left cursor-pointer active:scale-[0.98]">
+                    <span class="flex items-center space-x-2.5">
+                      <span class="text-base">🤖</span>
+                      <span class="font-semibold text-slate-800">WhatsApp, Email &amp; CRM</span>
+                    </span>
+                    <span class="check-icon w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center transition-colors">
+                      <i data-lucide="check" class="w-2.5 h-2.5 text-white stroke-[3] opacity-0"></i>
+                    </span>
+                    <input type="checkbox" name="services" value="WhatsApp, Email & CRM" class="hidden">
                   </button>
 
                 </div>
@@ -2185,50 +2595,50 @@
         <p class="font-heading text-sm font-bold tracking-wider text-slate-100 uppercase">Quick Links</p>
         <ul class="space-y-2 text-xs sm:text-sm">
           <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
-          <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
-          <li><a href="#services" class="hover:text-white transition-colors">Core Services</a></li>
-          <li><a href="#work" class="hover:text-white transition-colors">Our Work / Portfolio</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">All 360° Services</a></li>
+          <li><a href="#packages" class="hover:text-white transition-colors">Growth Retainer Plans</a></li>
+          <li><a href="#work" class="hover:text-white transition-colors">Client Case Studies</a></li>
           <li><a href="#process" class="hover:text-white transition-colors">Operational Playbook</a></li>
-          <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
+          <li><a href="#faq" class="hover:text-white transition-colors">FAQs</a></li>
           <li><a href="https://wa.me/919876543210" target="_blank" class="hover:text-white transition-colors text-emerald-400">Direct WhatsApp</a></li>
         </ul>
       </div>
 
       <div class="space-y-4 text-left lg:col-span-3">
         <div>
-          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Website Design</p>
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Web &amp; Design</p>
           <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
-            <li><a href="#services" class="hover:text-white transition-colors">Custom Web Design</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Ecommerce Store Design</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Shopify & Headless APIs</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">WordPress Development</a></li>
+            <li><a href="#services" onclick="openServiceDetail('web-design')" class="hover:text-white transition-colors">Website Design &amp; UI/UX</a></li>
+            <li><a href="#services" onclick="openServiceDetail('web-dev')" class="hover:text-white transition-colors">Custom Web &amp; React Apps</a></li>
+            <li><a href="#services" onclick="openServiceDetail('arsenal-shopify')" class="hover:text-white transition-colors">Shopify &amp; E-Commerce</a></li>
+            <li><a href="#services" onclick="openServiceDetail('arsenal-wordpress')" class="hover:text-white transition-colors">WordPress Development</a></li>
           </ul>
         </div>
         <div class="pt-2">
-          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Mobile Apps</p>
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Branding &amp; Growth</p>
           <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
-            <li><a href="#services" class="hover:text-white transition-colors">Android Mobile Apps</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">iOS Mobile Apps</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Flutter Cross-Platform Apps</a></li>
+            <li><a href="#services" onclick="openServiceDetail('branding')" class="hover:text-white transition-colors">Brand Identity &amp; Ad Creatives</a></li>
+            <li><a href="#services" onclick="openServiceDetail('content')" class="hover:text-white transition-colors">Content &amp; EEAT Copywriting</a></li>
+            <li><a href="#services" onclick="openServiceDetail('automation')" class="hover:text-white transition-colors">WhatsApp &amp; Email Automation</a></li>
           </ul>
         </div>
       </div>
 
       <div class="space-y-4 text-left lg:col-span-3">
         <div>
-          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Web Hosting</p>
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Performance Marketing</p>
           <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
-            <li><a href="#services" class="hover:text-white transition-colors">High-Speed Cloud SSD Hosting</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Dedicated Enterprise Servers</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">SSL & Security Certificates</a></li>
+            <li><a href="#services" onclick="openServiceDetail('meta-ads')" class="hover:text-white transition-colors">Meta Ads (FB &amp; Instagram)</a></li>
+            <li><a href="#services" onclick="openServiceDetail('google-ads')" class="hover:text-white transition-colors">Google Search, PMax &amp; YouTube</a></li>
+            <li><a href="#services" onclick="openServiceDetail('social-media')" class="hover:text-white transition-colors">Social Media &amp; Reels Studio</a></li>
           </ul>
         </div>
         <div class="pt-2">
-          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">Digital Marketing</p>
+          <p class="font-heading mb-3 text-sm font-bold tracking-wider text-slate-100 uppercase">SEO &amp; Visibility</p>
           <ul class="space-y-2 border-l border-slate-800 pl-3 text-xs sm:text-sm">
-            <li><a href="#services" class="hover:text-white transition-colors">High-Intent Organic SEO</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Meta & Instagram Ad Scaling</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Google Ads / PPC Campaigns</a></li>
+            <li><a href="#services" onclick="openServiceDetail('seo')" class="hover:text-white transition-colors">Technical &amp; On-Page SEO</a></li>
+            <li><a href="#services" onclick="openServiceDetail('seo')" class="hover:text-white transition-colors">Local GMB &amp; Maps Ranking</a></li>
+            <li><a href="#services" onclick="openServiceDetail('automation')" class="hover:text-white transition-colors">CRO &amp; Looker Analytics</a></li>
           </ul>
         </div>
       </div>
@@ -2302,6 +2712,58 @@
 
       <div id="modalAuditSuccess" class="hidden mt-4 p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs text-center">
         ✓ Audit request received! Your comprehensive report will be prepared and sent within 24 hours.
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 16B. INTERACTIVE SERVICE & ARSENAL DETAIL MODAL ================= -->
+  <div id="serviceDetailModal" class="hidden fixed inset-0 z-[60] bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative border border-slate-100 text-left">
+      <button type="button" onclick="closeServiceDetail()" class="sticky top-4 float-right mr-4 mt-4 z-20 w-9 h-9 rounded-full bg-white/95 hover:bg-slate-100 text-slate-700 flex items-center justify-center shadow-md border border-slate-200 cursor-pointer">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <!-- Visual Header Banner -->
+      <div class="relative h-48 sm:h-56 w-full bg-[#0F172A] overflow-hidden">
+        <img id="sdBannerImg" src="./assets/seo-growth-banner.jpg" alt="Service Preview" class="w-full h-full object-cover opacity-90">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-[#0F172A]/40 to-transparent"></div>
+        <div class="absolute bottom-4 left-6 right-6">
+          <span id="sdTag" class="inline-block px-2.5 py-1 rounded-full bg-[#2563EB] text-white text-[10px] font-mono font-bold uppercase tracking-widest mb-2">360° Growth Service</span>
+          <h3 id="sdTitle" class="text-2xl sm:text-3xl font-extrabold font-heading text-white leading-tight">Service Title</h3>
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 sm:p-8 space-y-6">
+        <p id="sdDesc" class="text-slate-600 text-sm leading-relaxed"></p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-2xl bg-[#EFF6FF]/70 border border-blue-100">
+            <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-[#2563EB] mb-3">// Key Deliverables</h4>
+            <ul id="sdDeliverables" class="space-y-2 text-xs text-slate-700 font-medium"></ul>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-4">
+            <div>
+              <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-[#0F172A] mb-2">// Stack &amp; Platforms</h4>
+              <div id="sdTools" class="flex flex-wrap gap-1.5"></div>
+            </div>
+            <div class="pt-3 border-t border-slate-200/70">
+              <span class="block text-[10px] font-mono uppercase text-slate-400">Expected Impact</span>
+              <span id="sdMetric" class="text-sm font-extrabold text-emerald-700"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <button type="button" id="sdActionBtn" onclick="requestServiceFromModal()" class="flex-1 py-3.5 px-6 rounded-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2 transition-all cursor-pointer">
+            <span>Get Proposal for This Service</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+          <a href="https://wa.me/919876543210?text=Hello%20Aroven%20Team,%20I%20want%20to%20discuss%20your%20digital%20marketing%20services" target="_blank" class="py-3.5 px-6 rounded-full border border-emerald-600 text-emerald-700 hover:bg-emerald-50 font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>WhatsApp Expert</span>
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -3153,6 +3615,377 @@
         document.getElementById('modalAuditSuccess').classList.add('hidden');
       }, 2500);
     }
+
+    // ================= 10. 360° SERVICES FILTER, DETAIL MODAL, PACKAGES & FAQ =================
+    function filterServices(category) {
+      document.querySelectorAll('.service-filter-btn').forEach(btn => {
+        if (btn.getAttribute('data-service-filter') === category) {
+          btn.className = "service-filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-[#2563EB] text-white border border-[#2563EB] shadow-md transition-all cursor-pointer";
+        } else {
+          btn.className = "service-filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-slate-600 border border-slate-200 hover:border-[#2563EB] hover:text-[#2563EB] transition-all cursor-pointer";
+        }
+      });
+
+      document.querySelectorAll('#servicesGrid .service-item').forEach(card => {
+        const cardCat = card.getAttribute('data-category');
+        if (category === 'all' || cardCat === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    const serviceDetailsCatalog = {
+      'web-design': {
+        tag: 'UI/UX & CONVERSION DESIGN',
+        title: 'Website Design & Figma Prototyping',
+        banner: './assets/ecommerce-web-banner.jpg',
+        desc: 'We craft bespoke, mobile-first Figma UI/UX systems and high-converting landing pages engineered around buyer psychology, visual hierarchy, and frictionless user journeys.',
+        deliverables: [
+          'Interactive Figma wireframes & clickable prototypes',
+          'Custom responsive UI for Mobile, Tablet & 4K Desktop',
+          'High-converting sales landing page & funnel architecture',
+          'Complete brand design tokens, typography & component kit'
+        ],
+        tools: ['Figma', 'Tailwind CSS', 'Framer Motion', 'CRO Heatmaps'],
+        metric: 'Up to +142% Landing Page Conversion Lift',
+        formService: 'Web Design & Full-Stack'
+      },
+      'web-dev': {
+        tag: 'FULL-STACK & E-COMMERCE DEV',
+        title: 'Custom Websites, WordPress & Shopify Stores',
+        banner: './assets/react-banner.jpg',
+        desc: 'Sub-second corporate websites, D2C e-commerce storefronts, and custom web applications built cleanly for Core Web Vitals 95+ speed, SEO readiness, and seamless checkout flows.',
+        deliverables: [
+          'Custom React / Next.js, WordPress, or Shopify Plus engineering',
+          'Razorpay, Cashfree, Shiprocket & UPI checkout integrations',
+          'Technical Schema markup, SSL, CDN caching & backups',
+          'CRM, Pixel, CAPI & GA4 conversion event wiring'
+        ],
+        tools: ['React JS', 'WordPress', 'Shopify Plus', 'Node JS', 'Cloudflare'],
+        metric: '< 0.8s Load Time & 95+ PageSpeed Score',
+        formService: 'Web Design & Full-Stack'
+      },
+      'seo': {
+        tag: 'SEARCH ENGINE OPTIMIZATION',
+        title: 'Technical, On-Page & Local GMB SEO',
+        banner: './assets/seo-growth-banner.jpg',
+        desc: 'Turn Google Search and Google Maps into your #1 compounding free lead source with deep technical crawl fixes, EEAT content clusters, local GMB dominance, and white-hat backlinks.',
+        deliverables: [
+          'Complete technical SEO audit, Core Web Vitals & Schema fixes',
+          'Commercial & high-intent keyword strategy + topical clusters',
+          'Google Business Profile (GMB) local 3-pack optimization',
+          'Monthly authority backlink outreach & ranking reports'
+        ],
+        tools: ['Google Search Console', 'Ahrefs / SEMrush', 'Schema.org', 'GA4'],
+        metric: 'Avg. 3.4x Organic Traffic & Page #1 Rankings',
+        formService: 'Technical SEO & Rankings'
+      },
+      'meta-ads': {
+        tag: 'PAID SOCIAL PERFORMANCE',
+        title: 'Meta Ads (Facebook & Instagram Scaling)',
+        banner: './assets/meta-social-banner.jpg',
+        desc: 'Scientific Meta Ads execution engineered to slash CPA and scale profitable ROAS using server-side Conversions API (CAPI), Advantage+ Shopping, and weekly winning creative sprints.',
+        deliverables: [
+          'Meta Business Manager, Pixel & server-side CAPI setup',
+          'Full-funnel TOF / MOF / BOF + Lookalike retargeting structure',
+          'High-CTR UGC videos, Reels ads & static creative testing',
+          'Daily bid optimization & real-time ROAS reporting'
+        ],
+        tools: ['Meta Ads Manager', 'Conversions API', 'Advantage+', 'Looker Studio'],
+        metric: '4.8x Verified Average Campaign ROAS',
+        formService: 'Meta Ads & Google PPC'
+      },
+      'google-ads': {
+        tag: 'HIGH-INTENT SEARCH & PMAX',
+        title: 'Google Ads, Shopping & YouTube PPC',
+        banner: './assets/seo-growth-banner.jpg',
+        desc: 'Capture customers actively searching for your products or services right now. We manage Google Search, Performance Max, Google Merchant Center Shopping feeds, and YouTube demand campaigns.',
+        deliverables: [
+          'Granular Search campaigns + negative keyword waste protection',
+          'Google Merchant Center feed optimization & PMax scaling',
+          'Enhanced conversion tracking via GTM & server-side GA4',
+          'Dedicated PPC landing pages for higher Quality Scores'
+        ],
+        tools: ['Google Ads', 'Google Tag Manager', 'Merchant Center', 'GA4'],
+        metric: 'Up to 45% Lower Cost Per Qualified Lead',
+        formService: 'Meta Ads & Google PPC'
+      },
+      'social-media': {
+        tag: 'SOCIAL MEDIA & REELS STUDIO',
+        title: 'Social Media Management & Viral Reels',
+        banner: './assets/meta-social-banner.jpg',
+        desc: 'Build an unmistakable brand presence on Instagram, LinkedIn, Facebook, and YouTube Shorts with trend-aligned Reels editing, strategic content calendars, and active community growth.',
+        deliverables: [
+          'Monthly content calendar + viral hook scripts & storyboards',
+          'High-retention Reels/Shorts video editing & motion graphics',
+          'Branded carousel posts, grid aesthetic & copywriting',
+          'LinkedIn B2B founder branding & Instagram DM lead triggers'
+        ],
+        tools: ['Instagram Reels', 'LinkedIn', 'YouTube Shorts', 'Premiere / After Effects'],
+        metric: '3x–5x Organic Reach & Engaged Community Growth',
+        formService: 'Social Media & Reels Marketing'
+      },
+      'branding': {
+        tag: 'BRANDING & AD CREATIVES',
+        title: 'Brand Identity, Packaging & Performance Creatives',
+        banner: './assets/heritage-slide-1.jpg',
+        desc: 'Stand out in crowded feeds with cohesive brand logos, typography systems, packaging design, pitch decks, and high-converting static and motion ad creatives.',
+        deliverables: [
+          'Complete logo suite, color palette & brand book guidelines',
+          'Scroll-stopping Meta & Google Display creative batches',
+          'D2C product packaging, brochures & corporate pitch decks',
+          'Reusable social media & ad template systems'
+        ],
+        tools: ['Figma', 'Adobe Illustrator', 'Photoshop', 'After Effects'],
+        metric: '2.2x Higher Ad Click-Through Rates (CTR)',
+        formService: 'Branding & Ad Creatives'
+      },
+      'content': {
+        tag: 'CONTENT & EEAT COPYWRITING',
+        title: 'SEO Content & Conversion Copywriting',
+        banner: './assets/heritage-slide-2.jpg',
+        desc: 'Authoritative, Google EEAT-compliant blogs, persuasive TOFU/MOFU/BOFU website copy, and high-converting ad scripts crafted to educate buyers and drive direct inquiries.',
+        deliverables: [
+          'SEO-researched long-form blogs & pillar guides',
+          'Conversion-focused homepage & service landing copy',
+          'Direct-response ad hooks, VSL scripts & email sequences',
+          'Case studies, whitepapers & brand tone guidelines'
+        ],
+        tools: ['EEAT Framework', 'Surfer SEO', 'TOFU/MOFU/BOFU', 'Google Docs'],
+        metric: 'Compounding Organic Authority & Higher Lead Quality',
+        formService: 'Content & Copywriting'
+      },
+      'automation': {
+        tag: 'RETENTION, CRM & CRO',
+        title: 'WhatsApp, Email Automation & Looker Analytics',
+        banner: './assets/seo-growth-banner.jpg',
+        desc: 'Never lose another warm lead. We wire instant WhatsApp Business API follow-ups, abandoned cart email/WhatsApp recovery flows, CRM pipelines, and live ROI dashboards.',
+        deliverables: [
+          'WhatsApp Business API chatbots & automated lead alerts',
+          'Klaviyo / Mailchimp welcome, cart & win-back flows',
+          'HubSpot / Zoho / LeadSquared CRM pipeline integration',
+          '24/7 Looker Studio dashboard tracking every rupee spent'
+        ],
+        tools: ['WhatsApp Cloud API', 'Klaviyo', 'HubSpot / Zoho', 'Looker Studio'],
+        metric: '+28% Recovered Carts & Instant <1m Lead Follow-Up',
+        formService: 'WhatsApp, Email & CRM'
+      },
+      'arsenal-react': {
+        tag: 'ARSENAL // FRONTEND ARCHITECTURE',
+        title: 'React JS & Next.js Engineering',
+        banner: './assets/react-banner.jpg',
+        desc: 'We deploy React JS & Next.js for enterprise portals, SaaS products, and marketing funnels requiring instant page transitions, server-side SEO rendering, and rich interactive states.',
+        deliverables: [
+          'Server-Side Rendered (SSR) SEO-friendly React/Next.js builds',
+          'Modular UI component libraries & state management',
+          'Sub-second Lighthouse performance optimization',
+          'Seamless REST / GraphQL & payment gateway integration'
+        ],
+        tools: ['React 19', 'Next.js', 'TypeScript', 'Tailwind CSS'],
+        metric: 'Sub-800ms Interactive Speed & 98+ SEO Score',
+        formService: 'Web Design & Full-Stack'
+      },
+      'arsenal-aspx': {
+        tag: 'ARSENAL // ENTERPRISE BACKEND',
+        title: 'ASP.NET / ASPX Core Systems',
+        banner: './assets/aspx-banner.jpg',
+        desc: 'Mission-critical enterprise web applications, internal ERP/CRM portals, and secure API backends built on Microsoft .NET Core for unmatched reliability and security.',
+        deliverables: [
+          'Scalable MVC & Minimal Web API microservices',
+          'Role-based enterprise authentication & data encryption',
+          'SQL Server optimization & Azure cloud deployment',
+          'Third-party ERP, billing & inventory sync APIs'
+        ],
+        tools: ['.NET Core', 'C#', 'SQL Server', 'Microsoft Azure'],
+        metric: '99.99% Enterprise Uptime & Bank-Grade Security',
+        formService: 'Web Design & Full-Stack'
+      },
+      'arsenal-node': {
+        tag: 'ARSENAL // SCALABLE APIS',
+        title: 'Node.js Real-Time Backends & Webhooks',
+        banner: './assets/heritage-slide-2.jpg',
+        desc: 'High-concurrency Node.js API servers powering custom dashboards, instant WhatsApp/CRM webhooks, lead routing engines, and real-time analytics pipelines.',
+        deliverables: [
+          'Event-driven REST & WebSocket API microservices',
+          'Automated Meta CAPI, WhatsApp & CRM webhook bridges',
+          'Redis caching & MongoDB / PostgreSQL database design',
+          'Dockerized cloud deployments with CI/CD pipelines'
+        ],
+        tools: ['Node.js', 'Express / NestJS', 'PostgreSQL', 'AWS / Vercel'],
+        metric: 'Handles 10x Campaign Traffic Spikes Effortlessly',
+        formService: 'Web Design & Full-Stack'
+      },
+      'arsenal-flutter': {
+        tag: 'ARSENAL // MOBILE APPS',
+        title: 'Flutter Cross-Platform Mobile Apps',
+        banner: './assets/heritage-slide-1.jpg',
+        desc: 'Single-codebase native iOS & Android mobile applications with silky 120fps animations, push notifications, UPI payments, and direct e-commerce/booking sync.',
+        deliverables: [
+          'Native-feel Android & iOS builds from one codebase',
+          'Firebase push notifications, deep links & OTP login',
+          'E-commerce cart, loyalty rewards & Razorpay checkout',
+          'App Store & Google Play Store deployment support'
+        ],
+        tools: ['Flutter', 'Dart', 'Firebase', 'REST / GraphQL APIs'],
+        metric: '40% Faster Time-to-Market Across iOS & Android',
+        formService: 'Web Design & Full-Stack'
+      },
+      'arsenal-wordpress': {
+        tag: 'ARSENAL // CMS & WOOCOMMERCE',
+        title: 'Custom WordPress & WooCommerce Development',
+        banner: './assets/ecommerce-web-banner.jpg',
+        desc: 'Custom-coded, bloat-free WordPress websites and WooCommerce stores engineered for effortless team publishing, top Google Core Web Vitals, and high lead conversion.',
+        deliverables: [
+          'Custom lightweight themes (no bloated slow templates)',
+          'WooCommerce storefront + Razorpay / Shiprocket setup',
+          'RankMath / Yoast technical SEO & schema integration',
+          'Hardened security, Cloudflare CDN & automated backups'
+        ],
+        tools: ['WordPress', 'WooCommerce', 'Custom PHP', 'RankMath SEO'],
+        metric: '90+ Mobile Speed & Effortless Team Content Editing',
+        formService: 'Shopify & WordPress Stores'
+      },
+      'arsenal-shopify': {
+        tag: 'ARSENAL // D2C E-COMMERCE',
+        title: 'Shopify & Shopify Plus Store Engineering',
+        banner: './assets/ecommerce-web-banner.jpg',
+        desc: 'High-converting D2C storefronts tailored for Indian & global brands — featuring custom Liquid themes, COD/UPI checkout optimization, bundle upsells, and Meta CAPI tracking.',
+        deliverables: [
+          'Bespoke Liquid theme design & high-converting PDP pages',
+          'GoKwik / Shopflo / Razorpay Magic Checkout & Shiprocket',
+          'In-cart upsells, cross-sells & bundle builders for higher AOV',
+          'Klaviyo / WhatsApp abandoned cart automation'
+        ],
+        tools: ['Shopify Plus', 'Liquid', 'Meta CAPI', 'Klaviyo'],
+        metric: '+35% Average Order Value (AOV) & Higher Checkout CVR',
+        formService: 'Shopify & WordPress Stores'
+      },
+      'ecommerce': {
+        tag: 'D2C & E-COMMERCE GROWTH',
+        title: 'Shopify & WordPress E-Commerce Growth',
+        banner: './assets/ecommerce-web-banner.jpg',
+        desc: 'End-to-end e-commerce launch and scaling — combining a fast Shopify or WooCommerce storefront with Meta Advantage+ Shopping, Google Shopping, and WhatsApp retention.',
+        deliverables: [
+          'High-converting product pages & mobile checkout flows',
+          'Meta Catalog + Google Merchant Center Shopping setup',
+          'AOV boosting bundles, reviews & trust badges',
+          'Automated COD confirmation & cart recovery on WhatsApp'
+        ],
+        tools: ['Shopify', 'WooCommerce', 'Meta Ads', 'Google Shopping'],
+        metric: '4.8x Average D2C Storefront ROAS',
+        formService: 'Shopify & WordPress Stores'
+      }
+    };
+
+    let activeModalServiceTarget = 'Web Design & Full-Stack';
+
+    function openServiceDetail(key) {
+      const data = serviceDetailsCatalog[key];
+      if (!data) return;
+
+      activeModalServiceTarget = data.formService || 'Web Design & Full-Stack';
+      document.getElementById('sdBannerImg').src = data.banner;
+      document.getElementById('sdTag').innerText = data.tag;
+      document.getElementById('sdTitle').innerText = data.title;
+      document.getElementById('sdDesc').innerText = data.desc;
+      document.getElementById('sdMetric').innerText = data.metric;
+
+      const delList = document.getElementById('sdDeliverables');
+      delList.innerHTML = data.deliverables.map(item =>
+        `<li class="flex items-start gap-2"><span class="text-[#2563EB] font-bold">✓</span><span>${item}</span></li>`
+      ).join('');
+
+      const toolsWrap = document.getElementById('sdTools');
+      toolsWrap.innerHTML = data.tools.map(t =>
+        `<span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-[10px] font-mono font-semibold text-slate-700">${t}</span>`
+      ).join('');
+
+      document.getElementById('serviceDetailModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeServiceDetail() {
+      document.getElementById('serviceDetailModal').classList.add('hidden');
+    }
+
+    function checkServicePillByValue(targetValue, state = true) {
+      document.querySelectorAll('.service-pill').forEach(btn => {
+        const cb = btn.querySelector('input[type="checkbox"]');
+        if (cb && cb.value === targetValue) {
+          if (cb.checked !== state) {
+            toggleServiceBadge(btn);
+          }
+        }
+      });
+    }
+
+    function requestServiceFromModal() {
+      closeServiceDetail();
+      checkServicePillByValue(activeModalServiceTarget, true);
+      const contactEl = document.getElementById('contact');
+      if (contactEl) contactEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function selectPlanInForm(planName, servicesList, budgetRange) {
+      // Uncheck all first, then check plan services
+      document.querySelectorAll('.service-pill').forEach(btn => {
+        const cb = btn.querySelector('input[type="checkbox"]');
+        if (cb && cb.checked) toggleServiceBadge(btn);
+      });
+      servicesList.forEach(s => checkServicePillByValue(s, true));
+
+      // Select matching budget button
+      document.querySelectorAll('.budget-pill').forEach(btn => {
+        const oc = btn.getAttribute('onclick') || '';
+        if (oc.includes(budgetRange)) {
+          selectFormBudget(btn, budgetRange);
+        }
+      });
+
+      const msgEl = document.getElementById('formMessage');
+      if (msgEl) {
+        msgEl.value = `Interested in the ${planName}. Looking for a tailored 90-day growth roadmap for our business.`;
+      }
+
+      const contactEl = document.getElementById('contact');
+      if (contactEl) contactEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function toggleFaq(button) {
+      const item = button.closest('.faq-item');
+      const content = item.querySelector('.faq-content');
+      const icon = item.querySelector('.faq-icon');
+      const isOpen = !content.classList.contains('hidden');
+
+      document.querySelectorAll('.faq-item').forEach(other => {
+        other.querySelector('.faq-content').classList.add('hidden');
+        const otherIcon = other.querySelector('.faq-icon');
+        if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
+        other.classList.remove('border-[#2563EB]/40', 'bg-blue-50/20');
+      });
+
+      if (!isOpen) {
+        content.classList.remove('hidden');
+        if (icon) icon.style.transform = 'rotate(180deg)';
+        item.classList.add('border-[#2563EB]/40', 'bg-blue-50/20');
+      }
+    }
+
+    // Backdrop & Escape close for modals
+    document.getElementById('serviceDetailModal')?.addEventListener('click', (e) => {
+      if (e.target.id === 'serviceDetailModal') closeServiceDetail();
+    });
+    document.getElementById('auditModal')?.addEventListener('click', (e) => {
+      if (e.target.id === 'auditModal') closeAuditModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeServiceDetail();
+        closeAuditModal();
+      }
+    });
   </script>
 </body>
 </html>
